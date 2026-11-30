@@ -24,7 +24,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:e-20261120-baldung-grien-prado@lacapillaoscura.es
-DTSTAMP:20261129T000000Z
+DTSTAMP:20261130T000000Z
 DTSTART;VALUE=DATE:20261120
 DTEND;VALUE=DATE:20270308
 SUMMARY:Baldung Grien: Las edades y la muerte ★
@@ -37,79 +37,8 @@ URL:https://www.esmadrid.com/agenda/hans-baldung-grien-museo-prado
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:e-20261123-pinturas-negras-goya@lacapillaoscura.es
-DTSTAMP:20261129T000000Z
-DTSTART;VALUE=DATE:20261123
-DTEND;VALUE=DATE:20261130
-SUMMARY:Pinturas negras de Goya
-LOCATION:Museo del Prado
-DESCRIPTION:ARTE SACRO · Cultura\nPrecio orientativo: 15 € · gratis 18
- –20 h (compra en la web oficial)\nMás info: https://es.wikipedia.org/wi
- ki/Pinturas_negras\nHorario de misas · La Capilla Oscura · https://lacap
- illaoscura.es/
-URL:https://es.wikipedia.org/wiki/Pinturas_negras
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:e-20261129-ellas-y-los-de-siempre@lacapillaoscura.es
-DTSTAMP:20261129T000000Z
-DTSTART;TZID=Europe/Madrid:20261129T130000
-DTEND;TZID=Europe/Madrid:20261129T160000
-SUMMARY:Ellas y los de siempre
-LOCATION:Sala Rockville\, Av. Brasil 3 / C/ Orense 32
-DESCRIPTION:MISA · Conciertos · Fuera del altar (jazz\, folk\, otros)\nPr
- ecio orientativo: 10 € (compra en la web oficial)\nEntradas: https://con
- ciertos.club/madrid/conciertos/129485\nHorario de misas · La Capilla Oscu
- ra · https://lacapillaoscura.es/
-URL:https://conciertos.club/madrid/conciertos/129485
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:e-20261129-los-fabulosos-cadillacs@lacapillaoscura.es
-DTSTAMP:20261129T000000Z
-DTSTART;TZID=Europe/Madrid:20261129T203000
-DTEND;TZID=Europe/Madrid:20261129T233000
-SUMMARY:Los Fabulosos Cadillacs
-LOCATION:Live Las Ventas
-DESCRIPTION:MISA · Conciertos · Fuera del altar (jazz\, folk\, otros)\nPr
- ecio orientativo: 53\,7 € (compra en la web oficial)\nEntradas: https://
- www.laganzua.net/conciertos/los-fabulosos-cadillacs-madrid-1016117\nHorari
- o de misas · La Capilla Oscura · https://lacapillaoscura.es/
-URL:https://www.laganzua.net/conciertos/los-fabulosos-cadillacs-madrid-1016
- 117
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:e-20261129-imperial-triumphant@lacapillaoscura.es
-DTSTAMP:20261129T000000Z
-DTSTART;TZID=Europe/Madrid:20261129T210000
-DTEND;TZID=Europe/Madrid:20261130T000000
-SUMMARY:Imperial Triumphant
-LOCATION:Sala Nazca\, C/ Orense 24
-DESCRIPTION:MISA · Conciertos · Metal y heavy\nPrecio orientativo: sin co
- nfirmar (compra en la web oficial)\nEntradas: https://conciertos.club/madr
- id/conciertos/127686\nHorario de misas · La Capilla Oscura · https://lac
- apillaoscura.es/
-URL:https://conciertos.club/madrid/conciertos/127686
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:e-20261129-gruta-77-ultima-noche@lacapillaoscura.es
-DTSTAMP:20261129T000000Z
-DTSTART;TZID=Europe/Madrid:20261129T210000
-DTEND;TZID=Europe/Madrid:20261130T000000
-SUMMARY:Mamá Ladilla + El Señor que te molesta ★
-LOCATION:Gruta 77 · última noche\, C/ Cuclillo 6
-DESCRIPTION:MISA · Conciertos · Rock y punk\nPrecio orientativo: 17\,60 
- € (compra en la web oficial)\nEntradas: https://conciertos.club/madrid/c
- onciertos/128936\nHorario de misas · La Capilla Oscura · https://lacapil
- laoscura.es/
-URL:https://conciertos.club/madrid/conciertos/128936
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:e-20261201-soen-tribulation-vulkan@lacapillaoscura.es
-DTSTAMP:20261129T000000Z
+DTSTAMP:20261130T000000Z
 DTSTART;TZID=Europe/Madrid:20261201T183000
 DTEND;TZID=Europe/Madrid:20261201T213000
 SUMMARY:Soen + Tribulation + Vulkan
@@ -123,7 +52,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:e-20261201-eluveitie-pain-wolfheart@lacapillaoscura.es
-DTSTAMP:20261129T000000Z
+DTSTAMP:20261130T000000Z
 DTSTART;TZID=Europe/Madrid:20261201T193000
 DTEND;TZID=Europe/Madrid:20261201T223000
 SUMMARY:Eluveitie + Pain + Wolfheart
@@ -137,7 +66,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:e-20261204-papa-roach-landmvrks-sleep-the@lacapillaoscura.es
-DTSTAMP:20261129T000000Z
+DTSTAMP:20261130T000000Z
 DTSTART;TZID=Europe/Madrid:20261204T210000
 DTEND;TZID=Europe/Madrid:20261205T000000
 SUMMARY:Papa Roach + Landmvrks + Sleep Theory
@@ -151,7 +80,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:e-20261205-combichrist-xpq-21@lacapillaoscura.es
-DTSTAMP:20261129T000000Z
+DTSTAMP:20261130T000000Z
 DTSTART;TZID=Europe/Madrid:20261205T200000
 DTEND;TZID=Europe/Madrid:20261205T230000
 SUMMARY:Combichrist + XPQ-21 ★
@@ -165,7 +94,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:e-20261205-elektrokohle@lacapillaoscura.es
-DTSTAMP:20261129T000000Z
+DTSTAMP:20261130T000000Z
 DTSTART;TZID=Europe/Madrid:20261205T210000
 DTEND;TZID=Europe/Madrid:20261206T000000
 SUMMARY:Elektrokohle + Sad Lands
@@ -180,7 +109,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:e-20261205-redrum@lacapillaoscura.es
-DTSTAMP:20261129T000000Z
+DTSTAMP:20261130T000000Z
 DTSTART;TZID=Europe/Madrid:20261205T230000
 DTEND;TZID=Europe/Madrid:20261206T020000
 SUMMARY:RedRum Gothic Club ★
@@ -194,7 +123,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:e-20261205-destruktion-08@lacapillaoscura.es
-DTSTAMP:20261129T000000Z
+DTSTAMP:20261130T000000Z
 DTSTART;TZID=Europe/Madrid:20261205T234500
 DTEND;TZID=Europe/Madrid:20261206T024500
 SUMMARY:Destruktion #08
@@ -208,7 +137,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:e-20261206-dark-entries-asamblea-de-las-s@lacapillaoscura.es
-DTSTAMP:20261129T000000Z
+DTSTAMP:20261130T000000Z
 DTSTART;TZID=Europe/Madrid:20261206T200000
 DTEND;TZID=Europe/Madrid:20261206T230000
 SUMMARY:Dark Entries: Asamblea de las Sombras
@@ -224,7 +153,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:e-20261207-avulsed-carnation-fleshcrawl@lacapillaoscura.es
-DTSTAMP:20261129T000000Z
+DTSTAMP:20261130T000000Z
 DTSTART;TZID=Europe/Madrid:20261207T200000
 DTEND;TZID=Europe/Madrid:20261207T230000
 SUMMARY:Avulsed + Carnation + Fleshcrawl
@@ -238,7 +167,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:e-20261209-arabrot-lost-in-kyiv@lacapillaoscura.es
-DTSTAMP:20261129T000000Z
+DTSTAMP:20261130T000000Z
 DTSTART;TZID=Europe/Madrid:20261209T210000
 DTEND;TZID=Europe/Madrid:20261210T000000
 SUMMARY:Årabrot + Lost in Kyiv
@@ -252,7 +181,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:e-20261211-blinded-by-passion@lacapillaoscura.es
-DTSTAMP:20261129T000000Z
+DTSTAMP:20261130T000000Z
 DTSTART;TZID=Europe/Madrid:20261211T210000
 DTEND;TZID=Europe/Madrid:20261212T000000
 SUMMARY:Blinded by Passion
@@ -266,7 +195,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:e-20261212-saurom-alestorm@lacapillaoscura.es
-DTSTAMP:20261129T000000Z
+DTSTAMP:20261130T000000Z
 DTSTART;TZID=Europe/Madrid:20261212T170000
 DTEND;TZID=Europe/Madrid:20261212T200000
 SUMMARY:Saurom Juglar Fest: Saurom + Alestorm + Dartagnan
@@ -281,7 +210,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:e-20261212-dark-christmas-festival@lacapillaoscura.es
-DTSTAMP:20261129T000000Z
+DTSTAMP:20261130T000000Z
 DTSTART;TZID=Europe/Madrid:20261212T193000
 DTEND;TZID=Europe/Madrid:20261212T223000
 SUMMARY:Dark Christmas Festival ★
@@ -297,7 +226,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:e-20261212-kid-kapichi-demob-happy@lacapillaoscura.es
-DTSTAMP:20261129T000000Z
+DTSTAMP:20261130T000000Z
 DTSTART;TZID=Europe/Madrid:20261212T210000
 DTEND;TZID=Europe/Madrid:20261213T000000
 SUMMARY:Kid Kapichi + Demob Happy
@@ -311,7 +240,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:e-20261218-darkened-nocturn-slaughtercult@lacapillaoscura.es
-DTSTAMP:20261129T000000Z
+DTSTAMP:20261130T000000Z
 DTSTART;TZID=Europe/Madrid:20261218T210000
 DTEND;TZID=Europe/Madrid:20261219T000000
 SUMMARY:Darkened Nocturn Slaughtercult + Nebiros
@@ -325,7 +254,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:e-20261218-fotocopia@lacapillaoscura.es
-DTSTAMP:20261129T000000Z
+DTSTAMP:20261130T000000Z
 DTSTART;TZID=Europe/Madrid:20261218T210000
 DTEND;TZID=Europe/Madrid:20261219T000000
 SUMMARY:Fotocopia
@@ -339,7 +268,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:e-20261218-los-chicos@lacapillaoscura.es
-DTSTAMP:20261129T000000Z
+DTSTAMP:20261130T000000Z
 DTSTART;TZID=Europe/Madrid:20261218T210000
 DTEND;TZID=Europe/Madrid:20261219T000000
 SUMMARY:Los Chicos + The Oddballs + Johnny Casino
@@ -353,7 +282,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:e-20261219-porretas@lacapillaoscura.es
-DTSTAMP:20261129T000000Z
+DTSTAMP:20261130T000000Z
 DTSTART;TZID=Europe/Madrid:20261219T210000
 DTEND;TZID=Europe/Madrid:20261220T000000
 SUMMARY:Porretas
@@ -367,7 +296,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:e-20261226-tardeo-depeche-cure@lacapillaoscura.es
-DTSTAMP:20261129T000000Z
+DTSTAMP:20261130T000000Z
 DTSTART;TZID=Europe/Madrid:20261226T180000
 DTEND;TZID=Europe/Madrid:20261226T210000
 SUMMARY:Tardeo Depeche Mode\, New Order y The Cure
@@ -383,7 +312,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:e-20261226-grey-gallows@lacapillaoscura.es
-DTSTAMP:20261129T000000Z
+DTSTAMP:20261130T000000Z
 DTSTART;TZID=Europe/Madrid:20261226T210000
 DTEND;TZID=Europe/Madrid:20261227T000000
 SUMMARY:Grey Gallows
@@ -397,7 +326,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:e-20261229-fer-cabildo@lacapillaoscura.es
-DTSTAMP:20261129T000000Z
+DTSTAMP:20261130T000000Z
 DTSTART;TZID=Europe/Madrid:20261229T213000
 DTEND;TZID=Europe/Madrid:20261230T003000
 SUMMARY:Fer Cabildo & Los Riffmakers
