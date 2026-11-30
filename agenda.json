@@ -33,7 +33,7 @@
    "genre": "metal",
    "price": null,
    "url": "https://www.planomato.com/es/madrid/p/concierto-soen-madrid",
-   "pick": false
+   "pick": true
   },
   {
    "id": "e-20261201-eluveitie-pain-wolfheart",
@@ -49,6 +49,58 @@
    "pick": false
   },
   {
+   "id": "e-20261201-risk-it-breathing-pit-beef",
+   "date": "2026-12-01",
+   "date_end": null,
+   "time": "20:00",
+   "title": "Risk It + Breathing + Pit Beef",
+   "venue": "Wurlitzer Ballroom",
+   "type": "misa",
+   "genre": "metal",
+   "price": "16,83 €",
+   "url": "https://www.laganzua.net/conciertos/risk-it-madrid-1016976",
+   "pick": false
+  },
+  {
+   "id": "e-20261202-planta-industrial",
+   "date": "2026-12-02",
+   "date_end": null,
+   "time": "21:00",
+   "title": "Planta Industrial",
+   "venue": "Sala Uni",
+   "type": "misa",
+   "genre": "oscuro",
+   "price": null,
+   "url": "https://www.laganzua.net/conciertos/planta-industrial-madrid-1017638",
+   "pick": false
+  },
+  {
+   "id": "e-20261203-city-of-the-sun",
+   "date": "2026-12-03",
+   "date_end": null,
+   "time": "20:00",
+   "title": "City of the Sun",
+   "venue": "Copérnico",
+   "type": "misa",
+   "genre": "rock-punk",
+   "price": "25 €",
+   "url": "https://conciertos.club/madrid/conciertos/123723",
+   "pick": false
+  },
+  {
+   "id": "e-20261203-mikkey-dee-friends-newtron-raf",
+   "date": "2026-12-03",
+   "date_end": null,
+   "time": "20:00",
+   "title": "Mikkey Dee & Friends + Newtron + Rafa Basa DJ",
+   "venue": "Revi Live",
+   "type": "misa",
+   "genre": "rock-punk",
+   "price": null,
+   "url": "https://conciertos.club/madrid/conciertos/126428",
+   "pick": false
+  },
+  {
    "id": "e-20261204-papa-roach-landmvrks-sleep-the",
    "date": "2026-12-04",
    "date_end": null,
@@ -60,6 +112,19 @@
    "price": "59,91 €",
    "url": "https://www.laganzua.net/conciertos/papa-roach-madrid-1016482",
    "pick": false
+  },
+  {
+   "id": "e-20261205-bloodhunter-death-legacy",
+   "date": "2026-12-05",
+   "date_end": null,
+   "time": "19:30",
+   "title": "Bloodhunter + Death & Legacy",
+   "venue": "Sala Uni",
+   "type": "misa",
+   "genre": "metal",
+   "price": "15/20 €",
+   "url": "https://conciertos.club/madrid/conciertos/129565",
+   "pick": true
   },
   {
    "id": "e-20261205-combichrist-xpq-21",
@@ -127,6 +192,19 @@
    "pick": false
   },
   {
+   "id": "e-20261206-this-will-destroy-you-cahill-c",
+   "date": "2026-12-06",
+   "date_end": null,
+   "time": "21:00",
+   "title": "This Will Destroy You + Cahill Costello",
+   "venue": "Sala Nazca",
+   "type": "misa",
+   "genre": "rock-punk",
+   "price": null,
+   "url": "https://conciertos.club/madrid/conciertos/127683",
+   "pick": false
+  },
+  {
    "id": "e-20261207-avulsed-carnation-fleshcrawl",
    "date": "2026-12-07",
    "date_end": null,
@@ -150,6 +228,19 @@
    "genre": "metal",
    "price": "27,50 €",
    "url": "https://conciertos.club/madrid/conciertos/125284",
+   "pick": false
+  },
+  {
+   "id": "e-20261210-lizzy-and-the-banshees-tributo",
+   "date": "2026-12-10",
+   "date_end": null,
+   "time": "21:00",
+   "title": "Lizzy and The Banshees: tributo a Siouxsie & The Banshees",
+   "venue": "Sala El Sol",
+   "type": "misa",
+   "genre": "oscuro",
+   "price": null,
+   "url": "https://conciertos.club/madrid/conciertos",
    "pick": false
   },
   {

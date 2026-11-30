@@ -41,7 +41,7 @@ UID:e-20261201-soen-tribulation-vulkan@lacapillaoscura.es
 DTSTAMP:20261130T000000Z
 DTSTART;TZID=Europe/Madrid:20261201T183000
 DTEND;TZID=Europe/Madrid:20261201T213000
-SUMMARY:Soen + Tribulation + Vulkan
+SUMMARY:Soen + Tribulation + Vulkan ★
 LOCATION:Wagon
 DESCRIPTION:MISA · Conciertos · Metal y heavy\nPrecio orientativo: sin co
  nfirmar (compra en la web oficial)\nEntradas: https://www.planomato.com/es
@@ -65,6 +65,62 @@ URL:https://conciertos.club/madrid/conciertos/124506
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:e-20261201-risk-it-breathing-pit-beef@lacapillaoscura.es
+DTSTAMP:20261130T000000Z
+DTSTART;TZID=Europe/Madrid:20261201T200000
+DTEND;TZID=Europe/Madrid:20261201T230000
+SUMMARY:Risk It + Breathing + Pit Beef
+LOCATION:Wurlitzer Ballroom\, C/ Tres Cruces 12
+DESCRIPTION:MISA · Conciertos · Metal y heavy\nPrecio orientativo: 16\,83
+  € (compra en la web oficial)\nEntradas: https://www.laganzua.net/concie
+ rtos/risk-it-madrid-1016976\nHorario de misas · La Capilla Oscura · http
+ s://lacapillaoscura.es/
+URL:https://www.laganzua.net/conciertos/risk-it-madrid-1016976
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e-20261202-planta-industrial@lacapillaoscura.es
+DTSTAMP:20261130T000000Z
+DTSTART;TZID=Europe/Madrid:20261202T210000
+DTEND;TZID=Europe/Madrid:20261203T000000
+SUMMARY:Planta Industrial
+LOCATION:Sala Uni
+DESCRIPTION:MISA · Conciertos · Oscuro (goth · darkwave · EBM · post-p
+ unk)\nPrecio orientativo: sin confirmar (compra en la web oficial)\nEntrad
+ as: https://www.laganzua.net/conciertos/planta-industrial-madrid-1017638\n
+ Horario de misas · La Capilla Oscura · https://lacapillaoscura.es/
+URL:https://www.laganzua.net/conciertos/planta-industrial-madrid-1017638
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e-20261203-city-of-the-sun@lacapillaoscura.es
+DTSTAMP:20261130T000000Z
+DTSTART;TZID=Europe/Madrid:20261203T200000
+DTEND;TZID=Europe/Madrid:20261203T230000
+SUMMARY:City of the Sun
+LOCATION:Copérnico\, C/ Fernández de los Ríos 67
+DESCRIPTION:MISA · Conciertos · Rock y punk\nPrecio orientativo: 25 € (
+ compra en la web oficial)\nEntradas: https://conciertos.club/madrid/concie
+ rtos/123723\nHorario de misas · La Capilla Oscura · https://lacapillaosc
+ ura.es/
+URL:https://conciertos.club/madrid/conciertos/123723
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e-20261203-mikkey-dee-friends-newtron-raf@lacapillaoscura.es
+DTSTAMP:20261130T000000Z
+DTSTART;TZID=Europe/Madrid:20261203T200000
+DTEND;TZID=Europe/Madrid:20261203T230000
+SUMMARY:Mikkey Dee & Friends + Newtron + Rafa Basa DJ
+LOCATION:Revi Live\, C/ Los Cavilas 4
+DESCRIPTION:MISA · Conciertos · Rock y punk\nPrecio orientativo: sin conf
+ irmar (compra en la web oficial)\nEntradas: https://conciertos.club/madrid
+ /conciertos/126428\nHorario de misas · La Capilla Oscura · https://lacap
+ illaoscura.es/
+URL:https://conciertos.club/madrid/conciertos/126428
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:e-20261204-papa-roach-landmvrks-sleep-the@lacapillaoscura.es
 DTSTAMP:20261130T000000Z
 DTSTART;TZID=Europe/Madrid:20261204T210000
@@ -76,6 +132,20 @@ DESCRIPTION:MISA · Conciertos · Metal y heavy\nPrecio orientativo: 59\,91
  rtos/papa-roach-madrid-1016482\nHorario de misas · La Capilla Oscura · h
  ttps://lacapillaoscura.es/
 URL:https://www.laganzua.net/conciertos/papa-roach-madrid-1016482
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e-20261205-bloodhunter-death-legacy@lacapillaoscura.es
+DTSTAMP:20261130T000000Z
+DTSTART;TZID=Europe/Madrid:20261205T193000
+DTEND;TZID=Europe/Madrid:20261205T223000
+SUMMARY:Bloodhunter + Death & Legacy ★
+LOCATION:Sala Uni
+DESCRIPTION:MISA · Conciertos · Metal y heavy\nPrecio orientativo: 15/20 
+ € (compra en la web oficial)\nEntradas: https://conciertos.club/madrid/c
+ onciertos/129565\nHorario de misas · La Capilla Oscura · https://lacapil
+ laoscura.es/
+URL:https://conciertos.club/madrid/conciertos/129565
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -152,6 +222,20 @@ URL:https://www.gotifiestas.com/eventos/dark-entries-asamblea-de-las-sombra
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:e-20261206-this-will-destroy-you-cahill-c@lacapillaoscura.es
+DTSTAMP:20261130T000000Z
+DTSTART;TZID=Europe/Madrid:20261206T210000
+DTEND;TZID=Europe/Madrid:20261207T000000
+SUMMARY:This Will Destroy You + Cahill Costello
+LOCATION:Sala Nazca\, C/ Orense 24
+DESCRIPTION:MISA · Conciertos · Rock y punk\nPrecio orientativo: sin conf
+ irmar (compra en la web oficial)\nEntradas: https://conciertos.club/madrid
+ /conciertos/127683\nHorario de misas · La Capilla Oscura · https://lacap
+ illaoscura.es/
+URL:https://conciertos.club/madrid/conciertos/127683
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:e-20261207-avulsed-carnation-fleshcrawl@lacapillaoscura.es
 DTSTAMP:20261130T000000Z
 DTSTART;TZID=Europe/Madrid:20261207T200000
@@ -177,6 +261,20 @@ DESCRIPTION:MISA · Conciertos · Metal y heavy\nPrecio orientativo: 27\,50
  conciertos/125284\nHorario de misas · La Capilla Oscura · https://lacapi
  llaoscura.es/
 URL:https://conciertos.club/madrid/conciertos/125284
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e-20261210-lizzy-and-the-banshees-tributo@lacapillaoscura.es
+DTSTAMP:20261130T000000Z
+DTSTART;TZID=Europe/Madrid:20261210T210000
+DTEND;TZID=Europe/Madrid:20261211T000000
+SUMMARY:Lizzy and The Banshees: tributo a Siouxsie & The Banshees
+LOCATION:Sala El Sol\, C/ Jardines 3
+DESCRIPTION:MISA · Conciertos · Oscuro (goth · darkwave · EBM · post-p
+ unk)\nPrecio orientativo: sin confirmar (compra en la web oficial)\nEntrad
+ as: https://conciertos.club/madrid/conciertos\nHorario de misas · La Capi
+ lla Oscura · https://lacapillaoscura.es/
+URL:https://conciertos.club/madrid/conciertos
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

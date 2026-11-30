@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//La Capilla Oscura//Horario de misas//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:City of the Sun
+X-WR-TIMEZONE:Europe/Madrid
+BEGIN:VTIMEZONE
+TZID:Europe/Madrid
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:e-20261203-city-of-the-sun@lacapillaoscura.es
+DTSTAMP:20261130T000000Z
+DTSTART;TZID=Europe/Madrid:20261203T200000
+DTEND;TZID=Europe/Madrid:20261203T230000
+SUMMARY:City of the Sun
+LOCATION:Copérnico\, C/ Fernández de los Ríos 67
+DESCRIPTION:MISA · Conciertos · Rock y punk\nPrecio orientativo: 25 € (
+ compra en la web oficial)\nEntradas: https://conciertos.club/madrid/concie
+ rtos/123723\nHorario de misas · La Capilla Oscura · https://lacapillaosc
+ ura.es/
+URL:https://conciertos.club/madrid/conciertos/123723
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
