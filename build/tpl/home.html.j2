@@ -14,7 +14,7 @@
     <p class="hero-motto">Colto a la música</p>
 {% endcall %}
 
-<div class="wrap dash">
+<div class="wrap dash{{ ' has-news' if news_home }}">
   {# ---- this week: the main thing #}
   <section class="card c-week" aria-labelledby="h-week">
     <div class="card-h">
@@ -32,6 +32,15 @@
     <p class="card-f"><a class="btn" href="/agenda/">Ver los {{ cur.count }} planes de la semana</a>{% if next_week %}<a class="btn ghost" href="/agenda/#{{ next_week.id }}">Semana que viene ({{ next_week.count }})</a>{% endif %}</p>
   </section>
 
+  {# ---- latest news from La Sacristía (§15.3.7): only when there are published noticias #}
+  {% if news_home %}
+  <section class="card c-news" aria-labelledby="h-news">
+    <div class="card-h"><h2 id="h-news" class="card-t">Últimas noticias</h2><a class="more-l" href="/noticias/">Todas<span aria-hidden="true"> →</span></a></div>
+    <ul class="nw-list">
+      {% for n in news_home %}<li>{{ m.news_row(n) }}</li>{% endfor %}
+    </ul>
+  </section>
+  {% endif %}
   {# ---- latest crónica #}
   {% set c = cronicas[0] %}
   <article class="card c-cro" aria-labelledby="h-cro">

@@ -1,0 +1,46 @@
+/* lacapillaoscura.es v2 · styles for what comes from La Sacristía's feed (contract §15.3.7): Últimas noticias on
+   Inicio, /noticias/, one page per noticia, and page texts in the mini-format (paragraphs, bullets, bold, links).
+   Loaded ONLY on builds whose feed has noticias or page texts, so a build without them stays byte-identical.
+   Same brand as site.css: black #0B0A09 · bone #EDE6D6 · red #A61E22, min text 16 px, tap targets >= 44 px. */
+
+/* ---------- mini-format text (page texts + noticia bodies) */
+.rt > * + *,.nt-txt > * + *{margin-top:12px}
+.rt-ul{list-style:none;padding:0}
+.rt-ul li{position:relative;padding-left:22px;margin-top:6px}
+.rt-ul li::before{content:"";position:absolute;left:4px;top:.55em;width:8px;height:8px;background:var(--red-hi);transform:rotate(45deg)}
+.rt-a{overflow-wrap:anywhere;word-break:break-word}
+.rt strong,.nt-txt strong{font-weight:700;color:#fff}
+
+/* ---------- Inicio: Últimas noticias (sits next to the week on wide screens; no holes in the grid) */
+.nw-list li + li{border-top:1px solid var(--line)}
+.nw-it{display:grid;grid-template-columns:88px minmax(0,1fr);gap:12px;align-items:center;padding:10px 0;min-height:var(--tap);
+  text-decoration:none;color:var(--bone)}
+.nw-it.nw-np{grid-template-columns:minmax(0,1fr)}
+.nw-it img{display:block;width:88px;height:88px;object-fit:cover;border:1px solid var(--line);background:#000}
+.nw-tx{display:flex;flex-direction:column;gap:4px;min-width:0}
+.nw-d{font:700 16px/1.1 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--ash)}
+.nw-t{font:700 20px/1.2 var(--sans);overflow-wrap:anywhere}
+.nw-it:hover .nw-t{text-decoration:underline}
+@media (min-width:700px){.has-news .c-news{grid-column:1/-1}}
+@media (min-width:1040px){.has-news .c-week{grid-column:span 7}.has-news .c-news{grid-column:span 5}
+  .has-news .c-cro,.has-news .c-suena,.has-news .c-saber,.has-news .c-templos{grid-column:span 4}
+  .has-news .c-tienda{grid-column:span 8}}
+
+/* ---------- /noticias/ list (same cards as Crónicas) */
+.nt-np{grid-template-columns:minmax(0,1fr)!important}
+.pg-noticias .feed-it + .feed-it{margin-top:var(--gap)}
+.nt-t{font-size:clamp(36px,4.6vw,56px);overflow-wrap:anywhere}
+.nt-x{font:400 19px/1.45 var(--serif)}
+
+/* ---------- one noticia */
+.nt{padding-top:26px;padding-bottom:8px}
+.nt-head{padding-bottom:16px;border-bottom:3px solid var(--bone)}
+.nt-h{margin-top:12px;font:400 clamp(44px,8vw,88px)/.92 var(--display);overflow-wrap:anywhere}
+.nt-grid{display:grid;grid-template-columns:1fr;gap:var(--gap);margin-top:var(--gap)}
+@media (min-width:900px){.nt-grid{grid-template-columns:minmax(0,5fr) minmax(0,6fr);align-items:start}}
+.nt-fig{margin:0;background:#000;border:1px solid var(--line)}
+.nt-fig img{display:block;width:100%;height:auto}
+.nt-body{display:flex;flex-direction:column;gap:var(--gap)}
+.nt-txt{font:400 20px/1.5 var(--serif)}
+.nt-ev .mini-h{margin-top:0}
+.nt-ev-t{font:700 22px/1.2 var(--sans)}

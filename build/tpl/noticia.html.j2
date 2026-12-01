@@ -1,0 +1,38 @@
+{% extends 'base.html.j2' %}
+{% block title %}{{ n.title }} | La Capilla Oscura{% endblock %}
+{% block description %}{{ n.description }}{% endblock %}
+{% block bodyclass %}noticia{% endblock %}
+{% block meta %}
+<link rel="canonical" href="{{ site }}{{ n.url }}">
+<meta property="og:type" content="article">
+<meta property="og:url" content="{{ site }}{{ n.url }}">
+<meta property="og:title" content="{{ n.title }}">
+<meta property="og:description" content="{{ n.description }}">
+{% if n.photo %}<meta property="og:image" content="{{ site }}{{ n.photo.src }}"><meta property="og:image:width" content="{{ n.photo.w }}"><meta property="og:image:height" content="{{ n.photo.h }}">{% if n.photo.alt %}<meta property="og:image:alt" content="{{ n.photo.alt }}">{% endif %}<meta name="twitter:card" content="summary_large_image">{% endif %}
+{% endblock %}
+{% block body %}
+<main id="main">
+<article class="nt wrap-n" aria-labelledby="nt-h">
+  <header class="nt-head">
+    <p class="feed-k">{{ m.stamp('Noticia') }} <span class="muted">Publicada el {{ n.date_label }}</span></p>
+    <h1 id="nt-h" class="nt-h">{{ n.title }}</h1>
+  </header>
+  <div class="nt-grid{{ ' nt-np' if not n.photo }}">
+    {% if n.photo %}<figure class="nt-fig"><img src="{{ n.photo.src }}" alt="{{ n.photo.alt }}" width="{{ n.photo.w }}" height="{{ n.photo.h }}"></figure>{% endif %}
+    <div class="nt-body">
+      {% if n.body %}<div class="nt-txt">{{ n.body|rich(None) }}</div>{% endif %}
+      {% if n.event %}
+      <section class="card nt-ev" aria-labelledby="h-ev">
+        <h2 class="mini-h" id="h-ev">{{ m.candle(18) }} En la agenda</h2>
+        <p class="nt-ev-t">{{ n.event.title }}</p>
+        <p class="muted">{{ n.event.when }}{% if n.event.venue %} · {{ n.event.venue }}{% endif %}</p>
+        {% if n.event.href %}<p class="acts"><a class="btn ghost" href="{{ n.event.href }}">Ver en el horario de misas</a></p>{% endif %}
+      </section>
+      {% endif %}
+      <p class="acts">{% if n.link %}<a class="btn" href="{{ n.link.url }}" rel="noopener external" target="_blank">{{ n.link.label }}<span aria-hidden="true"> ↗</span><span class="sr"> (web externa, abre en otra pestaña)</span></a>{% endif %}{{ m.share(n.wa, n.share_text, site ~ n.url, 'Pásala por WhatsApp', 'esta noticia') }}</p>
+    </div>
+  </div>
+  <p class="back"><a class="btn ghost" href="/noticias/">Todas las noticias</a></p>
+</article>
+</main>
+{% endblock %}

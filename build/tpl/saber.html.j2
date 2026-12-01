@@ -40,7 +40,7 @@
   {% if textos['saber.guias'].text or preview %}
   <section class="card mt soon" aria-labelledby="h-guias">
     <h2 class="card-t" id="h-guias">Guías y escena de Madrid</h2>
-    {% if textos['saber.guias'].text %}<p>{{ textos['saber.guias'].text }}</p>{% else %}<p>{{ m.stamp('Próximamente', 'st-s') }} {{ m.todo(textos['saber.guias'].hint) }}</p>{% endif %}
+    {% if textos['saber.guias'].text %}{{ textos['saber.guias'].text|rich(None) }}{% else %}<p>{{ m.stamp('Próximamente', 'st-s') }} {{ m.todo(textos['saber.guias'].hint) }}</p>{% endif %}
   </section>
   {% endif %}
 </div>

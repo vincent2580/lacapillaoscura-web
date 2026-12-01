@@ -14,6 +14,8 @@
 #       changed, the published site stays as it is (the job goes red on purpose) · 5 = site_guard refused the build
 #       (nothing changed) · other = build/git error (nothing published)
 # Outputs: changed=true|false · site=<dir of the new site>
+# News photos (§15.3.7): the published copies in assets/noticias/ (repo root) are reused by build.py, so a photo is
+# downloaded from La Sacristía only once (the build paces downloads; the /public throttle is 1 request/s).
 set -euo pipefail
 export PYTHONDONTWRITEBYTECODE=1
 
@@ -47,9 +49,11 @@ fi
 if [ -n "${SOURCE_FILE:-}" ]; then SRC=(--source-file "$SOURCE_FILE"); else SRC=(--source-url "${SOURCE_URL:?SOURCE_URL needed}"); fi
 if [ -n "${SITE_FILE:-}" ]; then SIT=(--site-file "$SITE_FILE"); else SIT=(--site-url "${SITE_URL:?SITE_URL needed}"); fi
 read -r -a EXTRA <<< "${BUILD_ARGS:-}"
+PHOTOS=()
+[ -d assets/noticias ] && PHOTOS=(--photo-cache assets/noticias)
 set +e
 "$PY" build/build.py "${SRC[@]}" "${SIT[@]}" --out "$WORK/site" --report "$WORK/build-report.json" \
-  --og-keep assets/og-semana.jpg ${OG[@]+"${OG[@]}"} ${EXTRA[@]+"${EXTRA[@]}"}
+  --og-keep assets/og-semana.jpg ${OG[@]+"${OG[@]}"} ${PHOTOS[@]+"${PHOTOS[@]}"} ${EXTRA[@]+"${EXTRA[@]}"}
 rc=$?
 set -e
 if [ "$rc" != 0 ]; then

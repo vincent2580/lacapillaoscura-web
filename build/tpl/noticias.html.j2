@@ -1,0 +1,28 @@
+{% extends 'base.html.j2' %}
+{% block title %}Noticias | La Capilla Oscura{% endblock %}
+{% block description %}Noticias de La Capilla Oscura: discos, conciertos y lo que pasa en la capilla, en Madrid.{% endblock %}
+{% block meta %}<link rel="canonical" href="{{ site }}/noticias/"><meta property="og:type" content="website"><meta property="og:title" content="Noticias · La Capilla Oscura">{% endblock %}
+{% block body %}
+<main id="main">
+<section class="hero hero-s hero-plain" aria-labelledby="hero-h">
+  <div class="hero-in wrap">
+    {{ m.stamp('Desde la capilla') }}
+    <h1 id="hero-h" class="hero-t">Noticias</h1>
+    <p class="hero-sub">Lo nuevo de La Capilla Oscura.</p>
+  </div>
+</section>
+<div class="wrap feed">
+  {% for n in noticias %}
+  <article class="card feed-it{{ ' nt-np' if not n.photo }}" aria-labelledby="h-{{ n.slug }}">
+    {% if n.photo %}<a class="feed-img" href="{{ n.url }}" tabindex="-1" aria-hidden="true"><img src="{{ n.photo.src }}" alt="" width="{{ n.photo.w }}" height="{{ n.photo.h }}"{% if not loop.first %} loading="lazy"{% endif %}></a>{% endif %}
+    <div class="feed-body">
+      <p class="feed-k">{{ m.stamp('Noticia', 'st-s') }} <span class="muted">{{ n.date_label }}</span></p>
+      <h2 class="feed-t nt-t" id="h-{{ n.slug }}"><a href="{{ n.url }}">{{ n.title }}</a></h2>
+      {% if n.excerpt %}<p class="nt-x">{{ n.excerpt }}</p>{% endif %}
+      <p class="acts"><a class="btn" href="{{ n.url }}">Leer la noticia<span class="sr">: {{ n.title }}</span></a>{{ m.share(n.wa, n.share_text, site ~ n.url, 'Pásala por WhatsApp', n.title) }}</p>
+    </div>
+  </article>
+  {% endfor %}
+</div>
+</main>
+{% endblock %}

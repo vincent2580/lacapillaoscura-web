@@ -60,7 +60,7 @@
 {# a text block only Vincent can write (content/textos.json): his text if present; else an amber placeholder in the
    preview build; else (go-live) nothing at all #}
 {% macro slot(t, preview, cls='note') -%}
-{% if t.text %}<p class="{{ cls }}">{{ t.text }}</p>{% elif preview %}<p class="{{ cls }}">{{ todo(t.hint) }}</p>{% endif %}
+{% if t.text %}{{ t.text|rich(cls) }}{% elif preview %}<p class="{{ cls }}">{{ todo(t.hint) }}</p>{% endif %}
 {%- endmacro %}
 
 {% macro todo(text) -%}<span class="todo">[tu texto{% if text %}: {{ text }}{% endif %}]</span>{%- endmacro %}
@@ -73,4 +73,9 @@
   {% if a.v %}{{ velas(a.v) }}{% endif %}
   <p class="alb-l">{% for name, href in a.links %}<a href="{{ href }}" rel="noopener external" target="_blank">{{ name }}<span class="sr"> (buscar {{ a.album }}, abre en otra pestaña)</span></a>{% endfor %}</p>
 </li>
+{%- endmacro %}
+
+{# one noticia in a short list (Inicio): small picture, date, title #}
+{% macro news_row(n) -%}
+<a class="nw-it{{ ' nw-np' if not n.photo }}" href="{{ n.url }}">{% if n.photo %}<img src="{{ n.photo.src }}" alt="" width="{{ n.photo.w }}" height="{{ n.photo.h }}" loading="lazy">{% endif %}<span class="nw-tx"><span class="nw-d">{{ n.date_label }}</span><span class="nw-t">{{ n.title }}</span></span></a>
 {%- endmacro %}

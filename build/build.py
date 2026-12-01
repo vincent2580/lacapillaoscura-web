@@ -2,7 +2,8 @@
 """La Capilla Oscura · lacapillaoscura.es v2 — the full website, static (generator for GitHub Pages).
 
 Pages: / (Inicio) · /agenda/ · /lo-que-suena/ · /cronicas/ (+ /cronicas/<slug>/) · /saber/ · /templos/ · /tienda/ ·
-/sobre/ · /aviso-legal/ · /privacidad/ · 404.html. Same root files as the v1 site: /agenda.json, /agenda.ics,
+/sobre/ · /aviso-legal/ · /privacidad/ · 404.html (+ /noticias/ and /noticias/<slug>/ when the feed has news).
+Same root files as the v1 site: /agenda.json, /agenda.ics,
 /ics/<id>.ics (calendar subscriptions keep working), CNAME, robots.txt, .nojekyll, /aviso-legal.html (redirect).
 Templos for map apps: /templos/LCO-Templos-Madrid.kml|.kmz|.csv + per-place Google Maps / Apple Maps links.
 
@@ -10,6 +11,10 @@ Data — ONLY La Sacristía's two public feeds (no credentials, nothing private 
   agenda  --source-url https://sacristia.lacapillaoscura.es/public/agenda.json   (contract §5)   or --source-file
   site    --site-url   https://sacristia.lacapillaoscura.es/public/site.json     (contract §14.7) or --site-file
 + content/*.json (the crónica and manifesto texts exactly as published on Instagram) + site-config.json (MYMAPS_URL).
+Phase 3 (§15.3.7): the site feed MAY carry `noticias` (published news, with a photo fetched from La Sacristía's
+/public/news-photo/ route and stored under assets/noticias/) and `textos` (published page texts that override
+content/textos.json). Both are optional: a feed without them (or with them empty) builds exactly the same site as
+before. See noticias.py.
 Both feeds are fetched and checked BEFORE --out is touched: on any problem the build exits 3 and writes nothing, so
 the last good site stays online. The agenda files come from the v1 builder's own functions (lco_agenda.py, vendored
 unchanged by tools/vendor_agenda.py), so agenda.json / agenda.ics / ics/<id>.ics are byte-identical to v1.
@@ -37,6 +42,8 @@ from jinja2 import Environment, FileSystemLoader, select_autoescape  # noqa: E40
 
 import lco_agenda as pb  # noqa: E402  (vendored v1 agenda builder)
 import maps_export as mx  # noqa: E402
+import noticias as nx  # noqa: E402  (§15.3 noticias + textos)
+import site_guard as sg  # noqa: E402  (its refuse-list keeps a bad noticia/texto from blocking the whole site)
 
 HERE = Path(__file__).resolve().parent
 SITE = pb.SITE
@@ -60,7 +67,9 @@ PLACEHOLDER = "[tu texto"
 TEMPLO_KEYS = {"id", "name", "kind", "area", "address", "approx", "lat", "lon", "styles", "info", "status",
                "status_note", "url", "instagram"}
 ESCUCHA_KEYS = {"id", "artist", "album", "year", "heard", "velas", "group", "release_date"}
-SITE_KEYS = {"name", "url", "updated", "templos", "escucha", "edicion"}
+SITE_KEYS = {"name", "url", "updated", "templos", "escucha", "edicion", "noticias", "textos"}  # last two optional
+NOTICIA_KEYS, PHOTO_KEYS, LINK_KEYS, EVENT_KEYS = nx.NOTICIA_KEYS, nx.PHOTO_KEYS, nx.LINK_KEYS, nx.EVENT_KEYS
+NEWS_HOME = 3
 
 
 def d_(s):
@@ -72,9 +81,10 @@ def short_date(d):
 
 
 # ---------------------------------------------------------------- site feed (§14.7)
-def load_site_json(text, origin):
+def load_site_json(text, origin, extras=None):
     """§14.7 JSON -> (templos, escucha, edicion). Malformed file / unknown keys -> SourceError (exit 3);
-    a single malformed item is skipped with a warning (as the agenda builder does)."""
+    a single malformed item is skipped with a warning (as the agenda builder does). The optional §15.3.5 keys
+    `noticias` / `textos` are handed back raw through `extras` (dict) and checked by noticias.py."""
     try:
         data = json.loads(text)
     except json.JSONDecodeError as err:
@@ -123,6 +133,9 @@ def load_site_json(text, origin):
             continue
         escucha.append(x)
     title = data["edicion"].get("title")
+    if extras is not None:
+        extras["noticias"] = data.get("noticias")
+        extras["textos"] = data.get("textos")
     return templos, escucha, {"title": title if isinstance(title, str) and title else "Edición 001"}
 
 
@@ -327,6 +340,14 @@ def main():
     ap.add_argument("--site", default=SITE, help="absolute site URL used in share links and og tags")
     ap.add_argument("--allow-empty", action="store_true", help="build even with 0 events or 0 templos")
     ap.add_argument("--report", help="write a JSON build report here (default: none)")
+    ap.add_argument("--photo-cache", help="published assets/noticias/ folder: <id>-<h>.jpg files there are reused "
+                                          "instead of downloaded (rebuild.sh passes the repo root's copy)")
+    ap.add_argument("--photo-origin", help="origin the noticia photo URLs must use (default: the --site-url origin, "
+                                           "else https://sacristia.lacapillaoscura.es)")
+    ap.add_argument("--photo-pace", type=float, default=1.2,
+                    help="seconds between photo downloads (La Sacristía's /public throttle is 1 request/s)")
+    ap.add_argument("--no-photo-download", action="store_true",
+                    help="use only --photo-cache; a noticia whose photo is not there is published without it")
     a = ap.parse_args()
 
     today = d_(a.today) if a.today else dt.date.today()
@@ -348,10 +369,22 @@ def main():
         if not all_evs and not a.allow_empty:
             raise pb.SourceError(f"{a_origin}: no usable events (never publish an empty agenda)")
         s_origin = a.site_url or a.site_file
-        feed_templos, feed_escucha, edicion = load_site_json(read_source(a.site_url, a.site_file), s_origin)
+        extras = {}
+        feed_templos, feed_escucha, edicion = load_site_json(read_source(a.site_url, a.site_file), s_origin, extras)
         if not feed_templos and not a.allow_empty:
             raise pb.SourceError(f"{s_origin}: no templos (never publish an empty Templos page)")
-    except (pb.SourceError, OSError, UnicodeDecodeError) as err:
+        if a.photo_origin:
+            photo_origin = a.photo_origin.rstrip("/")
+        elif a.site_url:
+            u = urllib.parse.urlsplit(a.site_url)
+            photo_origin = f"{u.scheme}://{u.netloc}"
+        else:
+            photo_origin = "https://sacristia.lacapillaoscura.es"
+        feed_noticias = nx.parse_noticias(extras.get("noticias"), s_origin, photo_origin, sg.leak_hit)
+        textos_ids = [k for k in json.loads((HERE / "content" / "textos.json").read_text(encoding="utf-8"))
+                      if not k.startswith("_")]
+        feed_textos = nx.parse_textos(extras.get("textos"), s_origin, textos_ids, sg.leak_hit)
+    except (pb.SourceError, nx.SourceError, OSError, UnicodeDecodeError) as err:
         print(f"build: {err} -> nothing written, the current site stays as it is", file=sys.stderr)
         sys.exit(3)
     monday = today - dt.timedelta(days=today.weekday())
@@ -386,6 +419,8 @@ def main():
     manif = json.loads((HERE / "content" / "manifiesto.json").read_text(encoding="utf-8"))
     textos = {k: v for k, v in json.loads((HERE / "content" / "textos.json").read_text(encoding="utf-8")).items()
               if not k.startswith("_")}
+    for k, text in feed_textos.items():  # published in La Sacristía -> overrides the file (hint stays for --preview)
+        textos[k] = {**textos[k], "text": text}
     lis = listening(feed_escucha, today)
 
     # Templos + upcoming public events per templo (matched by venue name)
@@ -425,6 +460,27 @@ def main():
             picks.append({**r, "day": "toda la semana", "past": False})
     next_week = ag["weeks"][1] if len(ag["weeks"]) > 1 else None
 
+    # Noticias (§15.3.7): photos fetched into memory first (paced; cache = the published copies), pages later
+    fetcher = nx.PhotoFetcher(a.photo_cache, a.photo_pace, a.no_photo_download)
+    week_days = {d["date"] for w in ag["weeks"] for d in w["days"]}
+    news = []
+    for x in feed_noticias:
+        url = f"/noticias/{x['slug']}/"
+        ph = fetcher.fetch(x["id"], x["photo"]) if x["photo"] else None
+        ev = None
+        if x["event"]:
+            e = x["event"]
+            ev = {"title": e["title"], "venue": e["venue"], "when": short_date(e["date"]),
+                  "href": f"/agenda/#d-{e['date'].isoformat()}" if e["date"].isoformat() in week_days else ""}
+        excerpt = nx.plain(x["body"], 160)
+        news.append({**x, "url": url, "photo": ph, "event": ev, "excerpt": excerpt,
+                     "date_label": f"{x['date'].day} {MONTHS[x['date'].month - 1]} {x['date'].year}",
+                     "wa": "https://wa.me/?text=" + urllib.parse.quote(f"{x['title']}\n{site}{url}", safe=""),
+                     "share_text": x["title"],
+                     "description": nx.plain(x["body"], 155) or x["title"]})
+    feed_css = bool(news or feed_textos)
+    nav = NAV if not news else NAV[:1] + [("noticias", "Noticias", "/noticias/")] + NAV[1:]
+
     # ------------------------------------------------ write --out (only now)
     out = Path(a.out)
     if out.exists():
@@ -435,15 +491,19 @@ def main():
         shutil.copytree(HERE / "static" / sub, out / "assets" / sub)
     for f in ("site.css", "agenda.js", "lco.js", "templos.js", "lco-mark.svg", "favicon.svg"):
         shutil.copy2(HERE / "static" / f, out / "assets" / f)
+    if feed_css:  # only when the feed brings news / page texts: without them the site stays byte-identical
+        shutil.copy2(HERE / "static" / "feed.css", out / "assets" / "feed.css")
+    fetcher.write(out)
     og, og_note = pb.og_image(ag["monday"], a.og_image, out / "assets", keep)
     if og_note:
         print("  !", og_note, file=sys.stderr)
 
     env = Environment(loader=FileSystemLoader(str(HERE / "tpl")), autoescape=select_autoescape(["html", "j2"]),
                       trim_blocks=True, lstrip_blocks=True)
+    env.filters["rich"] = nx.rich
     ctx = {
         "site": site, "email": EMAIL, "instagram": INSTAGRAM, "tiktok": TIKTOK, "today": today.isoformat(),
-        "nav": NAV, "weeks": ag["weeks"], "months": ag["months"], "cur": cur, "next_week": next_week, "og": og,
+        "nav": nav, "weeks": ag["weeks"], "months": ag["months"], "cur": cur, "next_week": next_week, "og": og,
         "types": [{"id": k, "lit": v[0], "label": v[1]} for k, v in pb.TYPES.items()],
         "genres": [{"id": k, "label": v[0], "long": v[1]} for k, v in pb.GENRES.items()],
         "updated": f"{today.day} {MONTHS_LONG[today.month - 1]} {today.year}", "titular": a.titular,
@@ -453,6 +513,7 @@ def main():
         "strip": strip, "picks": picks, "csp": CSP_BASE.format(img=""), "preview": a.preview,
         "mymaps_url": cfg["MYMAPS_URL"], "exports": exports, "textos": textos,
         "avisame_href": f"mailto:{EMAIL}?subject=" + urllib.parse.quote(AVISAME_SUBJECT, safe=""),
+        "noticias": news, "news_home": news[:NEWS_HOME], "feed_css": feed_css,
     }
     pages = [("home.html.j2", "index.html", "inicio", {}),
              ("agenda.html.j2", "agenda/index.html", "agenda", {}),
@@ -468,6 +529,10 @@ def main():
              ("redirect.html.j2", "aviso-legal.html", "", {"to": "/aviso-legal/"})]
     for c in cron:
         pages.append(("cronica.html.j2", f"cronicas/{c['slug']}/index.html", "cronicas", {"c": c}))
+    if news:
+        pages.append(("noticias.html.j2", "noticias/index.html", "noticias", {}))
+        for x in news:
+            pages.append(("noticia.html.j2", f"noticias/{x['slug']}/index.html", "noticias", {"n": x}))
     for tpl, name, sec, extra in pages:
         p = out / name
         p.parent.mkdir(parents=True, exist_ok=True)
@@ -514,12 +579,15 @@ def main():
            "templos": len(templos), "templos_events_matched": matched,
            "listening_public": {"heard": len(lis["heard"]), "novedades": sum(len(n["albums"]) for n in lis["novedades"]),
                                 "nuevas": len(lis["nuevas"])},
-           "mymaps_url": cfg["MYMAPS_URL"], "og": og, "og_note": og_note, "out": str(out)}
+           "mymaps_url": cfg["MYMAPS_URL"], "og": og, "og_note": og_note, "out": str(out),
+           "noticias": len(news), "noticias_photos": fetcher.stats, "textos_from_feed": sorted(feed_textos)}
     if a.report:
         Path(a.report).parent.mkdir(parents=True, exist_ok=True)
         Path(a.report).write_text(json.dumps(rep, ensure_ascii=False, indent=1, default=str) + "\n", encoding="utf-8")
     print(f"built {out} ({rep['mode']}) · week {cur['label']} ({cur['count']} planes) · {len(published)} events · "
-          f"{len(templos)} templos ({matched} agenda rows matched) · listening {rep['listening_public']}")
+          f"{len(templos)} templos ({matched} agenda rows matched) · listening {rep['listening_public']}"
+          + (f" · noticias {len(news)} (photos {fetcher.stats})" if news else "")
+          + (f" · textos from the feed {sorted(feed_textos)}" if feed_textos else ""))
 
 
 if __name__ == "__main__":
