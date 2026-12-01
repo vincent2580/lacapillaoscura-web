@@ -1,0 +1,670 @@
+{
+ "name": "La Capilla Oscura",
+ "url": "https://lacapillaoscura.es/",
+ "updated": "2026-11-30T09:33:28+01:00",
+ "templos": [
+  {
+   "id": "p-ater-cosmo",
+   "name": "Ater Cosmo",
+   "kind": "tienda",
+   "area": "",
+   "address": "",
+   "approx": true,
+   "lat": 40.4169,
+   "lon": -3.7035,
+   "styles": [
+    "rock-punk",
+    "oscuro"
+   ],
+   "info": "Firmas y showcases acústicos",
+   "status": "abierto",
+   "status_note": "",
+   "url": "",
+   "instagram": ""
+  },
+  {
+   "id": "p-bajo-el-volcan",
+   "name": "Bajo el Volcán",
+   "kind": "tienda",
+   "area": "Lavapiés",
+   "address": "",
+   "approx": true,
+   "lat": 40.40845,
+   "lon": -3.70066,
+   "styles": [
+    "rock-punk",
+    "otros"
+   ],
+   "info": "Firmas y conciertos pequeños",
+   "status": "abierto",
+   "status_note": "",
+   "url": "",
+   "instagram": ""
+  },
+  {
+   "id": "p-barracudas-rock-bar",
+   "name": "Barracudas Rock Bar",
+   "kind": "bar",
+   "area": "Salamanca",
+   "address": "C/ Brescia 19",
+   "approx": false,
+   "lat": 40.43669,
+   "lon": -3.66237,
+   "styles": [
+    "rock-punk",
+    "metal"
+   ],
+   "info": "Bar con conciertos (listados en nov 2026)",
+   "status": "abierto",
+   "status_note": "",
+   "url": "",
+   "instagram": ""
+  },
+  {
+   "id": "p-cadavra-club",
+   "name": "Cadavra Club",
+   "kind": "club",
+   "area": "Gran Vía",
+   "address": "C/ Caballero de Gracia 10",
+   "approx": false,
+   "lat": 40.41946,
+   "lon": -3.70089,
+   "styles": [
+    "oscuro"
+   ],
+   "info": "Alternativo y EBM",
+   "status": "abierto",
+   "status_note": "",
+   "url": "",
+   "instagram": "@cadavra.club"
+  },
+  {
+   "id": "p-cadillac-solitario",
+   "name": "Cadillac Solitario",
+   "kind": "bar",
+   "area": "Fuencarral-El Pardo",
+   "address": "C/ Fermín Caballero 6",
+   "approx": false,
+   "lat": 40.48741,
+   "lon": -3.69957,
+   "styles": [
+    "rock-punk"
+   ],
+   "info": "Conciertos de bar baratos (Sublimado Korrosivo, 10 € con consumición, 21 nov)",
+   "status": "abierto",
+   "status_note": "",
+   "url": "",
+   "instagram": ""
+  },
+  {
+   "id": "p-cafe-la-palma",
+   "name": "Café La Palma",
+   "kind": "sala",
+   "area": "Malasaña",
+   "address": "",
+   "approx": true,
+   "lat": 40.42671,
+   "lon": -3.70423,
+   "styles": [
+    "oscuro",
+    "otros"
+   ],
+   "info": "Indie y darkwave",
+   "status": "abierto",
+   "status_note": "",
+   "url": "https://www.gotifiestas.com/",
+   "instagram": ""
+  },
+  {
+   "id": "p-copernico",
+   "name": "Copérnico The Club",
+   "kind": "club",
+   "area": "Chamberí",
+   "address": "C/ Fernández de los Ríos 67",
+   "approx": false,
+   "lat": 40.43527,
+   "lon": -3.71358,
+   "styles": [
+    "rock-punk"
+   ],
+   "info": "Conciertos punk/rock y sesiones de club de jueves a sábado",
+   "status": "abierto",
+   "status_note": "",
+   "url": "",
+   "instagram": "@copernicotheclub"
+  },
+  {
+   "id": "p-fun-house",
+   "name": "Fun House",
+   "kind": "sala",
+   "area": "Chamberí",
+   "address": "C/ Palafox 8",
+   "approx": false,
+   "lat": 40.4315,
+   "lon": -3.70122,
+   "styles": [
+    "rock-punk"
+   ],
+   "info": "Conciertos baratos desde 8–10 €",
+   "status": "abierto",
+   "status_note": "",
+   "url": "https://conciertos.club/madrid",
+   "instagram": ""
+  },
+  {
+   "id": "p-gruta-77",
+   "name": "Gruta 77",
+   "kind": "sala",
+   "area": "Carabanchel",
+   "address": "C/ Cuclillo 6",
+   "approx": false,
+   "lat": 40.39095,
+   "lon": -3.73149,
+   "styles": [
+    "rock-punk"
+   ],
+   "info": "Punk, garage, rock",
+   "status": "cierra",
+   "status_note": "Cierra tras 26 años: última noche el domingo 29 nov (Mamá Ladilla). La promotora seguirá en otras salas.",
+   "url": "",
+   "instagram": "@gruta_77"
+  },
+  {
+   "id": "p-honky-tonk",
+   "name": "Honky Tonk",
+   "kind": "bar",
+   "area": "Chamberí",
+   "address": "C/ Covarrubias 24",
+   "approx": false,
+   "lat": 40.43024,
+   "lon": -3.69752,
+   "styles": [
+    "rock-punk"
+   ],
+   "info": "Bar con conciertos (listados en nov 2026)",
+   "status": "abierto",
+   "status_note": "",
+   "url": "",
+   "instagram": ""
+  },
+  {
+   "id": "p-killers-discos",
+   "name": "Killer's Discos",
+   "kind": "tienda",
+   "area": "",
+   "address": "",
+   "approx": true,
+   "lat": 40.4169,
+   "lon": -3.7035,
+   "styles": [
+    "metal"
+   ],
+   "info": "Tienda de discos de metal",
+   "status": "abierto",
+   "status_note": "",
+   "url": "",
+   "instagram": ""
+  },
+  {
+   "id": "p-la-metralleta",
+   "name": "Discos La Metralleta",
+   "kind": "tienda",
+   "area": "Sol",
+   "address": "",
+   "approx": true,
+   "lat": 40.41783,
+   "lon": -3.70222,
+   "styles": [
+    "rock-punk",
+    "metal",
+    "oscuro"
+   ],
+   "info": "Vinilo; firmas y showcases",
+   "status": "abierto",
+   "status_note": "",
+   "url": "",
+   "instagram": ""
+  },
+  {
+   "id": "p-la-rebelde-records",
+   "name": "La Rebelde Records",
+   "kind": "tienda",
+   "area": "Puente de Vallecas",
+   "address": "C/ Felipe Fraile 6",
+   "approx": false,
+   "lat": 40.39701,
+   "lon": -3.66592,
+   "styles": [
+    "rock-punk",
+    "oscuro"
+   ],
+   "info": "Nueva (nov 2026): punk, rock, darkwave, goth; vende camisetas",
+   "status": "abierto",
+   "status_note": "",
+   "url": "https://www.timeout.es/madrid/es/noticias/descubrimos-una-nueva-tienda-de-vinilos-y-discos-en-madrid-con-clasicos-de-rock-y-electronica-voces-emergentes-y-sellos-independientes-111226",
+   "instagram": ""
+  },
+  {
+   "id": "p-la-reina-lagarta",
+   "name": "La Reina Lagarta",
+   "kind": "club",
+   "area": "Malasaña",
+   "address": "C/ La Palma 14",
+   "approx": false,
+   "lat": 40.42624,
+   "lon": -3.70269,
+   "styles": [
+    "oscuro"
+   ],
+   "info": "Cabaret freak con noches goth a veces: The Purge Sessions (darkwave, EBM, post-punk)",
+   "status": "abierto",
+   "status_note": "",
+   "url": "https://www.gotifiestas.com/",
+   "instagram": ""
+  },
+  {
+   "id": "p-maravillas-club",
+   "name": "Maravillas Club",
+   "kind": "club",
+   "area": "Malasaña",
+   "address": "C/ San Vicente Ferrer 33",
+   "approx": false,
+   "lat": 40.42576,
+   "lon": -3.70431,
+   "styles": [
+    "rock-punk"
+   ],
+   "info": "Conciertos a 11 €; antes una noche mensual «Remember 80s» (puede estar desactualizado)",
+   "status": "abierto",
+   "status_note": "",
+   "url": "https://conciertos.club/madrid",
+   "instagram": ""
+  },
+  {
+   "id": "p-revi-live",
+   "name": "Revi Live",
+   "kind": "sala",
+   "area": "Vicálvaro",
+   "address": "C/ Los Cavilas 4",
+   "approx": false,
+   "lat": 40.40086,
+   "lon": -3.58972,
+   "styles": [
+    "metal"
+   ],
+   "info": "Unas 500 personas: thrash, death, black. Feria del Disco de Metal Extremo (28 nov)",
+   "status": "abierto",
+   "status_note": "",
+   "url": "https://www.planomato.com/es/madrid/v/revilive",
+   "instagram": ""
+  },
+  {
+   "id": "p-sala-clamores",
+   "name": "Sala Clamores",
+   "kind": "sala",
+   "area": "Chamberí",
+   "address": "C/ Alburquerque 14",
+   "approx": false,
+   "lat": 40.43111,
+   "lon": -3.70099,
+   "styles": [
+    "rock-punk",
+    "otros"
+   ],
+   "info": "Mezcla, cada vez más rock",
+   "status": "abierto",
+   "status_note": "",
+   "url": "",
+   "instagram": "@clamoreslive"
+  },
+  {
+   "id": "p-sala-el-sol",
+   "name": "Sala El Sol",
+   "kind": "sala",
+   "area": "Gran Vía",
+   "address": "C/ Jardines 3",
+   "approx": false,
+   "lat": 40.41898,
+   "lon": -3.70152,
+   "styles": [
+    "rock-punk",
+    "otros"
+   ],
+   "info": "Sala pequeña clásica (indie, rock alternativo)",
+   "status": "abierto",
+   "status_note": "",
+   "url": "",
+   "instagram": "@salaelsol"
+  },
+  {
+   "id": "p-sala-mon-live",
+   "name": "Sala Mon Live",
+   "kind": "sala",
+   "area": "Chamberí",
+   "address": "C/ Hilarión Eslava 36",
+   "approx": false,
+   "lat": 40.43592,
+   "lon": -3.71652,
+   "styles": [
+    "rock-punk"
+   ],
+   "info": "Rock y hard rock",
+   "status": "abierto",
+   "status_note": "",
+   "url": "https://conciertos.club/madrid",
+   "instagram": ""
+  },
+  {
+   "id": "p-sala-nazca",
+   "name": "Sala Nazca",
+   "kind": "sala",
+   "area": "Tetuán (Azca)",
+   "address": "C/ Orense 24",
+   "approx": false,
+   "lat": 40.45138,
+   "lon": -3.69446,
+   "styles": [
+    "oscuro",
+    "metal",
+    "rock-punk"
+   ],
+   "info": "Goth, EBM, metal y hard rock: Dark Christmas Fest (12 dic)",
+   "status": "abierto",
+   "status_note": "",
+   "url": "https://conciertos.club/madrid/locales/sala-nazca",
+   "instagram": ""
+  },
+  {
+   "id": "p-sala-pirandello",
+   "name": "Sala Pirandello",
+   "kind": "sala",
+   "area": "Argüelles",
+   "address": "C/ Ventura Rodríguez 7",
+   "approx": false,
+   "lat": 40.4253,
+   "lon": -3.71372,
+   "styles": [
+    "oscuro"
+   ],
+   "info": "Dark Entries: Spain Goth Day (mayo) y Post-Punk Fest (sept)",
+   "status": "abierto",
+   "status_note": "",
+   "url": "https://xceed.me/en/madrid",
+   "instagram": ""
+  },
+  {
+   "id": "p-sala-rockville",
+   "name": "Sala Rockville",
+   "kind": "sala",
+   "area": "Tetuán (Azca)",
+   "address": "Av. Brasil 3 / C/ Orense 32",
+   "approx": false,
+   "lat": 40.45373,
+   "lon": -3.6945,
+   "styles": [
+    "rock-punk",
+    "metal"
+   ],
+   "info": "Jams gratis y matinales de fin de semana a 6 €",
+   "status": "abierto",
+   "status_note": "",
+   "url": "https://conciertos.club/madrid",
+   "instagram": ""
+  },
+  {
+   "id": "p-sala-silikona",
+   "name": "Sala Silikona",
+   "kind": "sala",
+   "area": "Moratalaz",
+   "address": "",
+   "approx": true,
+   "lat": 40.40593,
+   "lon": -3.64487,
+   "styles": [
+    "metal"
+   ],
+   "info": "Club con más de 30 años: metal extremo y post-metal",
+   "status": "abierto",
+   "status_note": "",
+   "url": "",
+   "instagram": "@salasilikona.conciertos"
+  },
+  {
+   "id": "p-sala-twin-rockola",
+   "name": "Sala Twin / Rockola",
+   "kind": "club",
+   "area": "Chamberí",
+   "address": "C/ Gaztambide 20",
+   "approx": false,
+   "lat": 40.43327,
+   "lon": -3.71554,
+   "styles": [
+    "oscuro"
+   ],
+   "info": "RedRum Gothic Club: sábados, 23:00 (desde ~10 €)",
+   "status": "abierto",
+   "status_note": "",
+   "url": "https://www.instagram.com/redrumgothclub/",
+   "instagram": "@redrumgothclub"
+  },
+  {
+   "id": "p-sala-villanos",
+   "name": "Sala Villanos (ex-Caracol)",
+   "kind": "sala",
+   "area": "Embajadores",
+   "address": "C/ Bernardino Obregón 18",
+   "approx": false,
+   "lat": 40.40394,
+   "lon": -3.70024,
+   "styles": [
+    "rock-punk"
+   ],
+   "info": "La antigua Sala Caracol con otro nombre",
+   "status": "abierto",
+   "status_note": "",
+   "url": "",
+   "instagram": "@salavillanos"
+  },
+  {
+   "id": "p-shoko",
+   "name": "Shoko",
+   "kind": "sala",
+   "area": "La Latina",
+   "address": "C/ Toledo 86",
+   "approx": false,
+   "lat": 40.40882,
+   "lon": -3.71086,
+   "styles": [
+    "rock-punk",
+    "oscuro"
+   ],
+   "info": "Sala mediana",
+   "status": "abierto",
+   "status_note": "",
+   "url": "https://conciertos.club/madrid",
+   "instagram": ""
+  },
+  {
+   "id": "p-siroco",
+   "name": "Siroco",
+   "kind": "sala",
+   "area": "Conde Duque / Malasaña",
+   "address": "C/ San Dimas 3",
+   "approx": false,
+   "lat": 40.42692,
+   "lon": -3.70774,
+   "styles": [
+    "rock-punk",
+    "metal"
+   ],
+   "info": "Carteles a 15 € (rock, metal, stoner)",
+   "status": "abierto",
+   "status_note": "",
+   "url": "",
+   "instagram": "@sirocosala"
+  },
+  {
+   "id": "p-wagon",
+   "name": "Wagon",
+   "kind": "sala",
+   "area": "Chamartín",
+   "address": "",
+   "approx": true,
+   "lat": 40.45899,
+   "lon": -3.67613,
+   "styles": [
+    "metal"
+   ],
+   "info": "Metal y prog",
+   "status": "abierto",
+   "status_note": "",
+   "url": "",
+   "instagram": "@wagon.live"
+  },
+  {
+   "id": "p-wurlitzer-ballroom",
+   "name": "Wurlitzer Ballroom",
+   "kind": "sala",
+   "area": "Gran Vía",
+   "address": "C/ Tres Cruces 12",
+   "approx": false,
+   "lat": 40.41969,
+   "lon": -3.70255,
+   "styles": [
+    "rock-punk",
+    "metal",
+    "oscuro"
+   ],
+   "info": "Conciertos casi cada noche, pequeños y baratos",
+   "status": "abierto",
+   "status_note": "",
+   "url": "https://wurlitzerballroom.com",
+   "instagram": ""
+  }
+ ],
+ "escucha": [
+  {
+   "id": "l-20261118-1830-01",
+   "artist": "The Warning",
+   "album": "Everything's Falling",
+   "year": 2026,
+   "heard": true,
+   "velas": 4.0,
+   "group": "otro",
+   "release_date": null
+  },
+  {
+   "id": "l-20261123-0933-01",
+   "artist": "Leviathan",
+   "album": "Die To This",
+   "year": 2026,
+   "heard": false,
+   "velas": null,
+   "group": "novedad",
+   "release_date": "2026-11-27"
+  },
+  {
+   "id": "l-20261123-0933-02",
+   "artist": "Neal Morse & The Resonance",
+   "album": "River Of Light",
+   "year": 2026,
+   "heard": false,
+   "velas": null,
+   "group": "novedad",
+   "release_date": "2026-11-27"
+  },
+  {
+   "id": "l-20261123-0933-03",
+   "artist": "Revnoir",
+   "album": "Sometimes I Feel You, Sometimes I Don't",
+   "year": 2026,
+   "heard": false,
+   "velas": null,
+   "group": "novedad",
+   "release_date": "2026-11-27"
+  },
+  {
+   "id": "l-20261123-0933-04",
+   "artist": "Molly Hatchet",
+   "album": "Lost Horizon",
+   "year": 2026,
+   "heard": false,
+   "velas": null,
+   "group": "novedad",
+   "release_date": "2026-11-27"
+  },
+  {
+   "id": "l-20261123-0933-05",
+   "artist": "Varios",
+   "album": "Doom Shall Rise: A Tribute To Saint Vitus",
+   "year": 2026,
+   "heard": false,
+   "velas": null,
+   "group": "novedad",
+   "release_date": "2026-11-27"
+  },
+  {
+   "id": "l-20261130-0933-01",
+   "artist": "Eleine",
+   "album": "The Water Taste of Blood",
+   "year": 2026,
+   "heard": false,
+   "velas": null,
+   "group": "novedad",
+   "release_date": "2026-12-04"
+  },
+  {
+   "id": "l-20261130-0933-02",
+   "artist": "Melissa Auf der Maur",
+   "album": "Bass Womb Room",
+   "year": 2026,
+   "heard": false,
+   "velas": null,
+   "group": "novedad",
+   "release_date": "2026-12-04"
+  },
+  {
+   "id": "l-20261130-0933-03",
+   "artist": "Vlad In Tears",
+   "album": "Undead",
+   "year": 2026,
+   "heard": false,
+   "velas": null,
+   "group": "novedad",
+   "release_date": "2026-12-04"
+  },
+  {
+   "id": "l-20261130-0933-04",
+   "artist": "Alcest",
+   "album": "Live At Hellfest 2022",
+   "year": 2026,
+   "heard": false,
+   "velas": null,
+   "group": "novedad",
+   "release_date": "2026-12-04"
+  },
+  {
+   "id": "l-20261130-0933-05",
+   "artist": "Parkway Drive",
+   "album": "Home: Live At The Sydney Opera House",
+   "year": 2026,
+   "heard": false,
+   "velas": null,
+   "group": "novedad",
+   "release_date": "2026-12-04"
+  },
+  {
+   "id": "l-20261130-0933-06",
+   "artist": "Bloodhunter",
+   "album": "Sons of the Abandoned",
+   "year": 2026,
+   "heard": false,
+   "velas": null,
+   "group": "otro",
+   "release_date": null
+  }
+ ],
+ "edicion": {
+  "title": "Edición 001"
+ }
+}
