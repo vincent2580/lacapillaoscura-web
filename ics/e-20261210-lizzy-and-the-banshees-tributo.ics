@@ -24,7 +24,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:e-20261210-lizzy-and-the-banshees-tributo@lacapillaoscura.es
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261202T000000Z
 DTSTART;TZID=Europe/Madrid:20261210T210000
 DTEND;TZID=Europe/Madrid:20261211T000000
 SUMMARY:Lizzy and The Banshees: tributo a Siouxsie & The Banshees
