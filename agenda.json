@@ -36,6 +36,19 @@
    "pick": false
   },
   {
+   "id": "e-20261209-heavenphetamine",
+   "date": "2026-12-09",
+   "date_end": null,
+   "time": "21:00",
+   "title": "Heavenphetamine",
+   "venue": "Wurlitzer Ballroom",
+   "type": "misa",
+   "genre": "rock-punk",
+   "price": "13,54 €",
+   "url": "https://www.laganzua.net/conciertos/heavenphetamine-madrid-1017245",
+   "pick": false
+  },
+  {
    "id": "e-20261209-arabrot-lost-in-kyiv",
    "date": "2026-12-09",
    "date_end": null,
@@ -46,7 +59,7 @@
    "genre": "metal",
    "price": "27,50 €",
    "url": "https://conciertos.club/madrid/conciertos/125284",
-   "pick": false
+   "pick": true
   },
   {
    "id": "e-20261210-lizzy-and-the-banshees-tributo",
@@ -57,7 +70,7 @@
    "venue": "Sala El Sol",
    "type": "misa",
    "genre": "oscuro",
-   "price": null,
+   "price": "24,64 €",
    "url": "https://conciertos.club/madrid/conciertos",
    "pick": false
   },
@@ -85,7 +98,7 @@
    "genre": "metal",
    "price": "54 €",
    "url": "https://www.laganzua.net/conciertos/saurom-juglar-festival-2026-leganes-1015218",
-   "pick": false
+   "pick": true
   },
   {
    "id": "e-20261212-dark-christmas-festival",
@@ -111,6 +124,19 @@
    "genre": "rock-punk",
    "price": "27,56 €",
    "url": "https://conciertos.club/madrid/conciertos/124755",
+   "pick": false
+  },
+  {
+   "id": "e-20261212-verbena-animal",
+   "date": "2026-12-12",
+   "date_end": null,
+   "time": "22:00",
+   "title": "Verbena Animal",
+   "venue": "Sala Clamores",
+   "type": "misa",
+   "genre": "oscuro",
+   "price": "15 €",
+   "url": "https://conciertos.club/madrid/conciertos/129339",
    "pick": false
   },
   {
