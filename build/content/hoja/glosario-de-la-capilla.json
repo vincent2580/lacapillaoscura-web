@@ -1,0 +1,39 @@
+{
+ "id": "glosario-de-la-capilla",
+ "date": "2026-12-15",
+ "time": "19:30",
+ "kind": "glosario",
+ "title": "Glosario de la capilla: cómo hablamos aquí",
+ "dek": "Misa, vigilia, procesión, reliquias, arte sacro y velas: las palabras de La Capilla Oscura, para leer el Horario de misas sin perderte.",
+ "cover": {
+  "word": "Glosario"
+ },
+ "blocks": [
+  {
+   "t": "texto",
+   "text": "En La Capilla Oscura hablamos así. Cada plan del Horario de misas lleva su nombre y su color, y cada crónica, sus velas. Al lado de cada palabra tienes la próxima de la agenda, para estrenarla."
+  },
+  {
+   "t": "glosario",
+   "examples": true
+  },
+  {
+   "t": "texto",
+   "text": "Guárdalo para descifrar el Horario de misas de cada lunes. ¿Qué palabra añadirías al glosario?"
+  },
+  {
+   "t": "botones",
+   "items": [
+    {
+     "label": "Ver el Horario de misas",
+     "href": "/agenda/"
+    },
+    {
+     "label": "Proponer una palabra",
+     "href": "@email"
+    }
+   ]
+  }
+ ],
+ "instagram": true
+}

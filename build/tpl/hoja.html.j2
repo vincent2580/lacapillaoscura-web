@@ -1,0 +1,39 @@
+{% extends 'base.html.j2' %}
+{% import 'hoja_m.j2' as h %}
+{% block title %}La Hoja Parroquial: guías, discos y previas del Madrid rock y metal | La Capilla Oscura{% endblock %}
+{% block description %}La Hoja Parroquial de La Capilla Oscura: cada semana, guías de templos, discos nuevos, previas de conciertos y preguntas del Madrid rock, metal y oscuro.{% endblock %}
+{% block bodyclass %}hoja-ix{% endblock %}
+{% block meta %}
+<link rel="canonical" href="{{ site }}/hoja/">
+<link rel="alternate" type="application/atom+xml" title="La Hoja Parroquial · La Capilla Oscura" href="/hoja/feed.xml">
+<meta property="og:type" content="website">
+<meta property="og:url" content="{{ site }}/hoja/">
+<meta property="og:title" content="La Hoja Parroquial · La Capilla Oscura">
+<meta property="og:description" content="Cada semana: guías de templos, discos nuevos, previas de conciertos y preguntas del Madrid rock y metal.">
+{% set x = hoja|selectattr('og')|first %}{% if x %}<meta property="og:image" content="{{ site }}{{ x.og }}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="{{ x.title }}"><meta name="twitter:card" content="summary_large_image">{% endif %}
+{% endblock %}
+{% block body %}
+<main id="main">
+<section class="hero hero-s hero-plain hj-ix-hero" aria-labelledby="hero-h">
+  <div class="hero-in wrap">
+    {{ m.stamp('Cada semana · Madrid') }}
+    <h1 id="hero-h" class="hj-ix-t">La Hoja Parroquial</h1>
+    <p class="hero-sub">Lo nuevo de la capilla, semana a semana: guías de templos, discos, previas de conciertos y preguntas para ti.</p>
+  </div>
+</section>
+<div class="wrap hj-ix">
+  {% for iss in hoja_issues %}
+  <section class="hj-issue" aria-labelledby="h-{{ iss.monday }}">
+    <div class="sec-h"><h2 id="h-{{ iss.monday }}">Hoja {{ iss.n }} <span class="hj-issue-l">· {{ iss.label }}</span></h2>{% if loop.first %}<a class="more-l" href="/agenda/">Horario de misas<span aria-hidden="true"> →</span></a>{% endif %}</div>
+    {% if loop.first %}
+    {{ h.card(iss['items'][0], True, True) }}
+    {% if iss['items']|length > 1 %}<ul class="hj-grid">{% for y in iss['items'][1:] %}<li>{{ h.card(y) }}</li>{% endfor %}</ul>{% endif %}
+    {% else %}
+    <ul class="hj-grid">{% for y in iss['items'] %}<li>{{ h.card(y) }}</li>{% endfor %}</ul>
+    {% endif %}
+  </section>
+  {% endfor %}
+  <p class="fine-l">Cada lunes, el <a href="/agenda/">Horario de misas</a>; el resto de la semana, una hoja nueva. Síguela en <a href="{{ instagram }}" rel="noopener external" target="_blank">Instagram<span class="sr"> (abre en otra pestaña)</span></a> o con <a href="/hoja/feed.xml">RSS</a>.</p>
+</div>
+</main>
+{% endblock %}

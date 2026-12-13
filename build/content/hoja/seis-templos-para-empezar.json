@@ -1,0 +1,45 @@
+{
+ "id": "seis-templos-para-empezar",
+ "date": "2026-12-18",
+ "time": "19:30",
+ "kind": "guia",
+ "title": "Seis templos para empezar en Madrid",
+ "dek": "Salas donde la música se vive de cerca: seis direcciones para empezar, con su estilo, cómo llegar y sus próximas misas.",
+ "cover": {
+  "img": "wall-riviera",
+  "alt": "Escenario de La Riviera con los focos encendidos antes de un concierto, en blanco y negro"
+ },
+ "blocks": [
+  {
+   "t": "texto",
+   "text": "Si acabas de llegar a la escena de Madrid, o quieres salir de las de siempre, empieza por aquí: seis salas de rock, metal y oscuro donde la música se vive de cerca."
+  },
+  {
+   "t": "templos",
+   "ids": [
+    "p-sala-nazca",
+    "p-wurlitzer-ballroom",
+    "p-sala-el-sol",
+    "p-sala-rockville",
+    "p-revi-live",
+    "p-fun-house"
+   ],
+   "notes": {
+    "p-sala-nazca": "Goth, EBM, metal y hard rock.",
+    "p-wurlitzer-ballroom": "Conciertos casi cada noche, pequeños y baratos.",
+    "p-sala-el-sol": "Sala pequeña clásica: indie y rock alternativo.",
+    "p-sala-rockville": "Jams gratis y matinales de fin de semana.",
+    "p-revi-live": "Unas 500 personas: thrash, death, black.",
+    "p-fun-house": "Conciertos baratos, desde 8–10 €."
+   }
+  },
+  {
+   "t": "mapa"
+  },
+  {
+   "t": "texto",
+   "text": "¿Cuál es tu templo? ¿Falta alguno? Escríbeme y lo añado al mapa."
+  }
+ ],
+ "instagram": true
+}

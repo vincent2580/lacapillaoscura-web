@@ -1,0 +1,21 @@
+{
+ "id": "edicion-001-proximamente",
+ "date": "2026-12-19",
+ "time": "12:00",
+ "kind": "aviso",
+ "title": "Edición 001: de esta capilla saldrá ropa",
+ "dek": "Poca y numerada. La primera edición de ropa de La Capilla Oscura, muy pronto.",
+ "cover": {
+  "word": "001"
+ },
+ "blocks": [
+  {
+   "t": "texto",
+   "text": "Y sí: de esta capilla saldrá ropa. Poca y numerada.\n\nSi quieres enterarte antes que nadie, pulsa Avísame y te avisamos cuando abra. También puedes escribirme «AVÍSAME» por Instagram."
+  },
+  {
+   "t": "edicion"
+  }
+ ],
+ "instagram": true
+}

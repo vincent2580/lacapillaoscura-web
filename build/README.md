@@ -10,13 +10,13 @@ bash build/rebuild.sh                         # what the workflow runs (MODE=bra
 
 | File | What |
 |---|---|
-| `build.py` | the site: pages, agenda files, Templos KML/KMZ/CSV. Fetches and checks both feeds before writing anything (exit 3 = feed unusable, nothing written). Default = public mode: any block whose text is still a placeholder is left out (exit 4 if one slips through); `--preview` shows them |
+| `build.py` | the site: pages, agenda files, Templos KML/KMZ/CSV, `sitemap.xml`. Fetches and checks both feeds before writing anything (exit 3 = feed unusable, nothing written). Default = public mode: any block whose text is still a placeholder is left out (exit 4 if one slips through); `--preview` shows them |
 | `lco_agenda.py` | the v1 agenda builder, vendored unchanged except two default paths (so `agenda.json`, `agenda.ics`, `ics/<id>.ics` keep their exact format) |
 | `maps_export.py` | Google Maps / Apple Maps links, KML/KMZ/CSV |
 | `site_guard.py` | refuses a build with missing pages, private fields, placeholders, a broken KML or a big unexplained shrink; noticias rules (every `<img>` local, nothing from sacristia.*, no e-mail but info@, news photos JPEG without EXIF and used, /noticias/ complete) |
 | `noticias.py` | optional feed keys `noticias` + `textos` (contract §15.3.5, closed shapes), the mini-format renderer (same as La Sacristía's Bitácora), news photos: paced download from `/public/news-photo/<id>?h=`, checks, cache by `<id>-<h>.jpg` (`--photo-cache`; rebuild.sh passes the published `assets/noticias/`) |
 | `tests/` | `python -m pytest build/tests` (fixtures = the public prod feeds of 1 Dec 2026; a feed without the new keys must build the published site byte for byte) |
-| `ig_add.py` | adds Instagram feed posts to **Lo último** (`content/instagram.json` + pictures in `static/ig/`, JPEG without EXIF). Each post appears on the home page and on `/ultimo/` at its own date and time (Europe/Madrid), with the next rebuild; pictures of posts not yet due are not copied to the site |
+| `hoja.py`, `hoja_add.py` | **La Hoja Parroquial** (`/hoja/`): web articles in `content/hoja/<id>.json`, each live at its own date and time (Europe/Madrid) with the next rebuild; blocks drawn from the site's data (Templos, agenda, Lo que suena, crónicas), share cards drawn here (Pillow, site fonts, no EXIF), `/hoja/feed.xml`. Nothing of an article is on the server before its time; a broken one is left out, never stops the rebuild. Guide: `HOJA.md` |
 | `site-config.json` | `MYMAPS_URL`: the public Google My Maps link of "LCO · Templos de Madrid" (empty = downloads only) |
 | `content/` | the crónica and manifesto texts exactly as published on Instagram; `textos.json` = page texts by id (empty = not shown) |
-| `tpl/`, `static/` | templates (`noticias.html.j2`, `noticia.html.j2` only when there is news), CSS/JS (`feed.css` only when the feed brings news or page texts), fonts (SIL OFL, licences included), Leaflet 1.9.4 (BSD-2), images cut from published posts |
+| `tpl/`, `static/` | templates (`noticias.html.j2`, `noticia.html.j2` only when there is news; `hoja*.j2` + `hoja.css` + `static/hoja/` covers only once an article is live), CSS/JS (`feed.css` only when the feed brings news or page texts), fonts (SIL OFL, licences included), Leaflet 1.9.4 (BSD-2), images cut from published posts |
