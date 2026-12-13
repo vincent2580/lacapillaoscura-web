@@ -1,0 +1,45 @@
+{
+ "id": "yonaka-sala-nazca-17-marzo",
+ "date": "2026-12-17",
+ "time": "19:30",
+ "kind": "previa",
+ "title": "YONAKA vuelve a Madrid: 17 de marzo, Sala Nazca",
+ "dek": "En noviembre fueron los teloneros de The Pretty Reckless en La Riviera. En marzo vienen con su propia gira.",
+ "cover": {
+  "img": "hoja/yonaka-la-riviera-2026",
+  "alt": "YONAKA en el escenario de La Riviera, como teloneros de The Pretty Reckless, bajo luz azul",
+  "credit": "Foto: fotograma de mi vídeo de YONAKA en La Riviera, 9 de noviembre de 2026."
+ },
+ "blocks": [
+  {
+   "t": "cita",
+   "text": "En noviembre eran los teloneros de The Pretty Reckless en La Riviera. Me ganaron.",
+   "who": "La Capilla Oscura"
+  },
+  {
+   "t": "texto",
+   "text": "El 17 de marzo vuelven a Madrid con su propia gira, en la Sala Nazca. Faltan tres meses: tiempo de sobra para hacer los deberes con sus discos."
+  },
+  {
+   "t": "concierto",
+   "title": "YONAKA",
+   "date": "2027-03-17",
+   "templo": "p-sala-nazca"
+  },
+  {
+   "t": "cronica",
+   "slug": "the-pretty-reckless-la-riviera-2026-11-09",
+   "text": "Aquella noche en La Riviera, con YONAKA y DOUG de teloneros, está en la crónica Nº 001."
+  },
+  {
+   "t": "botones",
+   "items": [
+    {
+     "label": "Ver el vídeo en Instagram",
+     "href": "@instagram"
+    }
+   ]
+  }
+ ],
+ "instagram": true
+}

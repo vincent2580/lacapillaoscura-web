@@ -1,0 +1,47 @@
+{% extends 'base.html.j2' %}
+{% import 'hoja_m.j2' as h %}
+{% block title %}{{ x.title }} | La Hoja Parroquial · La Capilla Oscura{% endblock %}
+{% block description %}{{ x.dek or x.title }}{% endblock %}
+{% block bodyclass %}hoja-art{% endblock %}
+{% block meta %}
+<link rel="canonical" href="{{ site }}{{ x.url }}">
+<link rel="alternate" type="application/atom+xml" title="La Hoja Parroquial · La Capilla Oscura" href="/hoja/feed.xml">
+<meta property="og:type" content="article">
+<meta property="og:url" content="{{ site }}{{ x.url }}">
+<meta property="og:title" content="{{ x.title }}">
+<meta property="og:description" content="{{ x.dek or x.title }}">
+{% if x.og %}<meta property="og:image" content="{{ site }}{{ x.og }}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="{{ x.title }}"><meta name="twitter:card" content="summary_large_image">{% endif %}
+<meta property="article:published_time" content="{{ x.iso }}">
+<script type="application/ld+json">{{ {"@context": "https://schema.org", "@type": "Article", "headline": x.title, "description": x.dek or x.title, "datePublished": x.iso, "image": (site ~ x.og) if x.og else (site ~ x.cover.src if x.cover.src else none), "inLanguage": "es", "mainEntityOfPage": site ~ x.url, "author": {"@type": "Organization", "name": "La Capilla Oscura", "url": site ~ "/"}, "publisher": {"@type": "Organization", "name": "La Capilla Oscura", "url": site ~ "/"}}|tojson }}</script>
+{% endblock %}
+{% block body %}
+<main id="main">
+<article class="hj-art" aria-labelledby="hj-h">
+  <header class="hj-hero{{ ' hj-hero-type' if not x.cover.src }}">
+    {% if x.cover.src %}<img class="hj-hero-img" src="{{ x.cover.src }}" srcset="{{ x.cover.small }} 720w, {{ x.cover.src }} 1080w" sizes="100vw" alt="{{ x.cover.alt }}" width="{{ x.cover.w }}" height="{{ x.cover.h }}">
+    {% else %}<span class="hj-hero-w" aria-hidden="true">{{ x.cover.word }}</span>{% endif %}
+    <div class="hj-hero-in wrap-n">
+      <p class="hj-kick"><a class="hj-brand" href="/hoja/">La Hoja Parroquial</a>{{ m.stamp(x.stamp) }}</p>
+      <h1 id="hj-h" class="hj-t">{{ x.title }}</h1>
+      {% if x.dek %}<p class="hj-dek">{{ x.dek }}</p>{% endif %}
+      <p class="hj-by"><time datetime="{{ x.iso }}">{{ x.date_long|capitalize }}</time><i aria-hidden="true"></i><span>{{ x.minutes }} min de lectura</span><i aria-hidden="true"></i><span>{{ x.issue }}</span></p>
+    </div>
+  </header>
+  <div class="hj-body wrap-n">
+    {% for b in x.body %}{{ h.block(b, x, hctx) }}{% endfor %}
+    {% if x.cover.credit %}<p class="hj-credit">{{ x.cover.credit }}</p>{% endif %}
+    <footer class="hj-share">
+      <p class="mini-h">¿Te sirve? Pásala</p>
+      <p class="acts">{{ m.share(x.wa, x.title, site ~ x.url, 'Pásala por WhatsApp', x.title) }}<a class="btn ghost" href="{{ x.sec_href }}">Más en {{ x.sec_label }}<span aria-hidden="true"> →</span></a></p>
+      {% if x.instagram %}<p class="hj-fine">También en Instagram: <a href="{{ instagram }}" rel="noopener external" target="_blank">@lacapillaoscura<span class="sr"> (abre en otra pestaña)</span></a>.</p>{% endif %}
+    </footer>
+  </div>
+  {% if x.related %}
+  <section class="wrap-n hj-rel" aria-labelledby="h-rel">
+    <div class="sec-h"><h2 id="h-rel">Sigue leyendo</h2><a class="more-l" href="/hoja/">Toda La Hoja<span aria-hidden="true"> →</span></a></div>
+    <ul class="hj-grid">{% for y in x.related %}<li>{{ h.card(y) }}</li>{% endfor %}</ul>
+  </section>
+  {% endif %}
+</article>
+</main>
+{% endblock %}

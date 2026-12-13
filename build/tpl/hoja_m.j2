@@ -1,0 +1,129 @@
+{# La Hoja Parroquial: covers, cards and the article blocks (build/hoja.py resolves the data) #}
+{% import 'macros.j2' as m %}
+
+{% macro cover(x, sizes='(min-width: 900px) 40vw, 100vw', eager=False) -%}
+{% if x.cover.src %}<span class="hj-cv"><img src="{{ x.cover.small }}" srcset="{{ x.cover.small }} 720w, {{ x.cover.src }} 1080w" sizes="{{ sizes }}" alt="" width="{{ x.cover.w }}" height="{{ x.cover.h }}"{% if not eager %} loading="lazy"{% endif %}></span>
+{%- else %}<span class="hj-cv hj-cv-type" aria-hidden="true"><span class="hj-cv-w">{{ x.cover.word }}</span></span>{% endif %}
+{%- endmacro %}
+
+{% macro card(x, big=False, eager=False) -%}
+<a class="hj-card{{ ' hj-card-big' if big }}" href="{{ x.url }}">
+  {{ cover(x, '(min-width: 1100px) 620px, (min-width: 900px) 55vw, 100vw' if big else '(min-width: 1100px) 380px, (min-width: 640px) 50vw, 100vw', eager) }}
+  <span class="hj-card-b">
+    <span class="hj-meta">{{ m.stamp(x.stamp, 'st-s') }}<span>{{ x.date_short }}</span></span>
+    <span class="hj-card-t">{{ x.title }}</span>
+    {% if x.dek %}<span class="hj-card-d">{{ x.dek }}</span>{% endif %}
+    <span class="hj-more">Leer<span class="sr">: {{ x.title }}</span><span aria-hidden="true"> →</span></span>
+  </span>
+</a>
+{%- endmacro %}
+
+{% macro row(x) -%}
+<a class="hj-row" href="{{ x.url }}">{{ cover(x, '180px') }}<span class="hj-row-b"><span class="hj-meta"><span class="hj-meta-k">{{ x.stamp }}</span><span>{{ x.date_short }}</span></span><span class="hj-row-t">{{ x.title }}</span></span></a>
+{%- endmacro %}
+
+{# ------------------------------------------------------------------ blocks #}
+{% macro block(b, x, ctx) -%}
+{% if b.t == 'texto' %}
+<div class="hj-tx">{{ b.html }}</div>
+{% elif b.t == 'titulo' %}
+<h2 class="hj-h2" id="{{ b.id }}">{{ b.text }}</h2>
+{% elif b.t == 'cita' %}
+<blockquote class="hj-q"><p>«{{ b.text }}»</p>{% if b.who %}<footer>{{ b.who }}</footer>{% endif %}</blockquote>
+{% elif b.t == 'templos' %}
+<ol class="hj-tp hj-wide">
+  {% for p in b.places %}
+  <li class="card hj-tp-it">
+    <p class="hj-tp-n" aria-hidden="true">{{ p.n }}</p>
+    <div class="hj-tp-b">
+      <p class="tp-k"><span class="kind kind-{{ p.kind }}">{{ p.kind_label }}</span>{% if p.status == 'cierra' %} {{ m.stamp('Cierra', 'st-s') }}{% elif p.status == 'cerrado' %} {{ m.stamp('Cerrado', 'st-s') }}{% endif %}</p>
+      <h3 class="hj-tp-t">{{ p.name }}</h3>
+      <p class="tp-a">{% if p.address %}{{ p.address }}{% if p.area %} · {{ p.area }}{% endif %}{% else %}{{ p.area or 'Madrid' }} <span class="muted">· ubicación aproximada</span>{% endif %}</p>
+      {% if p.styles %}<p class="tp-s">{{ p.styles|join(' · ') }}</p>{% endif %}
+      {% if p.note or p.info %}<p class="hj-tp-i">{{ p.note or p.info }}</p>{% endif %}
+      {% if p.next %}<div class="tp-n"><p class="mini-h">Próximas misas</p><ul>{% for e in p.next[:3] %}<li><a href="/agenda/#e-{{ e.id }}">{{ e.when }} · {{ e.title }}</a></li>{% endfor %}</ul></div>{% endif %}
+      <p class="tp-m"><a href="{{ p.google }}" rel="noopener external" target="_blank">Google Maps<span aria-hidden="true"> ↗</span><span class="sr">: {{ p.name }} (abre en otra pestaña)</span></a><a href="{{ p.apple }}" rel="noopener external" target="_blank">Apple Maps<span aria-hidden="true"> ↗</span><span class="sr">: {{ p.name }} (abre en otra pestaña)</span></a>{% if p.instagram_url %}<a href="{{ p.instagram_url }}" rel="noopener external" target="_blank">Instagram<span class="sr"> de {{ p.name }} (abre en otra pestaña)</span></a>{% elif p.url %}<a href="{{ p.url }}" rel="noopener external" target="_blank">{{ p.url_label }}<span class="sr"> (web de {{ p.name }}, abre en otra pestaña)</span></a>{% endif %}</p>
+    </div>
+  </li>
+  {% endfor %}
+</ol>
+{% elif b.t == 'semana' %}
+<section class="hj-sem hj-wide"{% if b.title %} aria-labelledby="{{ b.hid }}"{% else %} aria-label="Horario de misas, {{ b.range }}"{% endif %}>
+  <div class="hj-sem-h">{% if b.title %}<h2 class="hj-h2" id="{{ b.hid }}">{{ b.title }}</h2>{% endif %}<span class="wk">{{ m.candle(22) }}<span>Madrid · {{ b.range }}</span></span></div>
+  {% for d in b.days %}
+  <div class="day{{ ' past' if d.past }}">
+    <h3 class="dl" aria-label="{{ d.label }}"><span class="wd" aria-hidden="true">{{ d.wd }}</span><span class="dn" aria-hidden="true">{{ d.n }}</span></h3>
+    <ul class="evs">{% for r in d.rows %}{{ m.ev(r) }}{% endfor %}</ul>
+  </div>
+  {% endfor %}
+  {% if b.allweek %}
+  <div class="day aw">
+    <p class="awh"><i aria-hidden="true"></i>Toda la semana</p>
+    <ul class="evs">{% for r in b.allweek %}{{ m.ev(r, True) }}{% endfor %}</ul>
+  </div>
+  {% endif %}
+  {% if not b.count %}<p class="empty">{{ b.empty }}</p>{% endif %}
+  {% if b.hint %}<p class="hj-fine">Toca un plan para ver las entradas, invitar a alguien («¿Vamos?») o añadirlo a tu calendario. Precios orientativos: compra siempre en la web oficial.</p>{% endif %}
+</section>
+{% elif b.t == 'discos' %}
+<section class="hj-discos">
+  {% if b.label %}<p class="mini-h">{{ b.label }}</p>{% endif %}
+  <ul class="albs albs-c">{% for a in b['items'] %}{{ m.album(a) }}{% endfor %}</ul>
+</section>
+{% elif b.t == 'glosario' %}
+<dl class="hj-glos">
+  {% for t in b.terms %}<div class="hj-g"><dt><i class="dot d-{{ t.id }}" aria-hidden="true"></i>{{ t.word }}</dt><dd><span class="hj-g-m">{{ t.meaning }}</span>{% if t.ex %}<a class="hj-g-ex" href="{{ t.ex.href }}"><span class="hj-g-k">La próxima</span> {{ t.ex.title }}{% if t.ex.venue %} · {{ t.ex.venue }}{% endif %} · {{ t.ex.when }}</a>{% endif %}</dd></div>
+  {% endfor %}<div class="hj-g"><dt>{{ m.star(False) }} Iría</dt><dd><span class="hj-g-m">Mi recomendación de la semana</span><a class="hj-g-ex" href="/agenda/"><span class="hj-g-k">Dónde</span> en el Horario de misas, marcadas con ★</a></dd></div>
+  <div class="hj-g"><dt>Velas</dt><dd><span class="hj-g-m">Aquí no hay estrellas: hay velas, de 0 a 5.</span>{% if ctx.cronicas %}{% set c = ctx.cronicas[0] %}<a class="hj-g-ex hj-g-v" href="{{ c.url }}">{{ m.velas(c.velas) }}<span>{{ c.velas.num }} / 5 · {{ c.band }}</span></a>{% endif %}</dd></div>
+</dl>
+{% elif b.t == 'concierto' %}
+<section class="card hj-gig" aria-label="{{ b.title }}, {{ b.date_long }}">
+  <p class="hj-gig-d" aria-hidden="true"><span class="hj-gig-wd">{{ b.wd }}</span><span class="hj-gig-n">{{ b.d }}</span><span class="hj-gig-m">{{ b.mon }} {{ b.year }}</span></p>
+  <div class="hj-gig-b">
+    <p>{{ m.stamp(b.count, 'st-s') }}</p>
+    <h3 class="hj-gig-t">{{ b.title }}</h3>
+    <p class="hj-gig-v">{{ b.date_long|capitalize }}{% if b.venue %} · {{ b.venue }}{% endif %}{% if b.place and b.place.address %}<br><span class="muted">{{ b.place.address }}{% if b.place.area %} · {{ b.place.area }}{% endif %}</span>{% endif %}</p>
+    {% if b.note %}<p class="hj-gig-x">{{ b.note }}</p>{% endif %}
+    <p class="acts">{% if b.row %}{% if b.row.url %}<a class="btn" href="{{ b.row.url }}" rel="noopener external" target="_blank">{{ b.row.link_label }}<span aria-hidden="true"> ↗</span><span class="sr"> de {{ b.title }} (web externa)</span></a>{% endif %}{{ m.share(b.row.wa, b.row.share_text, b.row.share_url, '¿Vamos?', b.title) }}<a class="btn ghost" href="/ics/{{ b.row.id }}.ics" download="{{ b.row.id }}.ics">Añadir a mi calendario</a>{% endif %}{% if b.place %}<a class="btn{{ ' ghost' if b.row }}" href="{{ b.place.google }}" rel="noopener external" target="_blank">Cómo llegar<span aria-hidden="true"> ↗</span><span class="sr">: {{ b.place.name }} en Google Maps (abre en otra pestaña)</span></a><a class="btn ghost" href="/templos/#{{ b.place.id }}">{{ b.place.name }} en Templos</a>{% endif %}</p>
+    <p class="hj-fine">Horarios y precios: compra siempre en la web oficial.</p>
+  </div>
+</section>
+{% elif b.t == 'pregunta' %}
+<section class="hj-ask">
+  <p class="hj-ask-k">{{ m.candle(22) }} <span>La pregunta</span></p>
+  <h2 class="hj-ask-q">{{ b.text }}</h2>
+  {% if b.help %}<p class="hj-ask-h">{{ b.help }}</p>{% endif %}
+  <p class="acts"><a class="btn" href="{{ ctx.instagram }}" rel="noopener external" target="_blank">Respóndeme en Instagram<span class="sr"> (abre en otra pestaña)</span></a><a class="btn ghost" href="{{ b.mailto }}">O por correo</a></p>
+  <p class="hj-fine">Aquí no hay comentarios: las respuestas llegan por Instagram o por correo.</p>
+</section>
+{% elif b.t == 'cronica' %}
+{% set c = b.c %}
+<a class="card hj-cro" href="{{ c.url }}">
+  <span class="hj-cro-img"><img src="/assets/img/{{ c.cover }}-640.jpg" srcset="/assets/img/{{ c.cover }}-640.jpg 640w, /assets/img/{{ c.cover }}-1080.jpg 1080w" sizes="(min-width: 900px) 360px, 100vw" alt="" width="640" height="394" loading="lazy"></span>
+  <span class="hj-cro-b">
+    <span class="hj-meta">{{ m.stamp('Crónica del culto', 'st-s') }}<span>{{ c.number }}</span></span>
+    {% if b.text %}<span class="hj-cro-x">{{ b.text }}</span>{% endif %}
+    <span class="hj-cro-t">{{ c.band }}</span>
+    <span class="cro-m">{{ c.venue }} · {{ c.date_label }}</span>
+    <span class="cro-v">{{ m.velas(c.velas) }}<span class="cro-vn">{{ c.velas.num }} / 5 velas</span></span>
+  </span>
+</a>
+{% elif b.t == 'mapa' %}
+<section class="card hj-map" aria-labelledby="h-map-{{ x.id }}">
+  <h2 class="card-t" id="h-map-{{ x.id }}">Los {{ ctx.n_templos }} templos, en tu móvil</h2>
+  <p>{{ b.text or 'Salas, clubs, bares y tiendas de discos de Madrid en un mapa: guárdalo en tu Google Maps o descárgalo para Organic Maps y otras apps.' }}</p>
+  <p class="acts">{% if ctx.mymaps_url %}<a class="btn" href="{{ ctx.mymaps_url }}" rel="noopener external" target="_blank">Abrir los Templos LCO en Google Maps<span aria-hidden="true"> ↗</span><span class="sr"> (abre en otra pestaña)</span></a>{% endif %}<a class="btn{{ ' ghost' if ctx.mymaps_url }}" href="/templos/">Ver el mapa en la web</a><a class="btn ghost" href="{{ ctx.exports.kml }}" download>Descargar la lista (KML)</a></p>
+</section>
+{% elif b.t == 'botones' %}
+<p class="acts hj-btns">{% for i in b['items'] %}<a class="btn{{ ' ghost' if not loop.first }}" href="{{ i.href }}"{% if i.ext and not i.href.startswith('mailto:') %} rel="noopener external" target="_blank"{% endif %}{% if i.dl %} download{% endif %}>{{ i.label }}{% if i.ext and not i.href.startswith('mailto:') %}<span aria-hidden="true"> ↗</span><span class="sr"> (abre en otra pestaña)</span>{% endif %}</a>{% endfor %}</p>
+{% elif b.t == 'edicion' %}
+<section class="card c-tienda hj-ed" aria-labelledby="h-ed-{{ x.id }}">
+  <div class="tienda-in">
+    {{ m.stamp('Próximamente', 'st-big') }}
+    <h2 id="h-ed-{{ x.id }}" class="tienda-t">{{ ctx.edicion.title }}</h2>
+    {% if b.text %}<p>{{ b.text }}</p>{% endif %}
+  </div>
+  <p class="card-f"><a class="btn" href="{{ ctx.avisame_href }}">Avísame<span class="sr"> por correo cuando abra la {{ ctx.edicion.title }}</span></a><a class="btn ghost" href="/tienda/">Ver la Tienda</a></p>
+</section>
+{% endif %}
+{%- endmacro %}

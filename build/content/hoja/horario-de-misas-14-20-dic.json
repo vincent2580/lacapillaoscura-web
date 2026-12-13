@@ -1,0 +1,49 @@
+{
+ "id": "horario-de-misas-14-20-dic",
+ "date": "2026-12-14",
+ "time": "10:00",
+ "kind": "semana",
+ "title": "Horario de misas: 14–20 de diciembre",
+ "dek": "Semana corta y noches largas: todo se concentra en el viernes y el sábado.",
+ "cover": {
+  "img": "wall-crowd",
+  "alt": "Manos en alto ante un escenario iluminado, en blanco y negro"
+ },
+ "blocks": [
+  {
+   "t": "texto",
+   "text": "Viernes: Darkened Nocturn Slaughtercult en Revi Live, Fotocopia en el Wurlitzer y Los Chicos en Fun House.\nSábado: Porretas en La Riviera.\n\nY toda la semana, Baldung Grien en el Prado: gratis de 18 a 20 h."
+  },
+  {
+   "t": "semana",
+   "from": "2026-12-14",
+   "to": "2026-12-20"
+  },
+  {
+   "t": "semana",
+   "from": "2026-12-21",
+   "to": "2026-12-31",
+   "title": "Se acerca",
+   "max": 4,
+   "empty": "Todavía no hay misas confirmadas para final de mes."
+  },
+  {
+   "t": "texto",
+   "text": "¿Me falta alguna misa? Escríbeme y la añado. Guárdala y envíasela a quien te acompaña."
+  },
+  {
+   "t": "botones",
+   "items": [
+    {
+     "label": "Ver el horario completo",
+     "href": "/agenda/"
+    },
+    {
+     "label": "Toda la agenda en tu calendario",
+     "href": "@ics"
+    }
+   ]
+  }
+ ],
+ "instagram": true
+}

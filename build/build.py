@@ -43,6 +43,7 @@ from jinja2 import Environment, FileSystemLoader, select_autoescape  # noqa: E40
 import lco_agenda as pb  # noqa: E402  (vendored v1 agenda builder)
 import maps_export as mx  # noqa: E402
 import noticias as nx  # noqa: E402  (§15.3 noticias + textos)
+import hoja as hj  # noqa: E402  (La Hoja Parroquial: content/hoja/*.json)
 import site_guard as sg  # noqa: E402  (its refuse-list keeps a bad noticia/texto from blocking the whole site)
 
 HERE = Path(__file__).resolve().parent
@@ -74,34 +75,6 @@ NEWS_HOME = 3
 
 def d_(s):
     return dt.date.fromisoformat(s) if s else None
-
-
-# ---------------------------------------------------------------- lo último (Instagram posts, content/instagram.json)
-IG_HOME = 3
-
-
-def ig_posts(today, exact_day):
-    """Posts of content/instagram.json that are due: date/time (Europe/Madrid) <= now. With --today (tests, previews)
-    every post dated <= that day is due, so a build is reproducible. Newest first."""
-    f = HERE / "content" / "instagram.json"
-    if not f.exists():
-        return []
-    if exact_day:
-        key = (today.isoformat(), "99:99")
-    else:
-        from zoneinfo import ZoneInfo
-        n = dt.datetime.now(ZoneInfo("Europe/Madrid"))
-        key = (n.date().isoformat(), n.strftime("%H:%M"))
-    out = []
-    for p in json.loads(f.read_text(encoding="utf-8"))["posts"]:
-        if (p["date"], p["time"]) > key:
-            continue
-        d = dt.date.fromisoformat(p["date"])
-        out.append({**p, "date_label": f"{DAYS_SHORT[d.weekday()].lower()} {d.day} {MONTHS[d.month - 1]}",
-                    "paras": [x.split("\n") for x in p["text"].split("\n\n")],
-                    "wa": "https://wa.me/?text=" + urllib.parse.quote(f"{p['title']}\n{SITE}/ultimo/#{p['id']}", safe="")})
-    out.sort(key=lambda x: (x["date"], x["time"], x["id"]), reverse=True)
-    return out
 
 
 def short_date(d):
@@ -359,6 +332,7 @@ def main():
     ap.add_argument("--preview", action="store_true", help="show '[tu texto]' placeholders (amber) instead of dropping them")
     ap.add_argument("--base-path", default="", help="serve under a sub-path, e.g. /_preview (preview only)")
     ap.add_argument("--config", default=str(HERE / "site-config.json"), help="MYMAPS_URL etc.")
+    ap.add_argument("--hoja-dir", default=str(hj.CONTENT), help="La Hoja articles (one JSON per article)")
     ap.add_argument("--mymaps-url", help="overrides MYMAPS_URL of --config")
     ap.add_argument("--today")
     ap.add_argument("--weeks", type=int, default=8)
@@ -507,8 +481,21 @@ def main():
                      "share_text": x["title"],
                      "description": nx.plain(x["body"], 155) or x["title"]})
     feed_css = bool(news or feed_textos)
-    ig = ig_posts(today, bool(a.today))
     nav = NAV if not news else NAV[:1] + [("noticias", "Noticias", "/noticias/")] + NAV[1:]
+
+    # La Hoja Parroquial: articles already due (Madrid time; with --today: every article dated <= that day)
+    hoja_due, hoja_later = hj.load(a.hoja_dir, today, bool(a.today), sg.leak_hit)
+    hctx = {"instagram": INSTAGRAM, "cronicas": cron, "n_templos": len(templos), "mymaps_url": cfg["MYMAPS_URL"],
+            "exports": exports, "edicion": edicion,
+            "avisame_href": f"mailto:{EMAIL}?subject=" + urllib.parse.quote(AVISAME_SUBJECT, safe="")}
+    hoja, hoja_issues = hj.build(hoja_due, hj.Ctx(
+        pb=pb, today=today, site=site, email=EMAIL, instagram=INSTAGRAM, events=ag["pub"],
+        row=lambda e, x, y: {**pb.row(e, ag["places"], x, y), **share_bits(e, site)}, when_text=when_text,
+        escucha=feed_escucha, search_links=search_links, cronicas=cron, rich=lambda t: nx.rich(t, None),
+        templos_by_id={p["id"]: p for p in templos}, mymaps_url=cfg["MYMAPS_URL"], exports=exports,
+        avisame_href=hctx["avisame_href"])) if hoja_due else ([], [])
+    if hoja:
+        nav = nav[:1] + [("hoja", "La Hoja", "/hoja/")] + nav[1:]
 
     # ------------------------------------------------ write --out (only now)
     out = Path(a.out)
@@ -520,13 +507,17 @@ def main():
         shutil.copytree(HERE / "static" / sub, out / "assets" / sub)
     for f in ("site.css", "agenda.js", "lco.js", "templos.js", "lco-mark.svg", "favicon.svg"):
         shutil.copy2(HERE / "static" / f, out / "assets" / f)
-    if ig:  # only the pictures of posts already due (future posts stay off the server until their time)
-        (out / "assets" / "ig").mkdir()
-        for p in ig:
-            for i in p["images"]:
-                for w in (1080, 540):
-                    shutil.copy2(HERE / "static" / "ig" / f"{i['name']}-{w}.jpg", out / "assets" / "ig")
-        shutil.copy2(HERE / "static" / "ultimo.css", out / "assets" / "ultimo.css")
+    if hoja:  # only what due articles use: future articles stay off the server until their time
+        (out / "assets" / "hoja").mkdir()
+        for x in hoja:
+            for f in x["cover"].get("copy", []):
+                shutil.copy2(f, out / "assets" / "hoja" / f.name)
+            try:
+                hj.og_card(x, out / "assets" / "hoja" / f"{x['id']}-og.jpg")
+            except Exception as err:  # a share card never stops the rebuild: the page goes out without one
+                print(f"  ! hoja: {x['id']}: share card not drawn ({err})", file=sys.stderr)
+                x["og"] = None
+        shutil.copy2(HERE / "static" / "hoja.css", out / "assets" / "hoja.css")
     if feed_css:  # only when the feed brings news / page texts: without them the site stays byte-identical
         shutil.copy2(HERE / "static" / "feed.css", out / "assets" / "feed.css")
     fetcher.write(out)
@@ -550,7 +541,7 @@ def main():
         "mymaps_url": cfg["MYMAPS_URL"], "exports": exports, "textos": textos,
         "avisame_href": f"mailto:{EMAIL}?subject=" + urllib.parse.quote(AVISAME_SUBJECT, safe=""),
         "noticias": news, "news_home": news[:NEWS_HOME], "feed_css": feed_css,
-        "ig": ig, "ig_home": ig[:IG_HOME],
+        "hoja": hoja, "hoja_home": hoja[:4], "hoja_issues": hoja_issues, "hoja_css": bool(hoja), "hctx": hctx,
     }
     pages = [("home.html.j2", "index.html", "inicio", {}),
              ("agenda.html.j2", "agenda/index.html", "agenda", {}),
@@ -566,8 +557,10 @@ def main():
              ("redirect.html.j2", "aviso-legal.html", "", {"to": "/aviso-legal/"})]
     for c in cron:
         pages.append(("cronica.html.j2", f"cronicas/{c['slug']}/index.html", "cronicas", {"c": c}))
-    if ig:
-        pages.append(("ultimo.html.j2", "ultimo/index.html", "ultimo", {}))
+    if hoja:
+        pages.append(("hoja.html.j2", "hoja/index.html", "hoja", {}))
+        for x in hoja:
+            pages.append(("hoja_articulo.html.j2", f"hoja/{x['id']}/index.html", "hoja", {"x": x}))
     if news:
         pages.append(("noticias.html.j2", "noticias/index.html", "noticias", {}))
         for x in news:
@@ -602,7 +595,13 @@ def main():
         (out / "ics" / f"{e['id']}.ics").write_text(pb.ics_calendar([e], places, e["title"], stamp),
                                                     encoding="utf-8", newline="")
     (out / "CNAME").write_text(pb.DOMAIN + "\n", encoding="utf-8")
-    (out / "robots.txt").write_text("User-agent: *\nAllow: /\n", encoding="utf-8")
+    (out / "robots.txt").write_text(f"User-agent: *\nAllow: /\n\nSitemap: {site}/sitemap.xml\n", encoding="utf-8")
+    lastmod = {c["url"]: c["published"] for c in cron} | {x["url"]: x["date"] for x in hoja}
+    (out / "sitemap.xml").write_text(hj.sitemap(
+        ["/" + name[:-len("index.html")] for _, name, _, _ in pages if name.endswith("index.html")], site, lastmod),
+        encoding="utf-8")
+    if hoja:
+        (out / "hoja" / "feed.xml").write_text(hj.atom(hoja, site), encoding="utf-8")
     (out / ".nojekyll").write_text("", encoding="utf-8")
 
     # ------------------------------------------------ go-live guard: no placeholder may be published
@@ -619,7 +618,7 @@ def main():
            "listening_public": {"heard": len(lis["heard"]), "novedades": sum(len(n["albums"]) for n in lis["novedades"]),
                                 "nuevas": len(lis["nuevas"])},
            "mymaps_url": cfg["MYMAPS_URL"], "og": og, "og_note": og_note, "out": str(out),
-           "ultimo": [p["id"] for p in ig], "noticias": len(news), "noticias_photos": fetcher.stats, "textos_from_feed": sorted(feed_textos)}
+           "hoja": [x["id"] for x in hoja], "hoja_later": hoja_later, "noticias": len(news), "noticias_photos": fetcher.stats, "textos_from_feed": sorted(feed_textos)}
     if a.report:
         Path(a.report).parent.mkdir(parents=True, exist_ok=True)
         Path(a.report).write_text(json.dumps(rep, ensure_ascii=False, indent=1, default=str) + "\n", encoding="utf-8")

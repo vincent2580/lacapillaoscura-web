@@ -1,0 +1,26 @@
+{
+ "id": "tu-concierto-de-2026",
+ "date": "2026-12-20",
+ "time": "19:30",
+ "kind": "pregunta",
+ "title": "¿Cuál ha sido tu concierto de 2026?",
+ "dek": "Fin de año en la capilla: antes de cerrar 2026, cuéntame el tuyo.",
+ "cover": {
+  "img": "wall-resurrection",
+  "alt": "Escenario del Resurrection Fest bajo un cielo de nubes, en blanco y negro"
+ },
+ "blocks": [
+  {
+   "t": "pregunta",
+   "text": "Uno solo: banda, sala y por qué.",
+   "help": "Las mejores respuestas las comparto en una story.",
+   "subject": "Mi concierto de 2026"
+  },
+  {
+   "t": "cronica",
+   "slug": "the-pretty-reckless-la-riviera-2026-11-09",
+   "text": "Mientras piensas el tuyo, la última crónica del culto."
+  }
+ ],
+ "instagram": true
+}

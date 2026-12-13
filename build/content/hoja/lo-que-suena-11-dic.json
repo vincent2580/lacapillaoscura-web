@@ -1,0 +1,55 @@
+{
+ "id": "lo-que-suena-11-dic",
+ "date": "2026-12-16",
+ "time": "19:30",
+ "kind": "novedades",
+ "title": "Lo que suena: seis discos recién salidos",
+ "dek": "Heilung, Nightwish, Doro, Aether Realm, Ecnephias y Ozzy Osbourne con Black Sabbath: seis lanzamientos para esta semana.",
+ "cover": {
+  "img": "wall-rig",
+  "alt": "Focos colgados de la estructura de un escenario, en blanco y negro"
+ },
+ "blocks": [
+  {
+   "t": "texto",
+   "text": "Seis lanzamientos del viernes 11 de diciembre. Cada uno lleva su búsqueda en Spotify, Bandcamp y YouTube: escúchalos donde quieras."
+  },
+  {
+   "t": "discos",
+   "release_date": "2026-12-11",
+   "items": [
+    {
+     "artist": "Heilung",
+     "album": "Sagas"
+    },
+    {
+     "artist": "Nightwish",
+     "album": "The Greatest 30 Years On Earth"
+    },
+    {
+     "artist": "Doro",
+     "album": "Wild At Heart"
+    },
+    {
+     "artist": "Aether Realm",
+     "album": "Season Of Bloodshed"
+    },
+    {
+     "artist": "Ecnephias",
+     "album": "Liturgia Della Notte"
+    },
+    {
+     "artist": "Ozzy Osbourne & Black Sabbath",
+     "album": "Back To The Beginning"
+    }
+   ]
+  },
+  {
+   "t": "pregunta",
+   "text": "¿Cuál pongo primero?",
+   "help": "Tú decides: el más votado se lleva su crónica, con velas.",
+   "subject": "Lo que suena: mi voto"
+  }
+ ],
+ "instagram": true
+}

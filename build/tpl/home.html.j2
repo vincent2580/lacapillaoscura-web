@@ -1,4 +1,5 @@
 {% extends 'base.html.j2' %}
+{% import 'hoja_m.j2' as h %}
 {% block title %}La Capilla Oscura (LCO) · Conciertos, salas y discos del Madrid rock y metal{% endblock %}
 {% block meta %}
 <link rel="canonical" href="{{ site }}/">
@@ -32,15 +33,6 @@
     <p class="card-f"><a class="btn" href="/agenda/">Ver los {{ cur.count }} planes de la semana</a>{% if next_week %}<a class="btn ghost" href="/agenda/#{{ next_week.id }}">Semana que viene ({{ next_week.count }})</a>{% endif %}</p>
   </section>
 
-  {# ---- lo último: the latest Instagram posts (content/instagram.json), only when some are due #}
-  {% if ig_home %}
-  <section class="card c-ig" aria-labelledby="h-ig">
-    <div class="card-h"><h2 id="h-ig" class="card-t">Lo último en la capilla</h2><a class="more-l" href="/ultimo/">Todo<span aria-hidden="true"> →</span></a></div>
-    <ul class="ig-grid">
-      {% for p in ig_home %}{% set i = p.images[0] %}<li><a class="ig-it" href="/ultimo/#{{ p.id }}"><img src="/assets/ig/{{ i.name }}-540.jpg" alt="" width="540" height="{{ (i.h * 540 / i.w)|round|int }}" loading="lazy"><span class="ig-d">{{ p.date_label }}</span><span class="ig-t">{{ p.title }}</span></a></li>{% endfor %}
-    </ul>
-  </section>
-  {% endif %}
   {# ---- latest news from La Sacristía (§15.3.7): only when there are published noticias #}
   {% if news_home %}
   <section class="card c-news" aria-labelledby="h-news">
@@ -65,6 +57,16 @@
     </a>
   </article>
 
+  {# ---- La Hoja Parroquial: the newest web articles (content/hoja/), only when one is due #}
+  {% if hoja_home %}
+  <section class="card c-hoja" aria-labelledby="h-hoja">
+    <div class="card-h"><h2 id="h-hoja" class="card-t">La Hoja Parroquial</h2><a class="more-l" href="/hoja/">Toda La Hoja<span aria-hidden="true"> →</span></a></div>
+    <div class="hj-home{{ ' solo' if hoja_home|length == 1 }}">
+      {{ h.card(hoja_home[0], True) }}
+      {% if hoja_home|length > 1 %}<ul class="hj-rows">{% for y in hoja_home[1:] %}<li>{{ h.row(y) }}</li>{% endfor %}</ul>{% endif %}
+    </div>
+  </section>
+  {% endif %}
   {# ---- lo que suena #}
   <section class="card c-suena" aria-labelledby="h-suena">
     <div class="card-h"><h2 id="h-suena" class="card-t">Lo que suena</h2><a class="more-l" href="/lo-que-suena/">Todo<span aria-hidden="true"> →</span></a></div>
