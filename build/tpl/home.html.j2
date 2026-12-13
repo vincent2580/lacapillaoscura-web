@@ -32,6 +32,15 @@
     <p class="card-f"><a class="btn" href="/agenda/">Ver los {{ cur.count }} planes de la semana</a>{% if next_week %}<a class="btn ghost" href="/agenda/#{{ next_week.id }}">Semana que viene ({{ next_week.count }})</a>{% endif %}</p>
   </section>
 
+  {# ---- lo último: the latest Instagram posts (content/instagram.json), only when some are due #}
+  {% if ig_home %}
+  <section class="card c-ig" aria-labelledby="h-ig">
+    <div class="card-h"><h2 id="h-ig" class="card-t">Lo último en la capilla</h2><a class="more-l" href="/ultimo/">Todo<span aria-hidden="true"> →</span></a></div>
+    <ul class="ig-grid">
+      {% for p in ig_home %}{% set i = p.images[0] %}<li><a class="ig-it" href="/ultimo/#{{ p.id }}"><img src="/assets/ig/{{ i.name }}-540.jpg" alt="" width="540" height="{{ (i.h * 540 / i.w)|round|int }}" loading="lazy"><span class="ig-d">{{ p.date_label }}</span><span class="ig-t">{{ p.title }}</span></a></li>{% endfor %}
+    </ul>
+  </section>
+  {% endif %}
   {# ---- latest news from La Sacristía (§15.3.7): only when there are published noticias #}
   {% if news_home %}
   <section class="card c-news" aria-labelledby="h-news">

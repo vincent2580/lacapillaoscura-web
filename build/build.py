@@ -76,6 +76,34 @@ def d_(s):
     return dt.date.fromisoformat(s) if s else None
 
 
+# ---------------------------------------------------------------- lo último (Instagram posts, content/instagram.json)
+IG_HOME = 3
+
+
+def ig_posts(today, exact_day):
+    """Posts of content/instagram.json that are due: date/time (Europe/Madrid) <= now. With --today (tests, previews)
+    every post dated <= that day is due, so a build is reproducible. Newest first."""
+    f = HERE / "content" / "instagram.json"
+    if not f.exists():
+        return []
+    if exact_day:
+        key = (today.isoformat(), "99:99")
+    else:
+        from zoneinfo import ZoneInfo
+        n = dt.datetime.now(ZoneInfo("Europe/Madrid"))
+        key = (n.date().isoformat(), n.strftime("%H:%M"))
+    out = []
+    for p in json.loads(f.read_text(encoding="utf-8"))["posts"]:
+        if (p["date"], p["time"]) > key:
+            continue
+        d = dt.date.fromisoformat(p["date"])
+        out.append({**p, "date_label": f"{DAYS_SHORT[d.weekday()].lower()} {d.day} {MONTHS[d.month - 1]}",
+                    "paras": [x.split("\n") for x in p["text"].split("\n\n")],
+                    "wa": "https://wa.me/?text=" + urllib.parse.quote(f"{p['title']}\n{SITE}/ultimo/#{p['id']}", safe="")})
+    out.sort(key=lambda x: (x["date"], x["time"], x["id"]), reverse=True)
+    return out
+
+
 def short_date(d):
     return f"{DAYS_SHORT[d.weekday()].lower()} {d.day} {MONTHS[d.month - 1]}"
 
@@ -479,6 +507,7 @@ def main():
                      "share_text": x["title"],
                      "description": nx.plain(x["body"], 155) or x["title"]})
     feed_css = bool(news or feed_textos)
+    ig = ig_posts(today, bool(a.today))
     nav = NAV if not news else NAV[:1] + [("noticias", "Noticias", "/noticias/")] + NAV[1:]
 
     # ------------------------------------------------ write --out (only now)
@@ -491,6 +520,13 @@ def main():
         shutil.copytree(HERE / "static" / sub, out / "assets" / sub)
     for f in ("site.css", "agenda.js", "lco.js", "templos.js", "lco-mark.svg", "favicon.svg"):
         shutil.copy2(HERE / "static" / f, out / "assets" / f)
+    if ig:  # only the pictures of posts already due (future posts stay off the server until their time)
+        (out / "assets" / "ig").mkdir()
+        for p in ig:
+            for i in p["images"]:
+                for w in (1080, 540):
+                    shutil.copy2(HERE / "static" / "ig" / f"{i['name']}-{w}.jpg", out / "assets" / "ig")
+        shutil.copy2(HERE / "static" / "ultimo.css", out / "assets" / "ultimo.css")
     if feed_css:  # only when the feed brings news / page texts: without them the site stays byte-identical
         shutil.copy2(HERE / "static" / "feed.css", out / "assets" / "feed.css")
     fetcher.write(out)
@@ -514,6 +550,7 @@ def main():
         "mymaps_url": cfg["MYMAPS_URL"], "exports": exports, "textos": textos,
         "avisame_href": f"mailto:{EMAIL}?subject=" + urllib.parse.quote(AVISAME_SUBJECT, safe=""),
         "noticias": news, "news_home": news[:NEWS_HOME], "feed_css": feed_css,
+        "ig": ig, "ig_home": ig[:IG_HOME],
     }
     pages = [("home.html.j2", "index.html", "inicio", {}),
              ("agenda.html.j2", "agenda/index.html", "agenda", {}),
@@ -529,6 +566,8 @@ def main():
              ("redirect.html.j2", "aviso-legal.html", "", {"to": "/aviso-legal/"})]
     for c in cron:
         pages.append(("cronica.html.j2", f"cronicas/{c['slug']}/index.html", "cronicas", {"c": c}))
+    if ig:
+        pages.append(("ultimo.html.j2", "ultimo/index.html", "ultimo", {}))
     if news:
         pages.append(("noticias.html.j2", "noticias/index.html", "noticias", {}))
         for x in news:
@@ -580,7 +619,7 @@ def main():
            "listening_public": {"heard": len(lis["heard"]), "novedades": sum(len(n["albums"]) for n in lis["novedades"]),
                                 "nuevas": len(lis["nuevas"])},
            "mymaps_url": cfg["MYMAPS_URL"], "og": og, "og_note": og_note, "out": str(out),
-           "noticias": len(news), "noticias_photos": fetcher.stats, "textos_from_feed": sorted(feed_textos)}
+           "ultimo": [p["id"] for p in ig], "noticias": len(news), "noticias_photos": fetcher.stats, "textos_from_feed": sorted(feed_textos)}
     if a.report:
         Path(a.report).parent.mkdir(parents=True, exist_ok=True)
         Path(a.report).write_text(json.dumps(rep, ensure_ascii=False, indent=1, default=str) + "\n", encoding="utf-8")

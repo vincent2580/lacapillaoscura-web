@@ -1,0 +1,30 @@
+{% extends 'base.html.j2' %}
+{% block title %}Lo último | La Capilla Oscura{% endblock %}
+{% block description %}Lo último de La Capilla Oscura: horario de misas, lo que suena, templos y más, cada semana en Madrid.{% endblock %}
+{% block meta %}<link rel="canonical" href="{{ site }}/ultimo/"><meta property="og:type" content="website"><meta property="og:title" content="Lo último · La Capilla Oscura">{% if ig %}{% set i = ig[0].images[0] %}<meta property="og:image" content="{{ site }}/assets/ig/{{ i.name }}-1080.jpg"><meta property="og:image:width" content="{{ i.w }}"><meta property="og:image:height" content="{{ i.h }}"><meta name="twitter:card" content="summary_large_image">{% endif %}{% endblock %}
+{% block body %}
+<main id="main">
+<section class="hero hero-s hero-plain" aria-labelledby="hero-h">
+  <div class="hero-in wrap">
+    {{ m.stamp('Desde la capilla') }}
+    <h1 id="hero-h" class="hero-t">Lo último</h1>
+    <p class="hero-sub">Lo que publicamos cada semana en Instagram, también aquí.</p>
+  </div>
+</section>
+<div class="wrap ig-feed">
+  {% for p in ig %}
+  <article class="card ig-post" id="{{ p.id }}" aria-labelledby="h-{{ p.id }}">
+    <ul class="ig-slides{{ ' ig-one' if p.images|length == 1 }}" aria-label="{{ p.images|length }} imagen{{ 'es' if p.images|length != 1 }}">
+      {% for i in p.images %}<li><img src="/assets/ig/{{ i.name }}-1080.jpg" srcset="/assets/ig/{{ i.name }}-540.jpg 540w, /assets/ig/{{ i.name }}-1080.jpg 1080w" sizes="(min-width: 700px) 420px, 85vw" alt="{{ p.title }}, imagen {{ loop.index }} de {{ p.images|length }}" width="{{ i.w }}" height="{{ i.h }}"{% if not loop.first %} loading="lazy"{% endif %}></li>{% endfor %}
+    </ul>
+    <div class="ig-body">
+      <p class="feed-k">{{ m.candle(18) }} <span class="muted">{{ p.date_label }}</span></p>
+      <h2 class="ig-h" id="h-{{ p.id }}">{{ p.title }}</h2>
+      {% for para in p.paras %}<p>{% for line in para %}{{ line }}{% if not loop.last %}<br>{% endif %}{% endfor %}</p>{% endfor %}
+      <p class="acts">{% if p.href %}<a class="btn" href="{{ p.href }}"{% if p.href.startswith('https://') %} rel="noopener external" target="_blank"{% endif %}>{{ p.href_label or 'Ver más' }}{% if p.href.startswith('https://') %}<span class="sr"> (abre en otra pestaña)</span>{% endif %}</a>{% endif %}{{ m.share(p.wa, p.title, site ~ '/ultimo/#' ~ p.id, 'Pásalo por WhatsApp', p.title) }}</p>
+    </div>
+  </article>
+  {% endfor %}
+</div>
+</main>
+{% endblock %}
