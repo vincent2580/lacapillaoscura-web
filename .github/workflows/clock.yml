@@ -1,0 +1,53 @@
+# lacapillaoscura.es · clock: starts build-pages on time (PUBLIC repo vincent2580/lacapillaoscura-web)
+#
+# GitHub ran the "every 20 min" schedule of build-pages.yml only 2–3 times a day (scheduled runs are best effort and
+# are dropped under load), so agenda changes and La Hoja articles reached the site hours late. This workflow is the
+# clock: one job sleeps until each tick and starts build-pages with workflow_dispatch (build/clock.py):
+#   - every 20 min (:03, :23, :43), the cadence build-pages was designed for;
+#   - the minute an article of La Hoja is due (build/content/hoja/*.json, Europe/Madrid).
+# A GitHub-hosted job may run 6 h: after 5 h 40 min the run starts the next clock run and ends. Only one clock runs at
+# a time (concurrency): the next run replaces the old one, a push of new articles restarts it with the new times, and
+# the schedule below restarts the chain if it is ever lost. A GITHUB_TOKEN may start workflow_dispatch runs (GitHub
+# docs: the exception to "events triggered by the GITHUB_TOKEN will not create a new workflow run").
+# Public repo: minutes on GitHub-hosted runners are free. To stop it: Actions -> clock -> "Disable workflow".
+name: clock
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "build/content/hoja/**"
+      - "build/clock.py"
+      - "build/hoja.py"
+      - ".github/workflows/clock.yml"
+  schedule:
+    - cron: "11 1,5,9,13,17,21 * * *"   # backstop only: restarts a lost chain (GitHub may drop these too)
+
+permissions:
+  contents: read
+  actions: write   # workflow_dispatch of build-pages.yml and of the next clock run
+
+concurrency:
+  group: lco-clock
+  cancel-in-progress: true
+
+env:
+  TZ: Europe/Madrid
+
+jobs:
+  tick:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 355
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.12"
+      - name: Start build-pages at every tick for 5 h 40 min, then hand over to the next clock run
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python build/clock.py

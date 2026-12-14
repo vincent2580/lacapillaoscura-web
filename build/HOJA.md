@@ -5,7 +5,8 @@ La Hoja Parroquial is the weekly web section of lacapillaoscura.es: `/hoja/` (in
 Instagram links, and the site's `sitemap.xml`. The menu shows **La Hoja** as soon as one article is live.
 
 **One article = one file**: `build/content/hoja/<id>.json`. Commit it to `main` (or merge a PR that adds it) and it
-goes live **by itself** at its `date` + `time` (Europe/Madrid) with the next rebuild (every 20 min). Before that
+goes live **by itself** at its `date` + `time` (Europe/Madrid): the clock (`clock.yml`) starts a rebuild at that
+minute, and the page is online a couple of minutes later. Before that
 nothing of it — page, picture, share card — is on the server.
 
 ```bash
