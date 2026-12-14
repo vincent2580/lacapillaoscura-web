@@ -23,13 +23,21 @@
       <a class="more-l" href="/agenda/">Horario de misas<span aria-hidden="true"> →</span></a>
     </div>
     <ol class="strip" aria-label="Planes por día, {{ cur.label }}">
-      {% for d in strip %}<li class="{{ 'past ' if d.past }}{{ 'today' if d.today }}"><a href="/agenda/#d-{{ d.date }}"><span class="s-wd">{{ d.wd }}</span> <span class="s-n">{{ d.n }}</span> <span class="s-c">{{ d.count }}</span><span class="sr"> plan{{ 'es' if d.count != 1 }}{{ ', hoy' if d.today }}</span></a></li>{% endfor %}
+      {% for d in strip %}<li class="{{ 'past ' if d.past }}{{ 'today ' if d.today }}{{ 'zero' if not d.count }}"><a href="/agenda/#d-{{ d.date }}"><span class="s-wd">{{ d.wd }}</span> <span class="s-n">{{ d.n }}</span> {% if d.count %}<span class="s-c">{{ d.count }}</span><span class="sr"> plan{{ 'es' if d.count != 1 }}{{ ', hoy' if d.today }}</span>{% else %}<span class="s-c" aria-hidden="true">–</span><span class="sr">: sin planes{{ ', hoy' if d.today }}</span>{% endif %}</a></li>{% endfor %}
     </ol>
+    {% macro wrow(r) %}<li class="row{{ ' past' if r.past }}"><a href="/agenda/#e-{{ r.id }}"><span class="r-d">{{ r.day }}{% if r.time %} · {{ r.time }}{% endif %}</span><span class="r-t"><i class="dot d-{{ r.type }}" aria-hidden="true"></i>{{ r.title }}</span><span class="r-v">{{ r.venue }}{% if r.span %} · {{ r.span }}{% endif %}</span><span class="r-p">{{ r.price }}</span></a></li>{% endmacro %}
     <h3 class="mini-h">{{ m.star(False) }} Iría</h3>
     <ul class="rows">
-      {% for r in picks %}<li class="row{{ ' past' if r.past }}"><a href="/agenda/#e-{{ r.id }}"><span class="r-d">{{ r.day }}{% if r.time %} · {{ r.time }}{% endif %}</span><span class="r-t"><i class="dot d-{{ r.type }}" aria-hidden="true"></i>{{ r.title }}</span><span class="r-v">{{ r.venue }}{% if r.span %} · {{ r.span }}{% endif %}</span><span class="r-p">{{ r.price }}</span></a></li>
+      {% for r in picks %}{{ wrow(r) }}
       {% else %}<li class="empty">Sin ★ esta semana. Mira el horario completo.</li>{% endfor %}
     </ul>
+    {% for g in week_more %}
+    <h3 class="mini-h">{{ g.label }}</h3>
+    <ul class="rows">
+      {% for r in g.rows %}{{ wrow(r) }}
+      {% endfor %}
+    </ul>
+    {% endfor %}
     <p class="card-f"><a class="btn" href="/agenda/">Ver los {{ cur.count }} planes de la semana</a>{% if next_week %}<a class="btn ghost" href="/agenda/#{{ next_week.id }}">Semana que viene ({{ next_week.count }})</a>{% endif %}</p>
   </section>
 
@@ -46,7 +54,7 @@
   {% set c = cronicas[0] %}
   <article class="card c-cro" aria-labelledby="h-cro">
     <a class="cro-link" href="{{ c.url }}">
-      <span class="cro-img"><img src="/assets/img/{{ c.cover }}-640.jpg" srcset="/assets/img/{{ c.cover }}-640.jpg 640w, /assets/img/{{ c.cover }}-1080.jpg 1080w" sizes="(min-width: 1000px) 460px, 100vw" alt="{{ c.cover_alt }}" width="640" height="394" loading="lazy"></span>
+      <span class="cro-img"><img src="/assets/img/{{ c.cover }}-640.jpg" srcset="/assets/img/{{ c.cover }}-640.jpg 640w, /assets/img/{{ c.cover }}-1080.jpg 1080w" sizes="(min-width: 1040px) 920px, 100vw" alt="{{ c.cover_alt }}" width="640" height="394" loading="lazy"></span>
       <span class="cro-band">{{ m.stamp('Crónica del culto') }}<span class="cro-n">{{ c.number }}</span></span>
       <span class="cro-body">
         <span class="cro-t" id="h-cro">{{ c.band }}</span>
