@@ -322,6 +322,7 @@ ol{list-style:none;padding:0;margin:0}
 .strip .past a{color:#8C867B;background:transparent}
 .strip .past .s-c{background:transparent;color:#8C867B;border:1px solid #57524A}
 .strip .today a{border:2px solid var(--bone);background:var(--ink3)}
+.strip .zero .s-c{background:transparent;color:#6F6A61}
 .rows{margin-top:2px}
 .row a{display:grid;grid-template-columns:minmax(0,1fr) auto;grid-template-areas:"d p" "t p" "v p";column-gap:12px;padding:8px 8px;
   text-decoration:none;color:var(--bone);border-bottom:1px solid var(--line);background:linear-gradient(90deg,rgba(166,30,34,.30),rgba(166,30,34,.08) 70%,rgba(166,30,34,0))}
@@ -339,6 +340,7 @@ ol{list-style:none;padding:0;margin:0}
 .cro-link{display:flex;flex-direction:column;text-decoration:none;color:var(--bone);width:100%}
 .cro-img{display:block;aspect-ratio:16/9;overflow:hidden;background:#000}
 .cro-img img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 22%}
+@media (min-width:1040px){.c-cro .cro-img{flex:1 1 auto;aspect-ratio:auto;min-height:260px}} /* fills the card when the week card beside it is taller */
 .cro-band{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:8px 16px;background:var(--red)}
 .cro-band .stamp{transform:none;padding:0}.cro-band .stamp::before{display:none}
 .cro-n{font:700 16px/1 var(--sans);letter-spacing:.14em;color:var(--bone)}
