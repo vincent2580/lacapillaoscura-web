@@ -23,6 +23,32 @@
    "pick": true
   },
   {
+   "id": "e-20261214-hercules-love-affair",
+   "date": "2026-12-14",
+   "date_end": null,
+   "time": "21:30",
+   "title": "Hercules & Love Affair",
+   "venue": "Sala Villanos",
+   "type": "misa",
+   "genre": "otros",
+   "price": "38,50 €",
+   "url": "https://conciertos.club/madrid/conciertos/125089-hercules-and-love-affair",
+   "pick": false
+  },
+  {
+   "id": "e-20261218-los-domingos-mea-culpa",
+   "date": "2026-12-18",
+   "date_end": null,
+   "time": "20:30",
+   "title": "Los Domingos + Mea Culpa",
+   "venue": "Cadavra Club",
+   "type": "misa",
+   "genre": "rock-punk",
+   "price": "13,26 €",
+   "url": "https://conciertos.club/madrid/conciertos/129501-los-domingos-mea-culpa",
+   "pick": false
+  },
+  {
    "id": "e-20261218-darkened-nocturn-slaughtercult",
    "date": "2026-12-18",
    "date_end": null,
@@ -45,8 +71,8 @@
    "type": "misa",
    "genre": "oscuro",
    "price": "16,51 €",
-   "url": "https://conciertos.club/madrid/conciertos/126537",
-   "pick": false
+   "url": "https://www.gotifiestas.com/eventos/fotocopia-en-madrid/",
+   "pick": true
   },
   {
    "id": "e-20261218-los-chicos",
@@ -59,6 +85,45 @@
    "genre": "rock-punk",
    "price": "18/22 €",
    "url": "https://conciertos.club/madrid/conciertos/128418",
+   "pick": false
+  },
+  {
+   "id": "e-20261219-body-christmas-body-electric-t",
+   "date": "2026-12-19",
+   "date_end": null,
+   "time": "18:00",
+   "title": "Body Christmas · Body Electric Tardeo",
+   "venue": "Skin Club",
+   "type": "vigilia",
+   "genre": "oscuro",
+   "price": "Gratis",
+   "url": "https://www.gotifiestas.com/eventos/body-christmas-body-electric-tardeo/",
+   "pick": true
+  },
+  {
+   "id": "e-20261219-hechizo-tributo-a-heroes-del-s",
+   "date": "2026-12-19",
+   "date_end": null,
+   "time": "21:00",
+   "title": "Hechizo (tributo a Héroes del Silencio)",
+   "venue": "La Sala del Movistar Arena",
+   "type": "misa",
+   "genre": "rock-punk",
+   "price": "22 €",
+   "url": "https://conciertos.club/madrid/conciertos/121657-hechizo-tributo-a-heroes-del-silencio",
+   "pick": false
+  },
+  {
+   "id": "e-20261219-los-chicos-discipulos-de-dioni",
+   "date": "2026-12-19",
+   "date_end": null,
+   "time": "21:00",
+   "title": "Los Chicos + Discípulos de Dionisos + Johnny Casino",
+   "venue": "Fun House",
+   "type": "misa",
+   "genre": "rock-punk",
+   "price": "18 €",
+   "url": "https://conciertos.club/madrid/conciertos/128419-los-chicos-discipulos-de-dionisos-johnny-casino",
    "pick": false
   },
   {

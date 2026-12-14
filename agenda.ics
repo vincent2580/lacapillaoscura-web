@@ -37,6 +37,35 @@ URL:https://www.esmadrid.com/agenda/hans-baldung-grien-museo-prado
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:e-20261214-hercules-love-affair@lacapillaoscura.es
+DTSTAMP:20261214T000000Z
+DTSTART;TZID=Europe/Madrid:20261214T213000
+DTEND;TZID=Europe/Madrid:20261215T003000
+SUMMARY:Hercules & Love Affair
+LOCATION:Sala Villanos\, C/ Bernardino Obregón 18
+DESCRIPTION:MISA · Conciertos · Fuera del altar (jazz\, folk\, otros)\nPr
+ ecio orientativo: 38\,50 € (compra en la web oficial)\nEntradas: https:/
+ /conciertos.club/madrid/conciertos/125089-hercules-and-love-affair\nHorari
+ o de misas · La Capilla Oscura · https://lacapillaoscura.es/
+URL:https://conciertos.club/madrid/conciertos/125089-hercules-and-love-affa
+ ir
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e-20261218-los-domingos-mea-culpa@lacapillaoscura.es
+DTSTAMP:20261214T000000Z
+DTSTART;TZID=Europe/Madrid:20261218T203000
+DTEND;TZID=Europe/Madrid:20261218T233000
+SUMMARY:Los Domingos + Mea Culpa
+LOCATION:Cadavra Club\, C/ Caballero de Gracia 10
+DESCRIPTION:MISA · Conciertos · Rock y punk\nPrecio orientativo: 13\,26 
+ € (compra en la web oficial)\nEntradas: https://conciertos.club/madrid/c
+ onciertos/129501-los-domingos-mea-culpa\nHorario de misas · La Capilla Os
+ cura · https://lacapillaoscura.es/
+URL:https://conciertos.club/madrid/conciertos/129501-los-domingos-mea-culpa
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:e-20261218-darkened-nocturn-slaughtercult@lacapillaoscura.es
 DTSTAMP:20261214T000000Z
 DTSTART;TZID=Europe/Madrid:20261218T210000
@@ -55,13 +84,13 @@ UID:e-20261218-fotocopia@lacapillaoscura.es
 DTSTAMP:20261214T000000Z
 DTSTART;TZID=Europe/Madrid:20261218T210000
 DTEND;TZID=Europe/Madrid:20261219T000000
-SUMMARY:Fotocopia
+SUMMARY:Fotocopia ★
 LOCATION:Wurlitzer Ballroom\, C/ Tres Cruces 12
 DESCRIPTION:MISA · Conciertos · Oscuro (goth · darkwave · EBM · post-p
  unk)\nPrecio orientativo: 16\,51 € (compra en la web oficial)\nEntradas:
-  https://conciertos.club/madrid/conciertos/126537\nHorario de misas · La 
- Capilla Oscura · https://lacapillaoscura.es/
-URL:https://conciertos.club/madrid/conciertos/126537
+  https://www.gotifiestas.com/eventos/fotocopia-en-madrid/\nHorario de misa
+ s · La Capilla Oscura · https://lacapillaoscura.es/
+URL:https://www.gotifiestas.com/eventos/fotocopia-en-madrid/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -76,6 +105,51 @@ DESCRIPTION:MISA · Conciertos · Rock y punk\nPrecio orientativo: 18/22
  onciertos/128418\nHorario de misas · La Capilla Oscura · https://lacapil
  laoscura.es/
 URL:https://conciertos.club/madrid/conciertos/128418
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e-20261219-body-christmas-body-electric-t@lacapillaoscura.es
+DTSTAMP:20261214T000000Z
+DTSTART;TZID=Europe/Madrid:20261219T180000
+DTEND;TZID=Europe/Madrid:20261219T210000
+SUMMARY:Body Christmas · Body Electric Tardeo ★
+LOCATION:Skin Club
+DESCRIPTION:VIGILIA · Fiestas · Oscuro (goth · darkwave · EBM · post-p
+ unk)\nPrecio orientativo: Gratis (compra en la web oficial)\nEntradas: htt
+ ps://www.gotifiestas.com/eventos/body-christmas-body-electric-tardeo/\nHor
+ ario de misas · La Capilla Oscura · https://lacapillaoscura.es/
+URL:https://www.gotifiestas.com/eventos/body-christmas-body-electric-tardeo
+ /
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e-20261219-hechizo-tributo-a-heroes-del-s@lacapillaoscura.es
+DTSTAMP:20261214T000000Z
+DTSTART;TZID=Europe/Madrid:20261219T210000
+DTEND;TZID=Europe/Madrid:20261220T000000
+SUMMARY:Hechizo (tributo a Héroes del Silencio)
+LOCATION:La Sala del Movistar Arena
+DESCRIPTION:MISA · Conciertos · Rock y punk\nPrecio orientativo: 22 € (
+ compra en la web oficial)\nEntradas: https://conciertos.club/madrid/concie
+ rtos/121657-hechizo-tributo-a-heroes-del-silencio\nHorario de misas · La 
+ Capilla Oscura · https://lacapillaoscura.es/
+URL:https://conciertos.club/madrid/conciertos/121657-hechizo-tributo-a-hero
+ es-del-silencio
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e-20261219-los-chicos-discipulos-de-dioni@lacapillaoscura.es
+DTSTAMP:20261214T000000Z
+DTSTART;TZID=Europe/Madrid:20261219T210000
+DTEND;TZID=Europe/Madrid:20261220T000000
+SUMMARY:Los Chicos + Discípulos de Dionisos + Johnny Casino
+LOCATION:Fun House\, C/ Palafox 8
+DESCRIPTION:MISA · Conciertos · Rock y punk\nPrecio orientativo: 18 € (
+ compra en la web oficial)\nEntradas: https://conciertos.club/madrid/concie
+ rtos/128419-los-chicos-discipulos-de-dionisos-johnny-casino\nHorario de mi
+ sas · La Capilla Oscura · https://lacapillaoscura.es/
+URL:https://conciertos.club/madrid/conciertos/128419-los-chicos-discipulos-
+ de-dionisos-johnny-casino
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

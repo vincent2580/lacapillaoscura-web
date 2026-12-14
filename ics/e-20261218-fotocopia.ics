@@ -27,13 +27,13 @@ UID:e-20261218-fotocopia@lacapillaoscura.es
 DTSTAMP:20261214T000000Z
 DTSTART;TZID=Europe/Madrid:20261218T210000
 DTEND;TZID=Europe/Madrid:20261219T000000
-SUMMARY:Fotocopia
+SUMMARY:Fotocopia ★
 LOCATION:Wurlitzer Ballroom\, C/ Tres Cruces 12
 DESCRIPTION:MISA · Conciertos · Oscuro (goth · darkwave · EBM · post-p
  unk)\nPrecio orientativo: 16\,51 € (compra en la web oficial)\nEntradas:
-  https://conciertos.club/madrid/conciertos/126537\nHorario de misas · La 
- Capilla Oscura · https://lacapillaoscura.es/
-URL:https://conciertos.club/madrid/conciertos/126537
+  https://www.gotifiestas.com/eventos/fotocopia-en-madrid/\nHorario de misa
+ s · La Capilla Oscura · https://lacapillaoscura.es/
+URL:https://www.gotifiestas.com/eventos/fotocopia-en-madrid/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
