@@ -61,6 +61,7 @@ KINDS = {"sala": ("Sala", "Salas"), "club": ("Club", "Clubs"), "bar": ("Bar", "B
 CSP_BASE = ("default-src 'self'; img-src 'self' data:{img}; style-src 'self'; script-src 'self'; font-src 'self'; "
             "connect-src 'self'; base-uri 'self'; form-action 'none'; object-src 'none'")
 OSM_TILES = "https://tile.openstreetmap.org"
+HOME_MORE = 5  # plans listed in the week card of Inicio under the picks
 AVISAME_SUBJECT = "Avísame · Edición 001"
 PLACEHOLDER = "[tu texto"
 
@@ -461,6 +462,17 @@ def main():
         if r["pick"]:
             picks.append({**r, "day": "toda la semana", "past": False})
     next_week = ag["weeks"][1] if len(ag["weeks"]) > 1 else None
+    # ... and the week's own plans under the picks, soonest first (at most HOME_MORE), so a quiet week never leaves
+    # the card half empty; when fewer than 3 are left this week, next week's first plans follow under their own label
+    week_more, left = [], HOME_MORE
+    for w, label in ((cur, "Esta semana"), (next_week, f"Semana que viene · {next_week['label']}" if next_week else "")):
+        if not w or left <= 0 or (w is next_week and sum(len(g["rows"]) for g in week_more) >= 3):
+            continue
+        rows = [{**r, "day": f"{d['wd'].lower()} {d['n']}", "past": False}
+                for d in w["days"] if not d["past"] for r in d["rows"] if not (w is cur and r["pick"])][:left]
+        if rows:
+            week_more.append({"label": label, "rows": rows})
+            left -= len(rows)
 
     # Noticias (§15.3.7): photos fetched into memory first (paced; cache = the published copies), pages later
     fetcher = nx.PhotoFetcher(a.photo_cache, a.photo_pace, a.no_photo_download)
@@ -537,7 +549,7 @@ def main():
         "day_ids_json": json.dumps(ag["day_ids"], ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/"),
         "cronicas": cron, "manif": manif, "listening": lis, "edicion": edicion, "templos": templos,
         "kinds_count": kinds_count, "map_json": map_json, "closing": closing, "n_templos": len(templos),
-        "strip": strip, "picks": picks, "csp": CSP_BASE.format(img=""), "preview": a.preview,
+        "strip": strip, "picks": picks, "week_more": week_more, "csp": CSP_BASE.format(img=""), "preview": a.preview,
         "mymaps_url": cfg["MYMAPS_URL"], "exports": exports, "textos": textos,
         "avisame_href": f"mailto:{EMAIL}?subject=" + urllib.parse.quote(AVISAME_SUBJECT, safe=""),
         "noticias": news, "news_home": news[:NEWS_HOME], "feed_css": feed_css,
