@@ -3,7 +3,8 @@
 Web de **La Capilla Oscura (LCO)**: horario de misas (conciertos de rock, metal y cultura oscura en Madrid), lo que
 suena, crónicas, saber, templos y tienda. Colto a la música.
 
-- The site is static and rebuilt **every 20 minutes** by `.github/workflows/build-pages.yml` from La Sacristía's two
+- The site is static and rebuilt **every 20 minutes** by `.github/workflows/build-pages.yml` (started on time by
+  `.github/workflows/clock.yml`, since GitHub drops most scheduled runs) from La Sacristía's two
   public feeds: `https://sacristia.lacapillaoscura.es/public/agenda.json` and `.../public/site.json`. They contain
   only public information (confirmed events, public data of the places, album titles and ratings).
 - `build/` is the generator (Python + Jinja2, `build/README.md`). The repo root is the published site.
