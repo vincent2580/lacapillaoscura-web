@@ -24,7 +24,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:e-20261120-baldung-grien-prado@lacapillaoscura.es
-DTSTAMP:20261218T000000Z
+DTSTAMP:20261219T000000Z
 DTSTART;VALUE=DATE:20261120
 DTEND;VALUE=DATE:20270308
 SUMMARY:Baldung Grien: Las edades y la muerte ★
@@ -37,64 +37,8 @@ URL:https://www.esmadrid.com/agenda/hans-baldung-grien-museo-prado
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:e-20261218-los-domingos-mea-culpa@lacapillaoscura.es
-DTSTAMP:20261218T000000Z
-DTSTART;TZID=Europe/Madrid:20261218T203000
-DTEND;TZID=Europe/Madrid:20261218T233000
-SUMMARY:Los Domingos + Mea Culpa
-LOCATION:Cadavra Club\, C/ Caballero de Gracia 10
-DESCRIPTION:MISA · Conciertos · Rock y punk\nPrecio orientativo: 13\,26 
- € (compra en la web oficial)\nEntradas: https://conciertos.club/madrid/c
- onciertos/129501-los-domingos-mea-culpa\nHorario de misas · La Capilla Os
- cura · https://lacapillaoscura.es/
-URL:https://conciertos.club/madrid/conciertos/129501-los-domingos-mea-culpa
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:e-20261218-darkened-nocturn-slaughtercult@lacapillaoscura.es
-DTSTAMP:20261218T000000Z
-DTSTART;TZID=Europe/Madrid:20261218T210000
-DTEND;TZID=Europe/Madrid:20261219T000000
-SUMMARY:Darkened Nocturn Slaughtercult + Nebiros
-LOCATION:Revi Live\, C/ Los Cavilas 4
-DESCRIPTION:MISA · Conciertos · Metal y heavy\nPrecio orientativo: sin co
- nfirmar (compra en la web oficial)\nEntradas: https://conciertos.club/madr
- id/conciertos/124867\nHorario de misas · La Capilla Oscura · https://lac
- apillaoscura.es/
-URL:https://conciertos.club/madrid/conciertos/124867
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:e-20261218-fotocopia@lacapillaoscura.es
-DTSTAMP:20261218T000000Z
-DTSTART;TZID=Europe/Madrid:20261218T210000
-DTEND;TZID=Europe/Madrid:20261219T000000
-SUMMARY:Fotocopia ★
-LOCATION:Wurlitzer Ballroom\, C/ Tres Cruces 12
-DESCRIPTION:MISA · Conciertos · Oscuro (goth · darkwave · EBM · post-p
- unk)\nPrecio orientativo: 16\,51 € (compra en la web oficial)\nEntradas:
-  https://www.gotifiestas.com/eventos/fotocopia-en-madrid/\nHorario de misa
- s · La Capilla Oscura · https://lacapillaoscura.es/
-URL:https://www.gotifiestas.com/eventos/fotocopia-en-madrid/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:e-20261218-los-chicos@lacapillaoscura.es
-DTSTAMP:20261218T000000Z
-DTSTART;TZID=Europe/Madrid:20261218T210000
-DTEND;TZID=Europe/Madrid:20261219T000000
-SUMMARY:Los Chicos + The Oddballs + Johnny Casino
-LOCATION:Fun House\, C/ Palafox 8
-DESCRIPTION:MISA · Conciertos · Rock y punk\nPrecio orientativo: 18/22 
- € (compra en la web oficial)\nEntradas: https://conciertos.club/madrid/c
- onciertos/128418\nHorario de misas · La Capilla Oscura · https://lacapil
- laoscura.es/
-URL:https://conciertos.club/madrid/conciertos/128418
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:e-20261219-body-christmas-body-electric-t@lacapillaoscura.es
-DTSTAMP:20261218T000000Z
+DTSTAMP:20261219T000000Z
 DTSTART;TZID=Europe/Madrid:20261219T180000
 DTEND;TZID=Europe/Madrid:20261219T210000
 SUMMARY:Body Christmas · Body Electric Tardeo ★
@@ -109,7 +53,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:e-20261219-hechizo-tributo-a-heroes-del-s@lacapillaoscura.es
-DTSTAMP:20261218T000000Z
+DTSTAMP:20261219T000000Z
 DTSTART;TZID=Europe/Madrid:20261219T210000
 DTEND;TZID=Europe/Madrid:20261220T000000
 SUMMARY:Hechizo (tributo a Héroes del Silencio)
@@ -124,7 +68,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:e-20261219-los-chicos-discipulos-de-dioni@lacapillaoscura.es
-DTSTAMP:20261218T000000Z
+DTSTAMP:20261219T000000Z
 DTSTART;TZID=Europe/Madrid:20261219T210000
 DTEND;TZID=Europe/Madrid:20261220T000000
 SUMMARY:Los Chicos + Discípulos de Dionisos + Johnny Casino
@@ -139,7 +83,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:e-20261219-porretas@lacapillaoscura.es
-DTSTAMP:20261218T000000Z
+DTSTAMP:20261219T000000Z
 DTSTART;TZID=Europe/Madrid:20261219T210000
 DTEND;TZID=Europe/Madrid:20261220T000000
 SUMMARY:Porretas
@@ -153,7 +97,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:e-20261226-tardeo-depeche-cure@lacapillaoscura.es
-DTSTAMP:20261218T000000Z
+DTSTAMP:20261219T000000Z
 DTSTART;TZID=Europe/Madrid:20261226T180000
 DTEND;TZID=Europe/Madrid:20261226T210000
 SUMMARY:Tardeo Depeche Mode\, New Order y The Cure
@@ -169,7 +113,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:e-20261226-grey-gallows@lacapillaoscura.es
-DTSTAMP:20261218T000000Z
+DTSTAMP:20261219T000000Z
 DTSTART;TZID=Europe/Madrid:20261226T210000
 DTEND;TZID=Europe/Madrid:20261227T000000
 SUMMARY:Grey Gallows
@@ -183,7 +127,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:e-20261229-fer-cabildo@lacapillaoscura.es
-DTSTAMP:20261218T000000Z
+DTSTAMP:20261219T000000Z
 DTSTART;TZID=Europe/Madrid:20261229T213000
 DTEND;TZID=Europe/Madrid:20261230T003000
 SUMMARY:Fer Cabildo & Los Riffmakers
