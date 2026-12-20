@@ -1,0 +1,43 @@
+{
+ "id": "reliquias-para-regalar",
+ "date": "2026-12-22",
+ "time": "20:15",
+ "kind": "guia",
+ "title": "Reliquias para regalar: cinco tiendas de discos en Madrid",
+ "dek": "Para acabar las compras de Navidad: tiendas de discos de rock, metal y oscuro del mapa de templos.",
+ "cover": {
+  "word": "Reliquias"
+ },
+ "blocks": [
+  {
+   "t": "texto",
+   "text": "En La Capilla Oscura, las reliquias son las tiendas de discos. Aquí van cinco del mapa para acabar las compras de Navidad. Antes de ir, mira sus horarios de fiestas en sus redes."
+  },
+  {
+   "t": "templos",
+   "ids": [
+    "p-la-rebelde-records",
+    "p-la-metralleta",
+    "p-killers-discos",
+    "p-bajo-el-volcan",
+    "p-ater-cosmo"
+   ],
+   "notes": {
+    "p-la-rebelde-records": "Nueva (nov 2026): punk, rock, darkwave y goth. Vende camisetas.",
+    "p-la-metralleta": "Vinilo de rock, metal y oscuro; firmas y showcases.",
+    "p-killers-discos": "Tienda de discos de metal.",
+    "p-bajo-el-volcan": "Firmas y conciertos pequeños.",
+    "p-ater-cosmo": "Firmas y showcases acústicos."
+   }
+  },
+  {
+   "t": "mapa"
+  },
+  {
+   "t": "pregunta",
+   "text": "¿Cuál es tu tienda de discos? Dímela y la añado al mapa.",
+   "subject": "Mi tienda de discos"
+  }
+ ],
+ "instagram": true
+}

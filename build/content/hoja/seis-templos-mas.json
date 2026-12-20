@@ -1,0 +1,45 @@
+{
+ "id": "seis-templos-mas",
+ "date": "2026-12-25",
+ "time": "19:45",
+ "kind": "guia",
+ "title": "Seis templos más en Madrid",
+ "dek": "Clubs y salas para cuando acaben las fiestas y vuelvan las noches.",
+ "cover": {
+  "img": "wall-crowd",
+  "alt": "Manos en alto ante un escenario iluminado, en blanco y negro"
+ },
+ "blocks": [
+  {
+   "t": "texto",
+   "text": "Seis templos más para cuando acaben las fiestas y vuelvan las noches. Con los seis del primer día, ya van doce."
+  },
+  {
+   "t": "templos",
+   "ids": [
+    "p-cadavra-club",
+    "p-sala-twin-rockola",
+    "p-copernico",
+    "p-siroco",
+    "p-shoko",
+    "p-maravillas-club"
+   ],
+   "notes": {
+    "p-cadavra-club": "Alternativo y EBM.",
+    "p-sala-twin-rockola": "RedRum Gothic Club: sábados, 23:00 (desde unos 10 €).",
+    "p-copernico": "Conciertos punk y rock, y club de jueves a sábado.",
+    "p-siroco": "Carteles a 15 €: rock, metal, stoner.",
+    "p-shoko": "Sala mediana.",
+    "p-maravillas-club": "Conciertos a 11 €."
+   }
+  },
+  {
+   "t": "mapa"
+  },
+  {
+   "t": "texto",
+   "text": "¿Falta tu templo? Escríbeme y lo añado al mapa."
+  }
+ ],
+ "instagram": true
+}

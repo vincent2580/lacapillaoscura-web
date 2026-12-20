@@ -1,0 +1,49 @@
+{
+ "id": "horario-de-misas-21-27-dic",
+ "date": "2026-12-21",
+ "time": "11:30",
+ "kind": "semana",
+ "title": "Horario de misas: 21–27 de diciembre",
+ "dek": "Semana de Navidad: las misas se concentran en el sábado.",
+ "cover": {
+  "img": "wall-riviera",
+  "alt": "Escenario de La Riviera con los focos encendidos antes de un concierto, en blanco y negro"
+ },
+ "blocks": [
+  {
+   "t": "texto",
+   "text": "Semana de Navidad: las misas se concentran en el sábado 26.\n\nY toda la semana, Baldung Grien en el Prado: gratis de 18 a 20 h."
+  },
+  {
+   "t": "semana",
+   "from": "2026-12-21",
+   "to": "2026-12-27"
+  },
+  {
+   "t": "semana",
+   "from": "2026-12-28",
+   "to": "2027-01-10",
+   "title": "Se acerca",
+   "max": 4,
+   "empty": "Todavía no hay misas confirmadas para después de Navidad."
+  },
+  {
+   "t": "texto",
+   "text": "¿Me falta alguna misa? Escríbeme y la añado. Guárdala y envíasela a quien te acompaña."
+  },
+  {
+   "t": "botones",
+   "items": [
+    {
+     "label": "Ver el horario completo",
+     "href": "/agenda/"
+    },
+    {
+     "label": "Toda la agenda en tu calendario",
+     "href": "@ics"
+    }
+   ]
+  }
+ ],
+ "instagram": true
+}

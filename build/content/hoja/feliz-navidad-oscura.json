@@ -1,0 +1,34 @@
+{
+ "id": "feliz-navidad-oscura",
+ "date": "2026-12-24",
+ "time": "12:30",
+ "kind": "nota",
+ "title": "Feliz Navidad oscura",
+ "dek": "Esta noche la capilla cierra. El sábado 26 vuelven las misas.",
+ "cover": {
+  "img": "wall-resurrection",
+  "alt": "Escenario de un festival al aire libre bajo un cielo nublado, en blanco y negro"
+ },
+ "blocks": [
+  {
+   "t": "texto",
+   "text": "Feliz Navidad oscura. Esta noche la capilla cierra. El sábado 26 vuelven las misas."
+  },
+  {
+   "t": "semana",
+   "from": "2026-12-26",
+   "to": "2026-12-27",
+   "title": "Vuelven las misas"
+  },
+  {
+   "t": "botones",
+   "items": [
+    {
+     "label": "Ver el horario completo",
+     "href": "/agenda/"
+    }
+   ]
+  }
+ ],
+ "instagram": true
+}

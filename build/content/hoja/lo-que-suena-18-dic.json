@@ -1,0 +1,49 @@
+{
+ "id": "lo-que-suena-18-dic",
+ "date": "2026-12-23",
+ "time": "20:30",
+ "kind": "novedades",
+ "title": "Lo que suena: salió el viernes 18",
+ "dek": "Metal y rock: cuatro discos antes de Navidad.",
+ "cover": {
+  "word": "Lo que suena"
+ },
+ "blocks": [
+  {
+   "t": "texto",
+   "text": "Cuatro discos nuevos del viernes 18 de diciembre: Black Death, Brother Against Brother, The Erinyes y el directo de Sonata Arctica."
+  },
+  {
+   "t": "discos",
+   "release_date": "2026-12-18",
+   "items": [
+    {
+     "artist": "Black Death",
+     "album": "Breaking The Chains Of Death",
+     "year": 2026
+    },
+    {
+     "artist": "Brother Against Brother",
+     "album": "The Legion Awakens",
+     "year": 2026
+    },
+    {
+     "artist": "The Erinyes",
+     "album": "Hide And Seek",
+     "year": 2026
+    },
+    {
+     "artist": "Sonata Arctica",
+     "album": "Live In Latin America",
+     "year": 2026
+    }
+   ]
+  },
+  {
+   "t": "pregunta",
+   "text": "¿Cuál pongo primero? Dímelo en Instagram o por correo.",
+   "subject": "Lo que suena 18 dic"
+  }
+ ],
+ "instagram": true
+}
