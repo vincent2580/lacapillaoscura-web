@@ -3,20 +3,35 @@
  "date": "2026-12-27",
  "time": "20:00",
  "kind": "pregunta",
- "title": "¿Cuál ha sido tu disco de 2026?",
- "dek": "Uno solo: banda, disco y la canción que más has puesto.",
+ "title": "Mi disco de 2026: Dear God, de The Pretty Reckless",
+ "dek": "Rock puro, fuerte e intenso. ¿Y el tuyo?",
  "cover": {
-  "img": "wall-rig",
-  "alt": "Estructura de luces de un escenario, en blanco y negro"
+  "img": "hoja/tpr-dear-god-riviera",
+  "alt": "Taylor Momsen, de The Pretty Reckless, en el escenario de La Riviera bajo luz azul",
+  "credit": "Foto: fotograma del vídeo de mi mujer en La Riviera, 9 de noviembre de 2026."
  },
  "blocks": [
   {
+   "t": "cita",
+   "text": "Rock puro, fuerte e intenso, con el grunge intacto. Me devolvió a los 15 años.",
+   "who": "La Capilla Oscura"
+  },
+  {
    "t": "texto",
-   "text": "Fin de año en la capilla. ¿Cuál ha sido tu disco de 2026? Uno solo: banda, disco y la canción que más has puesto.\n\nCon las respuestas hago una lista para todos."
+   "text": "Mi disco de 2026 es Dear God, de The Pretty Reckless. No son mi banda favorita, pero fueron la inspiración para empezar esta capilla, y este año se merecen el halago."
+  },
+  {
+   "t": "cronica",
+   "slug": "the-pretty-reckless-la-riviera-2026-11-09",
+   "text": "La primera noche de la gira europea de Dear God, en La Riviera, está en la crónica Nº 001."
+  },
+  {
+   "t": "texto",
+   "text": "Fin de año en la capilla. ¿Cuál ha sido el tuyo? Uno solo: banda, disco y la canción que más has puesto. Con las respuestas hago una lista para todos."
   },
   {
    "t": "pregunta",
-   "text": "¿Tu disco de 2026?",
+   "text": "¿Y tu disco de 2026?",
    "subject": "Mi disco de 2026"
   }
  ],
