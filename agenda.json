@@ -244,6 +244,19 @@
    "pick": false
   },
   {
+   "id": "e-20261228-perri-xmas-galerias-menospreci",
+   "date": "2026-12-28",
+   "date_end": null,
+   "time": "20:30",
+   "title": "Perri Xmas: Galerías Menospreciados + Santa Canela + Samsara",
+   "venue": "Sala El Sol",
+   "type": "misa",
+   "genre": "rock-punk",
+   "price": null,
+   "url": "https://salaelsol.com/",
+   "pick": false
+  },
+  {
    "id": "e-20261229-fer-cabildo",
    "date": "2026-12-29",
    "date_end": null,
@@ -254,6 +267,84 @@
    "genre": "rock-punk",
    "price": "12/15 €",
    "url": "https://conciertos.club/madrid/conciertos/129222",
+   "pick": false
+  },
+  {
+   "id": "e-20261230-los-imposibles",
+   "date": "2026-12-30",
+   "date_end": null,
+   "time": "21:00",
+   "title": "Los Imposibles",
+   "venue": "Fun House",
+   "type": "misa",
+   "genre": "rock-punk",
+   "price": "15 € · 18 € taquilla",
+   "url": "https://conciertos.club/madrid/conciertos/134032-los-imposibles",
+   "pick": false
+  },
+  {
+   "id": "e-20270101-nochevieja-fieston-de-nochevie",
+   "date": "2027-01-01",
+   "date_end": null,
+   "time": "01:00",
+   "title": "Nochevieja · Fiestón de Nochevieja (Las Flores de los Santos DJ set)",
+   "venue": "Maravillas Club",
+   "type": "vigilia",
+   "genre": "otros",
+   "price": "Desde 20 € con copa",
+   "url": "https://maravillasclub.com/fieston-de-nochevieja/",
+   "pick": false
+  },
+  {
+   "id": "e-20270101-nochevieja-fin-de-ano-con-dj-l",
+   "date": "2027-01-01",
+   "date_end": null,
+   "time": "01:00",
+   "title": "Nochevieja · Fin de Año con DJ Loop",
+   "venue": "Moby Dick Club",
+   "type": "vigilia",
+   "genre": "otros",
+   "price": "23 € · 30 € taquilla",
+   "url": "https://www.mobydickclub.com/",
+   "pick": false
+  },
+  {
+   "id": "e-20270101-nochevieja-happy-new-year-part",
+   "date": "2027-01-01",
+   "date_end": null,
+   "time": "01:00",
+   "title": "Nochevieja · Happy New Year Party 2027",
+   "venue": "La Reina Lagarta",
+   "type": "vigilia",
+   "genre": "oscuro",
+   "price": null,
+   "url": "https://www.gotifiestas.com/eventos/",
+   "pick": false
+  },
+  {
+   "id": "e-20270102-sex-museum",
+   "date": "2027-01-02",
+   "date_end": null,
+   "time": "21:00",
+   "title": "Sex Museum",
+   "venue": "Sala El Sol",
+   "type": "misa",
+   "genre": "rock-punk",
+   "price": null,
+   "url": "https://conciertos.club/madrid/conciertos/131106-sex-museum",
+   "pick": false
+  },
+  {
+   "id": "e-20270102-the-bank-robbers",
+   "date": "2027-01-02",
+   "date_end": null,
+   "time": "21:00",
+   "title": "The Bank Robbers",
+   "venue": "Fun House",
+   "type": "misa",
+   "genre": "rock-punk",
+   "price": "10 € · 13 € taquilla",
+   "url": "https://conciertos.club/madrid/conciertos/134031-the-bank-robbers",
    "pick": false
   }
  ]

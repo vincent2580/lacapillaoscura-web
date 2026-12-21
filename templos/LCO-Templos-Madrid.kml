@@ -63,6 +63,30 @@ Más en lacapillaoscura.es/templos/#p-gruta-77</description>
 <ExtendedData><Data name="Tipo"><value>Sala</value></Data><Data name="Ubicación"><value>exacta</value></Data><Data name="Ficha LCO"><value>https://lacapillaoscura.es/templos/#p-gruta-77</value></Data></ExtendedData>
 <Point><coordinates>-3.73149,40.39095,0</coordinates></Point>
 </Placemark>
+<Placemark id="p-la-riviera">
+<name>La Riviera</name>
+<description>Sala · Rock y punk, Metal y heavy
+Paseo Bajo de la Virgen del Puerto s/n · Arganzuela (Madrid Río) · Madrid
+Sala grande junto al Manzanares: giras de rock y metal, y fiestas Rock en Familia
+https://www.salariviera.com/
+https://www.instagram.com/salalariviera/
+Más en lacapillaoscura.es/templos/#p-la-riviera</description>
+<styleUrl>#lco-sala</styleUrl>
+<ExtendedData><Data name="Tipo"><value>Sala</value></Data><Data name="Ubicación"><value>exacta</value></Data><Data name="Ficha LCO"><value>https://lacapillaoscura.es/templos/#p-la-riviera</value></Data></ExtendedData>
+<Point><coordinates>-3.72213,40.41295,0</coordinates></Point>
+</Placemark>
+<Placemark id="p-moby-dick-club">
+<name>Moby Dick Club</name>
+<description>Sala · Rock y punk
+Avenida de Brasil 5 · Tetuán (Azca) · Madrid
+Sala de rock con conciertos, tributos, jams de Rockin'1000 y fiestas de fin de semana
+https://www.mobydickclub.com/
+https://www.instagram.com/mobydickclub/
+Más en lacapillaoscura.es/templos/#p-moby-dick-club</description>
+<styleUrl>#lco-sala</styleUrl>
+<ExtendedData><Data name="Tipo"><value>Sala</value></Data><Data name="Ubicación"><value>exacta</value></Data><Data name="Ficha LCO"><value>https://lacapillaoscura.es/templos/#p-moby-dick-club</value></Data></ExtendedData>
+<Point><coordinates>-3.69399,40.45458,0</coordinates></Point>
+</Placemark>
 <Placemark id="p-revi-live">
 <name>Revi Live</name>
 <description>Sala · Metal y heavy
@@ -231,6 +255,18 @@ Más en lacapillaoscura.es/templos/#p-copernico</description>
 <ExtendedData><Data name="Tipo"><value>Club</value></Data><Data name="Ubicación"><value>exacta</value></Data><Data name="Ficha LCO"><value>https://lacapillaoscura.es/templos/#p-copernico</value></Data></ExtendedData>
 <Point><coordinates>-3.71358,40.43527,0</coordinates></Point>
 </Placemark>
+<Placemark id="p-independance-club">
+<name>Independance Club</name>
+<description>Club · Oscuro (goth · darkwave · EBM · post-punk), Rock y punk
+C/ Atocha 127 · Centro (Atocha) · Madrid
+Sala de fiestas y conciertos: tardeos darkwave/post-punk (Depeche Mode, The Cure), noches temáticas
+https://www.independanceclub.com/
+https://www.instagram.com/independanceclub/
+Más en lacapillaoscura.es/templos/#p-independance-club</description>
+<styleUrl>#lco-club</styleUrl>
+<ExtendedData><Data name="Tipo"><value>Club</value></Data><Data name="Ubicación"><value>exacta</value></Data><Data name="Ficha LCO"><value>https://lacapillaoscura.es/templos/#p-independance-club</value></Data></ExtendedData>
+<Point><coordinates>-3.69268,40.40960,0</coordinates></Point>
+</Placemark>
 <Placemark id="p-la-reina-lagarta">
 <name>La Reina Lagarta</name>
 <description>Club · Oscuro (goth · darkwave · EBM · post-punk)
@@ -350,6 +386,43 @@ Más en lacapillaoscura.es/templos/#p-la-rebelde-records</description>
 <styleUrl>#lco-tienda</styleUrl>
 <ExtendedData><Data name="Tipo"><value>Tienda de discos</value></Data><Data name="Ubicación"><value>exacta</value></Data><Data name="Ficha LCO"><value>https://lacapillaoscura.es/templos/#p-la-rebelde-records</value></Data></ExtendedData>
 <Point><coordinates>-3.66592,40.39701,0</coordinates></Point>
+</Placemark>
+<Placemark id="p-punk-rocket-madriz">
+<name>Punk Rocket Madriz</name>
+<description>Tienda de discos · Rock y punk
+C/ Enrique Velasco 25 · Puente de Vallecas · Madrid
+Tienda de ropa punk y rock con marca propia (Hard to Handle), calzado, complementos y vinilos
+https://punkrocketmadriz.com/
+https://www.instagram.com/punkrocketmadrizshop/
+Más en lacapillaoscura.es/templos/#p-punk-rocket-madriz</description>
+<styleUrl>#lco-tienda</styleUrl>
+<ExtendedData><Data name="Tipo"><value>Tienda de discos</value></Data><Data name="Ubicación"><value>exacta</value></Data><Data name="Ficha LCO"><value>https://lacapillaoscura.es/templos/#p-punk-rocket-madriz</value></Data></ExtendedData>
+<Point><coordinates>-3.66045,40.39579,0</coordinates></Point>
+</Placemark>
+<Placemark id="p-telon-de-acero">
+<name>Telón de Acero</name>
+<description>Tienda de discos · Metal y heavy, Rock y punk
+C/ Emilio Gastesi Fernández 14 · Ciudad Lineal · Madrid
+Tienda de ropa y complementos de rock y metal (camisetas, merch de bandas). L–V 11–14 y 17–20, sáb 11–14
+https://www.telondeacero.es/
+Más en lacapillaoscura.es/templos/#p-telon-de-acero</description>
+<styleUrl>#lco-tienda</styleUrl>
+<ExtendedData><Data name="Tipo"><value>Tienda de discos</value></Data><Data name="Ubicación"><value>exacta</value></Data><Data name="Ficha LCO"><value>https://lacapillaoscura.es/templos/#p-telon-de-acero</value></Data></ExtendedData>
+<Point><coordinates>-3.64702,40.43567,0</coordinates></Point>
+</Placemark>
+</Folder>
+<Folder>
+<name>Otros</name>
+<Placemark id="p-el-rastro">
+<name>El Rastro</name>
+<description>Otro · Rock y punk, Fuera del altar (jazz, folk, otros)
+C/ Ribera de Curtidores · Embajadores (La Latina) · Madrid
+Mercadillo de domingos y festivos (9:00–15:00): ropa de segunda mano, discos y revistas, artesanía
+https://www.madridcitytourism.com/puntos-de-interes/el-rastro
+Más en lacapillaoscura.es/templos/#p-el-rastro</description>
+<styleUrl>#lco-otro</styleUrl>
+<ExtendedData><Data name="Tipo"><value>Otro</value></Data><Data name="Ubicación"><value>exacta</value></Data><Data name="Ficha LCO"><value>https://lacapillaoscura.es/templos/#p-el-rastro</value></Data></ExtendedData>
+<Point><coordinates>-3.70732,40.41058,0</coordinates></Point>
 </Placemark>
 </Folder>
 </Document>

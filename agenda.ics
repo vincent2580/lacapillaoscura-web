@@ -281,6 +281,19 @@ URL:https://www.mobydickclub.com/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:e-20261228-perri-xmas-galerias-menospreci@lacapillaoscura.es
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=Europe/Madrid:20261228T203000
+DTEND;TZID=Europe/Madrid:20261228T233000
+SUMMARY:Perri Xmas: Galerías Menospreciados + Santa Canela + Samsara
+LOCATION:Sala El Sol\, C/ Jardines 3
+DESCRIPTION:MISA · Conciertos · Rock y punk\nPrecio orientativo: sin conf
+ irmar (compra en la web oficial)\nEntradas: https://salaelsol.com/\nHorari
+ o de misas · La Capilla Oscura · https://lacapillaoscura.es/
+URL:https://salaelsol.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:e-20261229-fer-cabildo@lacapillaoscura.es
 DTSTAMP:20261221T000000Z
 DTSTART;TZID=Europe/Madrid:20261229T213000
@@ -292,6 +305,91 @@ DESCRIPTION:MISA · Conciertos · Rock y punk\nPrecio orientativo: 12/15
  onciertos/129222\nHorario de misas · La Capilla Oscura · https://lacapil
  laoscura.es/
 URL:https://conciertos.club/madrid/conciertos/129222
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e-20261230-los-imposibles@lacapillaoscura.es
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=Europe/Madrid:20261230T210000
+DTEND;TZID=Europe/Madrid:20261231T000000
+SUMMARY:Los Imposibles
+LOCATION:Fun House\, C/ Palafox 8
+DESCRIPTION:MISA · Conciertos · Rock y punk\nPrecio orientativo: 15 € 
+ · 18 € taquilla (compra en la web oficial)\nEntradas: https://concierto
+ s.club/madrid/conciertos/134032-los-imposibles\nHorario de misas · La Cap
+ illa Oscura · https://lacapillaoscura.es/
+URL:https://conciertos.club/madrid/conciertos/134032-los-imposibles
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e-20270101-nochevieja-fieston-de-nochevie@lacapillaoscura.es
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=Europe/Madrid:20270101T010000
+DTEND;TZID=Europe/Madrid:20270101T040000
+SUMMARY:Nochevieja · Fiestón de Nochevieja (Las Flores de los Santos DJ s
+ et)
+LOCATION:Maravillas Club\, C/ San Vicente Ferrer 33
+DESCRIPTION:VIGILIA · Fiestas · Fuera del altar (jazz\, folk\, otros)\nPr
+ ecio orientativo: Desde 20 € con copa (compra en la web oficial)\nEntrad
+ as: https://maravillasclub.com/fieston-de-nochevieja/\nHorario de misas ·
+  La Capilla Oscura · https://lacapillaoscura.es/
+URL:https://maravillasclub.com/fieston-de-nochevieja/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e-20270101-nochevieja-fin-de-ano-con-dj-l@lacapillaoscura.es
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=Europe/Madrid:20270101T010000
+DTEND;TZID=Europe/Madrid:20270101T040000
+SUMMARY:Nochevieja · Fin de Año con DJ Loop
+LOCATION:Moby Dick Club
+DESCRIPTION:VIGILIA · Fiestas · Fuera del altar (jazz\, folk\, otros)\nPr
+ ecio orientativo: 23 € · 30 € taquilla (compra en la web oficial)\nEn
+ tradas: https://www.mobydickclub.com/\nHorario de misas · La Capilla Oscu
+ ra · https://lacapillaoscura.es/
+URL:https://www.mobydickclub.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e-20270101-nochevieja-happy-new-year-part@lacapillaoscura.es
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=Europe/Madrid:20270101T010000
+DTEND;TZID=Europe/Madrid:20270101T040000
+SUMMARY:Nochevieja · Happy New Year Party 2027
+LOCATION:La Reina Lagarta\, C/ La Palma 14
+DESCRIPTION:VIGILIA · Fiestas · Oscuro (goth · darkwave · EBM · post-p
+ unk)\nPrecio orientativo: sin confirmar (compra en la web oficial)\nEntrad
+ as: https://www.gotifiestas.com/eventos/\nHorario de misas · La Capilla O
+ scura · https://lacapillaoscura.es/
+URL:https://www.gotifiestas.com/eventos/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e-20270102-sex-museum@lacapillaoscura.es
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=Europe/Madrid:20270102T210000
+DTEND;TZID=Europe/Madrid:20270103T000000
+SUMMARY:Sex Museum
+LOCATION:Sala El Sol\, C/ Jardines 3
+DESCRIPTION:MISA · Conciertos · Rock y punk\nPrecio orientativo: sin conf
+ irmar (compra en la web oficial)\nEntradas: https://conciertos.club/madrid
+ /conciertos/131106-sex-museum\nHorario de misas · La Capilla Oscura · ht
+ tps://lacapillaoscura.es/
+URL:https://conciertos.club/madrid/conciertos/131106-sex-museum
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e-20270102-the-bank-robbers@lacapillaoscura.es
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=Europe/Madrid:20270102T210000
+DTEND;TZID=Europe/Madrid:20270103T000000
+SUMMARY:The Bank Robbers
+LOCATION:Fun House\, C/ Palafox 8
+DESCRIPTION:MISA · Conciertos · Rock y punk\nPrecio orientativo: 10 € 
+ · 13 € taquilla (compra en la web oficial)\nEntradas: https://concierto
+ s.club/madrid/conciertos/134031-the-bank-robbers\nHorario de misas · La C
+ apilla Oscura · https://lacapillaoscura.es/
+URL:https://conciertos.club/madrid/conciertos/134031-the-bank-robbers
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

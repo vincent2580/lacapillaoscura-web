@@ -1,0 +1,41 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//La Capilla Oscura//Horario de misas//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Nochevieja · Fiestón de Nochevieja (Las Flores de los Santos
+  DJ set)
+X-WR-TIMEZONE:Europe/Madrid
+BEGIN:VTIMEZONE
+TZID:Europe/Madrid
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:e-20270101-nochevieja-fieston-de-nochevie@lacapillaoscura.es
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=Europe/Madrid:20270101T010000
+DTEND;TZID=Europe/Madrid:20270101T040000
+SUMMARY:Nochevieja · Fiestón de Nochevieja (Las Flores de los Santos DJ s
+ et)
+LOCATION:Maravillas Club\, C/ San Vicente Ferrer 33
+DESCRIPTION:VIGILIA · Fiestas · Fuera del altar (jazz\, folk\, otros)\nPr
+ ecio orientativo: Desde 20 € con copa (compra en la web oficial)\nEntrad
+ as: https://maravillasclub.com/fieston-de-nochevieja/\nHorario de misas ·
+  La Capilla Oscura · https://lacapillaoscura.es/
+URL:https://maravillasclub.com/fieston-de-nochevieja/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
