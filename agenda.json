@@ -23,6 +23,32 @@
    "pick": true
   },
   {
+   "id": "e-20261222-perri-xmas-perro-cadaver-quinc",
+   "date": "2026-12-22",
+   "date_end": null,
+   "time": "20:30",
+   "title": "Perri Xmas: Perro Cadáver + Quincalla + Princess Margaret & The Slaves",
+   "venue": "Sala El Sol",
+   "type": "misa",
+   "genre": "rock-punk",
+   "price": null,
+   "url": "https://salaelsol.com/",
+   "pick": false
+  },
+  {
+   "id": "e-20261223-yo-diablo",
+   "date": "2026-12-23",
+   "date_end": null,
+   "time": "20:30",
+   "title": "Yo Diablo",
+   "venue": "Sala El Sol",
+   "type": "misa",
+   "genre": "rock-punk",
+   "price": "13,48 €",
+   "url": "https://conciertos.club/madrid/conciertos/133227-yo-diablo",
+   "pick": false
+  },
+  {
    "id": "e-20261226-tardeo-depeche-cure",
    "date": "2026-12-26",
    "date_end": null,
@@ -33,6 +59,19 @@
    "genre": "oscuro",
    "price": "Gratis/16 €",
    "url": "https://www.gotifiestas.com/eventos/depeche-mode-new-order-the-cure-sesion-tardeo/",
+   "pick": true
+  },
+  {
+   "id": "e-20261226-cerdo-aereo-punk-rock-navideno",
+   "date": "2026-12-26",
+   "date_end": null,
+   "time": "21:00",
+   "title": "Cerdo Aéreo (punk rock navideño)",
+   "venue": "Sala El Sol",
+   "type": "misa",
+   "genre": "rock-punk",
+   "price": null,
+   "url": "https://salaelsol.com/",
    "pick": false
   },
   {
@@ -46,6 +85,32 @@
    "genre": "oscuro",
    "price": null,
    "url": "https://www.gotifiestas.com/eventos/grey-gallows-cadavra-club-madrid/",
+   "pick": false
+  },
+  {
+   "id": "e-20261226-winter-ball-iii-shadowplay",
+   "date": "2026-12-26",
+   "date_end": null,
+   "time": "23:59",
+   "title": "Winter Ball III · Shadowplay",
+   "venue": "Sala Varvi",
+   "type": "vigilia",
+   "genre": "oscuro",
+   "price": "10 €",
+   "url": "https://www.gotifiestas.com/eventos/winter-ball-shadowplay-26-12/",
+   "pick": true
+  },
+  {
+   "id": "e-20261227-tributo-a-metallica-candleligh",
+   "date": "2026-12-27",
+   "date_end": null,
+   "time": "19:00",
+   "title": "Tributo a Metallica (Candlelight)",
+   "venue": "Four Seasons Hotel Madrid",
+   "type": "misa",
+   "genre": "otros",
+   "price": "25 €",
+   "url": "https://conciertos.club/madrid/conciertos/123588-tributo-a-metallica-candlelight",
    "pick": false
   },
   {

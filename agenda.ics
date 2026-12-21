@@ -37,11 +37,39 @@ URL:https://www.esmadrid.com/agenda/hans-baldung-grien-museo-prado
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:e-20261222-perri-xmas-perro-cadaver-quinc@lacapillaoscura.es
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=Europe/Madrid:20261222T203000
+DTEND;TZID=Europe/Madrid:20261222T233000
+SUMMARY:Perri Xmas: Perro Cadáver + Quincalla + Princess Margaret & The Sl
+ aves
+LOCATION:Sala El Sol\, C/ Jardines 3
+DESCRIPTION:MISA · Conciertos · Rock y punk\nPrecio orientativo: sin conf
+ irmar (compra en la web oficial)\nEntradas: https://salaelsol.com/\nHorari
+ o de misas · La Capilla Oscura · https://lacapillaoscura.es/
+URL:https://salaelsol.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e-20261223-yo-diablo@lacapillaoscura.es
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=Europe/Madrid:20261223T203000
+DTEND;TZID=Europe/Madrid:20261223T233000
+SUMMARY:Yo Diablo
+LOCATION:Sala El Sol\, C/ Jardines 3
+DESCRIPTION:MISA · Conciertos · Rock y punk\nPrecio orientativo: 13\,48 
+ € (compra en la web oficial)\nEntradas: https://conciertos.club/madrid/c
+ onciertos/133227-yo-diablo\nHorario de misas · La Capilla Oscura · https
+ ://lacapillaoscura.es/
+URL:https://conciertos.club/madrid/conciertos/133227-yo-diablo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:e-20261226-tardeo-depeche-cure@lacapillaoscura.es
 DTSTAMP:20261221T000000Z
 DTSTART;TZID=Europe/Madrid:20261226T180000
 DTEND;TZID=Europe/Madrid:20261226T210000
-SUMMARY:Tardeo Depeche Mode\, New Order y The Cure
+SUMMARY:Tardeo Depeche Mode\, New Order y The Cure ★
 LOCATION:Independance Club
 DESCRIPTION:VIGILIA · Fiestas · Oscuro (goth · darkwave · EBM · post-p
  unk)\nPrecio orientativo: Gratis/16 € (compra en la web oficial)\nEntrad
@@ -50,6 +78,19 @@ DESCRIPTION:VIGILIA · Fiestas · Oscuro (goth · darkwave · EBM · post-p
  cura.es/
 URL:https://www.gotifiestas.com/eventos/depeche-mode-new-order-the-cure-ses
  ion-tardeo/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e-20261226-cerdo-aereo-punk-rock-navideno@lacapillaoscura.es
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=Europe/Madrid:20261226T210000
+DTEND;TZID=Europe/Madrid:20261227T000000
+SUMMARY:Cerdo Aéreo (punk rock navideño)
+LOCATION:Sala El Sol\, C/ Jardines 3
+DESCRIPTION:MISA · Conciertos · Rock y punk\nPrecio orientativo: sin conf
+ irmar (compra en la web oficial)\nEntradas: https://salaelsol.com/\nHorari
+ o de misas · La Capilla Oscura · https://lacapillaoscura.es/
+URL:https://salaelsol.com/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -64,6 +105,35 @@ DESCRIPTION:MISA · Conciertos · Oscuro (goth · darkwave · EBM · post-p
  as: https://www.gotifiestas.com/eventos/grey-gallows-cadavra-club-madrid/\
  nHorario de misas · La Capilla Oscura · https://lacapillaoscura.es/
 URL:https://www.gotifiestas.com/eventos/grey-gallows-cadavra-club-madrid/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e-20261226-winter-ball-iii-shadowplay@lacapillaoscura.es
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=Europe/Madrid:20261226T235900
+DTEND;TZID=Europe/Madrid:20261227T025900
+SUMMARY:Winter Ball III · Shadowplay ★
+LOCATION:Sala Varvi
+DESCRIPTION:VIGILIA · Fiestas · Oscuro (goth · darkwave · EBM · post-p
+ unk)\nPrecio orientativo: 10 € (compra en la web oficial)\nEntradas: htt
+ ps://www.gotifiestas.com/eventos/winter-ball-shadowplay-26-12/\nHorario de
+  misas · La Capilla Oscura · https://lacapillaoscura.es/
+URL:https://www.gotifiestas.com/eventos/winter-ball-shadowplay-26-12/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e-20261227-tributo-a-metallica-candleligh@lacapillaoscura.es
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=Europe/Madrid:20261227T190000
+DTEND;TZID=Europe/Madrid:20261227T220000
+SUMMARY:Tributo a Metallica (Candlelight)
+LOCATION:Four Seasons Hotel Madrid
+DESCRIPTION:MISA · Conciertos · Fuera del altar (jazz\, folk\, otros)\nPr
+ ecio orientativo: 25 € (compra en la web oficial)\nEntradas: https://con
+ ciertos.club/madrid/conciertos/123588-tributo-a-metallica-candlelight\nHor
+ ario de misas · La Capilla Oscura · https://lacapillaoscura.es/
+URL:https://conciertos.club/madrid/conciertos/123588-tributo-a-metallica-ca
+ ndlelight
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
