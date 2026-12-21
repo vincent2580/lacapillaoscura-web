@@ -36,6 +36,19 @@
    "pick": false
   },
   {
+   "id": "e-20261223-rockin-1000-jam-session-rockin",
+   "date": "2026-12-23",
+   "date_end": null,
+   "time": "20:00",
+   "title": "Rockin'1000 Jam Session · Rockin'Nochebuena",
+   "venue": "Moby Dick Club",
+   "type": "misa",
+   "genre": "rock-punk",
+   "price": "Gratis",
+   "url": "https://www.mobydickclub.com/",
+   "pick": false
+  },
+  {
    "id": "e-20261223-yo-diablo",
    "date": "2026-12-23",
    "date_end": null,
@@ -75,6 +88,19 @@
    "pick": false
   },
   {
+   "id": "e-20261225-metropop-navidad-con-bocatas-2",
+   "date": "2026-12-25",
+   "date_end": null,
+   "time": "21:00",
+   "title": "Metropop · Navidad con Bocatas 2026",
+   "venue": "Sala El Sol",
+   "type": "misa",
+   "genre": "rock-punk",
+   "price": null,
+   "url": "https://salaelsol.com/",
+   "pick": false
+  },
+  {
    "id": "e-20261226-tardeo-depeche-cure",
    "date": "2026-12-26",
    "date_end": null,
@@ -88,6 +114,19 @@
    "pick": true
   },
   {
+   "id": "e-20261226-alchemy-project-tributo-a-dire",
+   "date": "2026-12-26",
+   "date_end": null,
+   "time": "20:00",
+   "title": "Alchemy Project · tributo a Dire Straits",
+   "venue": "Teatro Eslava",
+   "type": "misa",
+   "genre": "otros",
+   "price": "34 €",
+   "url": "https://conciertos.club/madrid/conciertos/124715-alchemy-project-tributo-a-dire-straits",
+   "pick": false
+  },
+  {
    "id": "e-20261226-fundacion-francisco-frankenste",
    "date": "2026-12-26",
    "date_end": null,
@@ -98,6 +137,19 @@
    "genre": "rock-punk",
    "price": "15 €",
    "url": "https://conciertos.club/madrid/conciertos/134020-fundacion-francisco-frankenstein",
+   "pick": false
+  },
+  {
+   "id": "e-20261226-lobos-tributo-a-leiva-y-pereza",
+   "date": "2026-12-26",
+   "date_end": null,
+   "time": "20:30",
+   "title": "Lobos · tributo a Leiva y Pereza",
+   "venue": "Moby Dick Club",
+   "type": "misa",
+   "genre": "otros",
+   "price": "Desde 15 € · 20 € taquilla",
+   "url": "https://www.mobydickclub.com/",
    "pick": false
   },
   {
@@ -127,6 +179,19 @@
    "pick": false
   },
   {
+   "id": "e-20261226-rainbow-sheeps-polarity",
+   "date": "2026-12-26",
+   "date_end": null,
+   "time": "21:00",
+   "title": "Rainbow Sheeps + Polarity",
+   "venue": "Wurlitzer Ballroom",
+   "type": "misa",
+   "genre": "metal",
+   "price": "Taquilla",
+   "url": "https://wurlitzerballroom.com/concierto/rainbow-sheeps-polarity-2026-12-26",
+   "pick": false
+  },
+  {
    "id": "e-20261226-winter-ball-iii-shadowplay",
    "date": "2026-12-26",
    "date_end": null,
@@ -140,6 +205,19 @@
    "pick": true
   },
   {
+   "id": "e-20261227-rock-en-familia-christmas-part",
+   "date": "2026-12-27",
+   "date_end": null,
+   "time": "12:00",
+   "title": "Rock en Familia · Christmas Party",
+   "venue": "La Riviera",
+   "type": "misa",
+   "genre": "rock-punk",
+   "price": null,
+   "url": "https://www.notikumi.com/2026/12/27/rock-en-familia-christmas-party-madrid",
+   "pick": false
+  },
+  {
    "id": "e-20261227-tributo-a-metallica-candleligh",
    "date": "2026-12-27",
    "date_end": null,
@@ -150,6 +228,19 @@
    "genre": "otros",
    "price": "25 €",
    "url": "https://conciertos.club/madrid/conciertos/123588-tributo-a-metallica-candlelight",
+   "pick": false
+  },
+  {
+   "id": "e-20261227-los-petersellers-la-previa-de",
+   "date": "2026-12-27",
+   "date_end": null,
+   "time": "20:30",
+   "title": "Los Petersellers · La previa de Santos Inocentes",
+   "venue": "Moby Dick Club",
+   "type": "misa",
+   "genre": "rock-punk",
+   "price": "15 € · 18 € taquilla",
+   "url": "https://www.mobydickclub.com/",
    "pick": false
   },
   {

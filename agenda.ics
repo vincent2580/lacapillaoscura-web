@@ -51,6 +51,19 @@ URL:https://salaelsol.com/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:e-20261223-rockin-1000-jam-session-rockin@lacapillaoscura.es
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=Europe/Madrid:20261223T200000
+DTEND;TZID=Europe/Madrid:20261223T230000
+SUMMARY:Rockin'1000 Jam Session · Rockin'Nochebuena
+LOCATION:Moby Dick Club
+DESCRIPTION:MISA · Conciertos · Rock y punk\nPrecio orientativo: Gratis (
+ compra en la web oficial)\nEntradas: https://www.mobydickclub.com/\nHorari
+ o de misas · La Capilla Oscura · https://lacapillaoscura.es/
+URL:https://www.mobydickclub.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:e-20261223-yo-diablo@lacapillaoscura.es
 DTSTAMP:20261221T000000Z
 DTSTART;TZID=Europe/Madrid:20261223T203000
@@ -95,6 +108,19 @@ URL:https://conciertos.club/madrid/conciertos/133943-fiesta-folc-records-va
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:e-20261225-metropop-navidad-con-bocatas-2@lacapillaoscura.es
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=Europe/Madrid:20261225T210000
+DTEND;TZID=Europe/Madrid:20261226T000000
+SUMMARY:Metropop · Navidad con Bocatas 2026
+LOCATION:Sala El Sol\, C/ Jardines 3
+DESCRIPTION:MISA · Conciertos · Rock y punk\nPrecio orientativo: sin conf
+ irmar (compra en la web oficial)\nEntradas: https://salaelsol.com/\nHorari
+ o de misas · La Capilla Oscura · https://lacapillaoscura.es/
+URL:https://salaelsol.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:e-20261226-tardeo-depeche-cure@lacapillaoscura.es
 DTSTAMP:20261221T000000Z
 DTSTART;TZID=Europe/Madrid:20261226T180000
@@ -111,6 +137,21 @@ URL:https://www.gotifiestas.com/eventos/depeche-mode-new-order-the-cure-ses
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:e-20261226-alchemy-project-tributo-a-dire@lacapillaoscura.es
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=Europe/Madrid:20261226T200000
+DTEND;TZID=Europe/Madrid:20261226T230000
+SUMMARY:Alchemy Project · tributo a Dire Straits
+LOCATION:Teatro Eslava
+DESCRIPTION:MISA · Conciertos · Fuera del altar (jazz\, folk\, otros)\nPr
+ ecio orientativo: 34 € (compra en la web oficial)\nEntradas: https://con
+ ciertos.club/madrid/conciertos/124715-alchemy-project-tributo-a-dire-strai
+ ts\nHorario de misas · La Capilla Oscura · https://lacapillaoscura.es/
+URL:https://conciertos.club/madrid/conciertos/124715-alchemy-project-tribut
+ o-a-dire-straits
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:e-20261226-fundacion-francisco-frankenste@lacapillaoscura.es
 DTSTAMP:20261221T000000Z
 DTSTART;TZID=Europe/Madrid:20261226T200000
@@ -123,6 +164,20 @@ DESCRIPTION:MISA · Conciertos · Rock y punk\nPrecio orientativo: 15 € (
  la Oscura · https://lacapillaoscura.es/
 URL:https://conciertos.club/madrid/conciertos/134020-fundacion-francisco-fr
  ankenstein
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e-20261226-lobos-tributo-a-leiva-y-pereza@lacapillaoscura.es
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=Europe/Madrid:20261226T203000
+DTEND;TZID=Europe/Madrid:20261226T233000
+SUMMARY:Lobos · tributo a Leiva y Pereza
+LOCATION:Moby Dick Club
+DESCRIPTION:MISA · Conciertos · Fuera del altar (jazz\, folk\, otros)\nPr
+ ecio orientativo: Desde 15 € · 20 € taquilla (compra en la web oficia
+ l)\nEntradas: https://www.mobydickclub.com/\nHorario de misas · La Capill
+ a Oscura · https://lacapillaoscura.es/
+URL:https://www.mobydickclub.com/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -153,6 +208,21 @@ URL:https://www.gotifiestas.com/eventos/grey-gallows-cadavra-club-madrid/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:e-20261226-rainbow-sheeps-polarity@lacapillaoscura.es
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=Europe/Madrid:20261226T210000
+DTEND;TZID=Europe/Madrid:20261227T000000
+SUMMARY:Rainbow Sheeps + Polarity
+LOCATION:Wurlitzer Ballroom\, C/ Tres Cruces 12
+DESCRIPTION:MISA · Conciertos · Metal y heavy\nPrecio orientativo: Taquil
+ la (compra en la web oficial)\nEntradas: https://wurlitzerballroom.com/con
+ cierto/rainbow-sheeps-polarity-2026-12-26\nHorario de misas · La Capilla 
+ Oscura · https://lacapillaoscura.es/
+URL:https://wurlitzerballroom.com/concierto/rainbow-sheeps-polarity-2026-12
+ -26
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:e-20261226-winter-ball-iii-shadowplay@lacapillaoscura.es
 DTSTAMP:20261221T000000Z
 DTSTART;TZID=Europe/Madrid:20261226T235900
@@ -164,6 +234,21 @@ DESCRIPTION:VIGILIA · Fiestas · Oscuro (goth · darkwave · EBM · post-p
  ps://www.gotifiestas.com/eventos/winter-ball-shadowplay-26-12/\nHorario de
   misas · La Capilla Oscura · https://lacapillaoscura.es/
 URL:https://www.gotifiestas.com/eventos/winter-ball-shadowplay-26-12/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e-20261227-rock-en-familia-christmas-part@lacapillaoscura.es
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=Europe/Madrid:20261227T120000
+DTEND;TZID=Europe/Madrid:20261227T150000
+SUMMARY:Rock en Familia · Christmas Party
+LOCATION:La Riviera
+DESCRIPTION:MISA · Conciertos · Rock y punk\nPrecio orientativo: sin conf
+ irmar (compra en la web oficial)\nEntradas: https://www.notikumi.com/2026/
+ 12/27/rock-en-familia-christmas-party-madrid\nHorario de misas · La Capil
+ la Oscura · https://lacapillaoscura.es/
+URL:https://www.notikumi.com/2026/12/27/rock-en-familia-christmas-party-mad
+ rid
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -179,6 +264,20 @@ DESCRIPTION:MISA · Conciertos · Fuera del altar (jazz\, folk\, otros)\nPr
  ario de misas · La Capilla Oscura · https://lacapillaoscura.es/
 URL:https://conciertos.club/madrid/conciertos/123588-tributo-a-metallica-ca
  ndlelight
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e-20261227-los-petersellers-la-previa-de@lacapillaoscura.es
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=Europe/Madrid:20261227T203000
+DTEND;TZID=Europe/Madrid:20261227T233000
+SUMMARY:Los Petersellers · La previa de Santos Inocentes
+LOCATION:Moby Dick Club
+DESCRIPTION:MISA · Conciertos · Rock y punk\nPrecio orientativo: 15 € 
+ · 18 € taquilla (compra en la web oficial)\nEntradas: https://www.mobyd
+ ickclub.com/\nHorario de misas · La Capilla Oscura · https://lacapillaos
+ cura.es/
+URL:https://www.mobydickclub.com/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

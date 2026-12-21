@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//La Capilla Oscura//Horario de misas//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Lobos · tributo a Leiva y Pereza
+X-WR-TIMEZONE:Europe/Madrid
+BEGIN:VTIMEZONE
+TZID:Europe/Madrid
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:e-20261226-lobos-tributo-a-leiva-y-pereza@lacapillaoscura.es
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=Europe/Madrid:20261226T203000
+DTEND;TZID=Europe/Madrid:20261226T233000
+SUMMARY:Lobos · tributo a Leiva y Pereza
+LOCATION:Moby Dick Club
+DESCRIPTION:MISA · Conciertos · Fuera del altar (jazz\, folk\, otros)\nPr
+ ecio orientativo: Desde 15 € · 20 € taquilla (compra en la web oficia
+ l)\nEntradas: https://www.mobydickclub.com/\nHorario de misas · La Capill
+ a Oscura · https://lacapillaoscura.es/
+URL:https://www.mobydickclub.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
