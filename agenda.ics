@@ -65,6 +65,36 @@ URL:https://conciertos.club/madrid/conciertos/133227-yo-diablo
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:e-20261223-the-five-cannons@lacapillaoscura.es
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=Europe/Madrid:20261223T213000
+DTEND;TZID=Europe/Madrid:20261224T003000
+SUMMARY:The Five Cannons
+LOCATION:Fun House\, C/ Palafox 8
+DESCRIPTION:MISA · Conciertos · Rock y punk\nPrecio orientativo: 15 € (
+ compra en la web oficial)\nEntradas: https://conciertos.club/madrid/concie
+ rtos/134021-the-five-cannons\nHorario de misas · La Capilla Oscura · htt
+ ps://lacapillaoscura.es/
+URL:https://conciertos.club/madrid/conciertos/134021-the-five-cannons
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e-20261225-fiesta-folc-records-varonas-ca@lacapillaoscura.es
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=Europe/Madrid:20261225T203000
+DTEND;TZID=Europe/Madrid:20261225T233000
+SUMMARY:Fiesta FOLC Records: Varonas + Capitán Entresijos + Greasy & Grizz
+ ly
+LOCATION:Fun House\, C/ Palafox 8
+DESCRIPTION:MISA · Conciertos · Rock y punk\nPrecio orientativo: 10 € (
+ compra en la web oficial)\nEntradas: https://conciertos.club/madrid/concie
+ rtos/133943-fiesta-folc-records-varonas-capitan-entresijos-greasy-grizzly\
+ nHorario de misas · La Capilla Oscura · https://lacapillaoscura.es/
+URL:https://conciertos.club/madrid/conciertos/133943-fiesta-folc-records-va
+ ronas-capitan-entresijos-greasy-grizzly
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:e-20261226-tardeo-depeche-cure@lacapillaoscura.es
 DTSTAMP:20261221T000000Z
 DTSTART;TZID=Europe/Madrid:20261226T180000
@@ -78,6 +108,21 @@ DESCRIPTION:VIGILIA · Fiestas · Oscuro (goth · darkwave · EBM · post-p
  cura.es/
 URL:https://www.gotifiestas.com/eventos/depeche-mode-new-order-the-cure-ses
  ion-tardeo/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e-20261226-fundacion-francisco-frankenste@lacapillaoscura.es
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=Europe/Madrid:20261226T200000
+DTEND;TZID=Europe/Madrid:20261226T230000
+SUMMARY:Fundación Francisco Frankenstein
+LOCATION:Fun House\, C/ Palafox 8
+DESCRIPTION:MISA · Conciertos · Rock y punk\nPrecio orientativo: 15 € (
+ compra en la web oficial)\nEntradas: https://conciertos.club/madrid/concie
+ rtos/134020-fundacion-francisco-frankenstein\nHorario de misas · La Capil
+ la Oscura · https://lacapillaoscura.es/
+URL:https://conciertos.club/madrid/conciertos/134020-fundacion-francisco-fr
+ ankenstein
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

@@ -49,6 +49,32 @@
    "pick": false
   },
   {
+   "id": "e-20261223-the-five-cannons",
+   "date": "2026-12-23",
+   "date_end": null,
+   "time": "21:30",
+   "title": "The Five Cannons",
+   "venue": "Fun House",
+   "type": "misa",
+   "genre": "rock-punk",
+   "price": "15 €",
+   "url": "https://conciertos.club/madrid/conciertos/134021-the-five-cannons",
+   "pick": false
+  },
+  {
+   "id": "e-20261225-fiesta-folc-records-varonas-ca",
+   "date": "2026-12-25",
+   "date_end": null,
+   "time": "20:30",
+   "title": "Fiesta FOLC Records: Varonas + Capitán Entresijos + Greasy & Grizzly",
+   "venue": "Fun House",
+   "type": "misa",
+   "genre": "rock-punk",
+   "price": "10 €",
+   "url": "https://conciertos.club/madrid/conciertos/133943-fiesta-folc-records-varonas-capitan-entresijos-greasy-grizzly",
+   "pick": false
+  },
+  {
    "id": "e-20261226-tardeo-depeche-cure",
    "date": "2026-12-26",
    "date_end": null,
@@ -60,6 +86,19 @@
    "price": "Gratis/16 €",
    "url": "https://www.gotifiestas.com/eventos/depeche-mode-new-order-the-cure-sesion-tardeo/",
    "pick": true
+  },
+  {
+   "id": "e-20261226-fundacion-francisco-frankenste",
+   "date": "2026-12-26",
+   "date_end": null,
+   "time": "20:00",
+   "title": "Fundación Francisco Frankenstein",
+   "venue": "Fun House",
+   "type": "misa",
+   "genre": "rock-punk",
+   "price": "15 €",
+   "url": "https://conciertos.club/madrid/conciertos/134020-fundacion-francisco-frankenstein",
+   "pick": false
   },
   {
    "id": "e-20261226-cerdo-aereo-punk-rock-navideno",
