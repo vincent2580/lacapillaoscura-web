@@ -25,6 +25,7 @@ KIND_META = {
     "club": ("Club", "Clubs", "#9B7FD6"),
     "bar": ("Bar", "Bares", "#D6A43E"),
     "tienda": ("Tienda de discos", "Tiendas", "#46B3A5"),
+    "ropa": ("Tienda de ropa", "Tiendas de ropa", "#D46FA6"),
     "museo": ("Museo", "Museos", "#6F98DE"),
     "otro": ("Otro", "Otros", "#A39C90"),
 }
