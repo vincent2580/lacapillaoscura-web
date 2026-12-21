@@ -399,27 +399,30 @@ Más en lacapillaoscura.es/templos/#p-la-rebelde-records</description>
 <ExtendedData><Data name="Tipo"><value>Tienda de discos</value></Data><Data name="Ubicación"><value>exacta</value></Data><Data name="Ficha LCO"><value>https://lacapillaoscura.es/templos/#p-la-rebelde-records</value></Data></ExtendedData>
 <Point><coordinates>-3.66592,40.39701,0</coordinates></Point>
 </Placemark>
+</Folder>
+<Folder>
+<name>Tiendas de ropa</name>
 <Placemark id="p-punk-rocket-madriz">
 <name>Punk Rocket Madriz</name>
-<description>Tienda de discos · Rock y punk
+<description>Tienda de ropa · Rock y punk
 C/ Enrique Velasco 25 · Puente de Vallecas · Madrid
 Tienda de ropa punk y rock con marca propia (Hard to Handle), calzado, complementos y vinilos
 https://punkrocketmadriz.com/
 https://www.instagram.com/punkrocketmadrizshop/
 Más en lacapillaoscura.es/templos/#p-punk-rocket-madriz</description>
-<styleUrl>#lco-tienda</styleUrl>
-<ExtendedData><Data name="Tipo"><value>Tienda de discos</value></Data><Data name="Ubicación"><value>exacta</value></Data><Data name="Ficha LCO"><value>https://lacapillaoscura.es/templos/#p-punk-rocket-madriz</value></Data></ExtendedData>
+<styleUrl>#lco-ropa</styleUrl>
+<ExtendedData><Data name="Tipo"><value>Tienda de ropa</value></Data><Data name="Ubicación"><value>exacta</value></Data><Data name="Ficha LCO"><value>https://lacapillaoscura.es/templos/#p-punk-rocket-madriz</value></Data></ExtendedData>
 <Point><coordinates>-3.66045,40.39579,0</coordinates></Point>
 </Placemark>
 <Placemark id="p-telon-de-acero">
 <name>Telón de Acero</name>
-<description>Tienda de discos · Metal y heavy, Rock y punk
+<description>Tienda de ropa · Metal y heavy, Rock y punk
 C/ Emilio Gastesi Fernández 14 · Ciudad Lineal · Madrid
 Tienda de ropa y complementos de rock y metal (camisetas, merch de bandas). L–V 11–14 y 17–20, sáb 11–14
 https://www.telondeacero.es/
 Más en lacapillaoscura.es/templos/#p-telon-de-acero</description>
-<styleUrl>#lco-tienda</styleUrl>
-<ExtendedData><Data name="Tipo"><value>Tienda de discos</value></Data><Data name="Ubicación"><value>exacta</value></Data><Data name="Ficha LCO"><value>https://lacapillaoscura.es/templos/#p-telon-de-acero</value></Data></ExtendedData>
+<styleUrl>#lco-ropa</styleUrl>
+<ExtendedData><Data name="Tipo"><value>Tienda de ropa</value></Data><Data name="Ubicación"><value>exacta</value></Data><Data name="Ficha LCO"><value>https://lacapillaoscura.es/templos/#p-telon-de-acero</value></Data></ExtendedData>
 <Point><coordinates>-3.64702,40.43567,0</coordinates></Point>
 </Placemark>
 </Folder>
