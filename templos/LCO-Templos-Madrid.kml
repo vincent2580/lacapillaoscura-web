@@ -19,6 +19,10 @@
 <IconStyle><color>ffa5b346</color><scale>1.1</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
 <LabelStyle><scale>0.9</scale></LabelStyle>
 </Style>
+<Style id="lco-ropa">
+<IconStyle><color>ffa66fd4</color><scale>1.1</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
+<LabelStyle><scale>0.9</scale></LabelStyle>
+</Style>
 <Style id="lco-museo">
 <IconStyle><color>ffde986f</color><scale>1.1</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon></IconStyle>
 <LabelStyle><scale>0.9</scale></LabelStyle>
