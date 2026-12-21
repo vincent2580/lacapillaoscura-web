@@ -57,7 +57,8 @@ NAV = [("agenda", "Agenda", "/agenda/"), ("suena", "Lo que suena", "/lo-que-suen
        ("cronicas", "Crónicas", "/cronicas/"), ("saber", "Saber", "/saber/"), ("templos", "Templos", "/templos/"),
        ("tienda", "Tienda", "/tienda/"), ("sobre", "Sobre LCO", "/sobre/")]
 KINDS = {"sala": ("Sala", "Salas"), "club": ("Club", "Clubs"), "bar": ("Bar", "Bares"),
-         "tienda": ("Tienda de discos", "Tiendas de discos"), "museo": ("Museo", "Museos"), "otro": ("Otro", "Otros")}
+         "tienda": ("Tienda de discos", "Tiendas de discos"), "ropa": ("Tienda de ropa", "Tiendas de ropa"),
+         "museo": ("Museo", "Museos"), "otro": ("Otro", "Otros")}
 CSP_BASE = ("default-src 'self'; img-src 'self' data:{img}; style-src 'self'; script-src 'self'; font-src 'self'; "
             "connect-src 'self'; base-uri 'self'; form-action 'none'; object-src 'none'")
 OSM_TILES = "https://tile.openstreetmap.org"

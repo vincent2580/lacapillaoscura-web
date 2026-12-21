@@ -216,7 +216,7 @@ html.js .months{margin-top:14px}
 @font-face{font-family:"EB Garamond";src:url("fonts/eb-garamond-400.woff2") format("woff2");font-weight:400;font-display:swap}
 @font-face{font-family:"EB Garamond";src:url("fonts/eb-garamond-400i.woff2") format("woff2");font-weight:400;font-style:italic;font-display:swap}
 :root{--serif:"EB Garamond",Georgia,"Times New Roman",serif;--red-hi:#D83A3F;--gap:20px;--card:rgba(23,21,19,.9);
-  --k-sala:#D83A3F;--k-club:#9B7FD6;--k-bar:#D6A43E;--k-tienda:#46B3A5;--k-museo:#6F98DE;--k-otro:#A39C90;
+  --k-sala:#D83A3F;--k-club:#9B7FD6;--k-bar:#D6A43E;--k-tienda:#46B3A5;--k-ropa:#D46FA6;--k-museo:#6F98DE;--k-otro:#A39C90;
   --amber:#E8C37A}
 body:not(.agenda){--maxw:1200px}
 body.agenda{--maxw:880px}
@@ -462,7 +462,7 @@ ol{list-style:none;padding:0;margin:0}
 .map-leg li{display:inline-flex;align-items:center;gap:6px}
 .pin{display:inline-block;width:14px;height:14px;border-radius:50%;border:2px solid var(--bone);flex:none}
 .pin-sala{background:var(--k-sala)}.pin-club{background:var(--k-club)}.pin-bar{background:var(--k-bar)}
-.pin-tienda{background:var(--k-tienda)}.pin-museo{background:var(--k-museo)}.pin-otro{background:var(--k-otro)}
+.pin-tienda{background:var(--k-tienda)}.pin-ropa{background:var(--k-ropa)}.pin-museo{background:var(--k-museo)}.pin-otro{background:var(--k-otro)}
 .pin-ap{background:transparent;border-style:dashed}
 .tp-ctl{margin-top:18px}
 .tp-ctl .chip .n{font-weight:800;margin-left:2px}
@@ -474,7 +474,7 @@ ol{list-style:none;padding:0;margin:0}
 .kind{display:inline-flex;align-items:center;gap:6px;font:700 16px/1 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--bone)}
 .kind::before{content:"";width:11px;height:11px;border-radius:50%;border:2px solid var(--bone)}
 .kind-sala::before{background:var(--k-sala)}.kind-club::before{background:var(--k-club)}.kind-bar::before{background:var(--k-bar)}
-.kind-tienda::before{background:var(--k-tienda)}.kind-museo::before{background:var(--k-museo)}.kind-otro::before{background:var(--k-otro)}
+.kind-tienda::before{background:var(--k-tienda)}.kind-ropa::before{background:var(--k-ropa)}.kind-museo::before{background:var(--k-museo)}.kind-otro::before{background:var(--k-otro)}
 .tp-t{font:800 24px/1.1 var(--sans);text-transform:uppercase;letter-spacing:.02em}
 .tp-a{font-size:17px}
 .tp-s{color:var(--ash);font:600 16px/1.2 var(--sans);letter-spacing:.08em;text-transform:uppercase}
