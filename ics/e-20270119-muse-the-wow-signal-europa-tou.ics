@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//La Capilla Oscura//Horario de misas//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Muse · The Wow! Signal Europa Tour
+X-WR-TIMEZONE:Europe/Madrid
+BEGIN:VTIMEZONE
+TZID:Europe/Madrid
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:e-20270119-muse-the-wow-signal-europa-tou@lacapillaoscura.es
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=Europe/Madrid:20270119T203000
+DTEND;TZID=Europe/Madrid:20270119T233000
+SUMMARY:Muse · The Wow! Signal Europa Tour
+LOCATION:Movistar Arena
+DESCRIPTION:MISA · Conciertos · Rock y punk\nPrecio orientativo: desde 79
+ \,50 € (compra en la web oficial)\nEntradas: https://www.ticketmaster.es
+ /event/muse-the-wow-signal-europa-tour-entradas/1731131423\nHorario de mis
+ as · La Capilla Oscura · https://lacapillaoscura.es/
+URL:https://www.ticketmaster.es/event/muse-the-wow-signal-europa-tour-entra
+ das/1731131423
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

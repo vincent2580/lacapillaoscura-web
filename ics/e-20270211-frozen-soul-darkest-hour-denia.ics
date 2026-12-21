@@ -1,0 +1,41 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//La Capilla Oscura//Horario de misas//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Frozen Soul + Darkest Hour + Denial Of Life + Dethroned
+X-WR-TIMEZONE:Europe/Madrid
+BEGIN:VTIMEZONE
+TZID:Europe/Madrid
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:e-20270211-frozen-soul-darkest-hour-denia@lacapillaoscura.es
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=Europe/Madrid:20270211T180000
+DTEND;TZID=Europe/Madrid:20270211T210000
+SUMMARY:Frozen Soul + Darkest Hour + Denial Of Life + Dethroned
+LOCATION:Revi Live\, C/ Los Cavilas 4
+DESCRIPTION:MISA · Conciertos · Metal y heavy\nPrecio orientativo: 35 €
+  (compra en la web oficial)\nEntradas: https://www.madnesslive.es/es/conci
+ ertos-en-madrid/2058-comprar-entrada-frozen-soul-darkest-hour-denial-of-li
+ fe-dethroned-madrid.html\nHorario de misas · La Capilla Oscura · https:/
+ /lacapillaoscura.es/
+URL:https://www.madnesslive.es/es/conciertos-en-madrid/2058-comprar-entrada
+ -frozen-soul-darkest-hour-denial-of-life-dethroned-madrid.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
