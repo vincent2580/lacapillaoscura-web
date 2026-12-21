@@ -11,7 +11,7 @@
  "blocks": [
   {
    "t": "texto",
-   "text": "En La Capilla Oscura, las reliquias son las tiendas de discos. Aquí van cinco del mapa para acabar las compras de Navidad. Antes de ir, mira sus horarios de fiestas en sus redes."
+   "text": "En La Capilla Oscura, las reliquias son las tiendas de discos. Aquí van cinco del mapa para acabar las compras de Navidad. El 24, el 25 y el 31 muchas cierran o abren menos horas: antes de ir, mira sus horarios de fiestas en sus redes."
   },
   {
    "t": "templos",
@@ -23,11 +23,11 @@
     "p-ater-cosmo"
    ],
    "notes": {
-    "p-la-rebelde-records": "Nueva (nov 2026): punk, rock, darkwave y goth. Vende camisetas.",
-    "p-la-metralleta": "Vinilo de rock, metal y oscuro; firmas y showcases.",
-    "p-killers-discos": "Tienda de discos de metal.",
-    "p-bajo-el-volcan": "Firmas y conciertos pequeños.",
-    "p-ater-cosmo": "Firmas y showcases acústicos."
+    "p-la-rebelde-records": "Local nuevo (nov 2026) en Vallecas, C/ Felipe Fraile 6: punk, rock, indie, darkwave y gótico. También camisetas.",
+    "p-la-metralleta": "Compraventa de vinilo, CD y casete de segunda mano, de todos los estilos. En la galería del parking de Descalzas (Pl. de San Martín 1, Sol).",
+    "p-killers-discos": "Discos Killer's (C/ Montera 28): más de 40 años de coleccionismo y discos de ocasión, con sección de heavy y hard rock.",
+    "p-bajo-el-volcan": "Vinilo nuevo y usado, y libros de música, en C/ Ave María 42 (Lavapiés). Firmas y conciertos pequeños.",
+    "p-ater-cosmo": "Fuera del altar: electrónica (techno, house) y sello propio, en C/ de la Puebla 9 (Malasaña). Para quien no es de guitarras."
    }
   },
   {
