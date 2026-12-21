@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//La Capilla Oscura//Horario de misas//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Hans Baldung Grien
+X-WR-TIMEZONE:Europe/Madrid
+BEGIN:VTIMEZONE
+TZID:Europe/Madrid
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:e-20261226-hans-baldung-grien@lacapillaoscura.es
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20270101
+SUMMARY:Hans Baldung Grien ★
+LOCATION:Museo del Prado
+DESCRIPTION:ARTE SACRO · Cultura\nPrecio orientativo: 15 € · -50 % L–
+ S 18–20\, D 17–19 (compra en la web oficial)\nMás info: https://www.m
+ adridcitytourism.com/agenda/hans-baldung-grien-museo-prado\nHorario de mis
+ as · La Capilla Oscura · https://lacapillaoscura.es/
+URL:https://www.madridcitytourism.com/agenda/hans-baldung-grien-museo-prado
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -12,14 +12,14 @@
   {
    "id": "e-20261120-baldung-grien-prado",
    "date": "2026-11-20",
-   "date_end": "2027-03-07",
+   "date_end": "2026-12-24",
    "time": null,
-   "title": "Baldung Grien: Las edades y la muerte",
+   "title": "Hans Baldung Grien",
    "venue": "Museo del Prado",
    "type": "arte-sacro",
    "genre": null,
-   "price": "15 € · gratis 18–20 h",
-   "url": "https://www.esmadrid.com/agenda/hans-baldung-grien-museo-prado",
+   "price": "15 € · -50 % L–S 18–20, D 17–19",
+   "url": "https://www.madridcitytourism.com/agenda/hans-baldung-grien-museo-prado",
    "pick": true
   },
   {
@@ -205,6 +205,19 @@
    "pick": true
   },
   {
+   "id": "e-20261226-hans-baldung-grien",
+   "date": "2026-12-26",
+   "date_end": "2026-12-31",
+   "time": null,
+   "title": "Hans Baldung Grien",
+   "venue": "Museo del Prado",
+   "type": "arte-sacro",
+   "genre": null,
+   "price": "15 € · -50 % L–S 18–20, D 17–19",
+   "url": "https://www.madridcitytourism.com/agenda/hans-baldung-grien-museo-prado",
+   "pick": true
+  },
+  {
    "id": "e-20261227-rock-en-familia-christmas-part",
    "date": "2026-12-27",
    "date_end": null,
@@ -346,6 +359,19 @@
    "price": "10 € · 13 € taquilla",
    "url": "https://conciertos.club/madrid/conciertos/134031-the-bank-robbers",
    "pick": false
+  },
+  {
+   "id": "e-20270102-hans-baldung-grien",
+   "date": "2027-01-02",
+   "date_end": "2027-03-07",
+   "time": null,
+   "title": "Hans Baldung Grien",
+   "venue": "Museo del Prado",
+   "type": "arte-sacro",
+   "genre": null,
+   "price": "15 € · -50 % L–S 18–20, D 17–19",
+   "url": "https://www.madridcitytourism.com/agenda/hans-baldung-grien-museo-prado",
+   "pick": true
   }
  ]
 }

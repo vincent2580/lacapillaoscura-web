@@ -338,43 +338,51 @@ Más en lacapillaoscura.es/templos/#p-honky-tonk</description>
 <name>Tiendas</name>
 <Placemark id="p-ater-cosmo">
 <name>Ater Cosmo</name>
-<description>Tienda de discos · Rock y punk, Oscuro (goth · darkwave · EBM · post-punk)
-Madrid · ubicación aproximada
-Firmas y showcases acústicos
+<description>Tienda de discos · Fuera del altar (jazz, folk, otros)
+C/ de la Puebla 9 · Malasaña · Madrid
+Tienda de discos de música electrónica (techno, house) con sello propio
+https://atercosmo.com/
+https://www.instagram.com/atercosmo/
 Más en lacapillaoscura.es/templos/#p-ater-cosmo</description>
 <styleUrl>#lco-tienda</styleUrl>
-<ExtendedData><Data name="Tipo"><value>Tienda de discos</value></Data><Data name="Ubicación"><value>aproximada</value></Data><Data name="Ficha LCO"><value>https://lacapillaoscura.es/templos/#p-ater-cosmo</value></Data></ExtendedData>
-<Point><coordinates>-3.70350,40.41690,0</coordinates></Point>
+<ExtendedData><Data name="Tipo"><value>Tienda de discos</value></Data><Data name="Ubicación"><value>exacta</value></Data><Data name="Ficha LCO"><value>https://lacapillaoscura.es/templos/#p-ater-cosmo</value></Data></ExtendedData>
+<Point><coordinates>-3.70310,40.42210,0</coordinates></Point>
 </Placemark>
 <Placemark id="p-bajo-el-volcan">
 <name>Bajo el Volcán</name>
 <description>Tienda de discos · Rock y punk, Fuera del altar (jazz, folk, otros)
-Lavapiés · ubicación aproximada
+C/ Ave María 42 · Lavapiés · Madrid
 Firmas y conciertos pequeños
+https://www.bajoelvolcan.es/
+https://www.instagram.com/bajoelvolcan_madrid/
 Más en lacapillaoscura.es/templos/#p-bajo-el-volcan</description>
 <styleUrl>#lco-tienda</styleUrl>
-<ExtendedData><Data name="Tipo"><value>Tienda de discos</value></Data><Data name="Ubicación"><value>aproximada</value></Data><Data name="Ficha LCO"><value>https://lacapillaoscura.es/templos/#p-bajo-el-volcan</value></Data></ExtendedData>
-<Point><coordinates>-3.70066,40.40845,0</coordinates></Point>
+<ExtendedData><Data name="Tipo"><value>Tienda de discos</value></Data><Data name="Ubicación"><value>exacta</value></Data><Data name="Ficha LCO"><value>https://lacapillaoscura.es/templos/#p-bajo-el-volcan</value></Data></ExtendedData>
+<Point><coordinates>-3.70105,40.40988,0</coordinates></Point>
+</Placemark>
+<Placemark id="p-killers-discos">
+<name>Discos Killer's</name>
+<description>Tienda de discos · Rock y punk, Metal y heavy, Fuera del altar (jazz, folk, otros)
+C/ Montera 28 · Centro (Sol) · Madrid
+Discos de coleccionismo y de ocasión de todos los estilos: vinilo, CD y artículos musicales
+https://discoskillers.com/
+https://www.instagram.com/killersdiscos/
+Más en lacapillaoscura.es/templos/#p-killers-discos</description>
+<styleUrl>#lco-tienda</styleUrl>
+<ExtendedData><Data name="Tipo"><value>Tienda de discos</value></Data><Data name="Ubicación"><value>exacta</value></Data><Data name="Ficha LCO"><value>https://lacapillaoscura.es/templos/#p-killers-discos</value></Data></ExtendedData>
+<Point><coordinates>-3.70215,40.41870,0</coordinates></Point>
 </Placemark>
 <Placemark id="p-la-metralleta">
 <name>Discos La Metralleta</name>
-<description>Tienda de discos · Rock y punk, Metal y heavy, Oscuro (goth · darkwave · EBM · post-punk)
-Sol · ubicación aproximada
-Vinilo; firmas y showcases
+<description>Tienda de discos · Rock y punk, Metal y heavy, Fuera del altar (jazz, folk, otros)
+Pl. de San Martín 1-B (galería del parking de Descalzas) · Centro (Sol) · Madrid
+Compraventa de discos y CD de segunda mano de todos los estilos, desde 1965
+https://www.discoslametralleta.com/
+https://www.instagram.com/discos_lametralleta/
 Más en lacapillaoscura.es/templos/#p-la-metralleta</description>
 <styleUrl>#lco-tienda</styleUrl>
-<ExtendedData><Data name="Tipo"><value>Tienda de discos</value></Data><Data name="Ubicación"><value>aproximada</value></Data><Data name="Ficha LCO"><value>https://lacapillaoscura.es/templos/#p-la-metralleta</value></Data></ExtendedData>
-<Point><coordinates>-3.70222,40.41783,0</coordinates></Point>
-</Placemark>
-<Placemark id="p-killers-discos">
-<name>Killer's Discos</name>
-<description>Tienda de discos · Metal y heavy
-Madrid · ubicación aproximada
-Tienda de discos de metal
-Más en lacapillaoscura.es/templos/#p-killers-discos</description>
-<styleUrl>#lco-tienda</styleUrl>
-<ExtendedData><Data name="Tipo"><value>Tienda de discos</value></Data><Data name="Ubicación"><value>aproximada</value></Data><Data name="Ficha LCO"><value>https://lacapillaoscura.es/templos/#p-killers-discos</value></Data></ExtendedData>
-<Point><coordinates>-3.70350,40.41690,0</coordinates></Point>
+<ExtendedData><Data name="Tipo"><value>Tienda de discos</value></Data><Data name="Ubicación"><value>exacta</value></Data><Data name="Ficha LCO"><value>https://lacapillaoscura.es/templos/#p-la-metralleta</value></Data></ExtendedData>
+<Point><coordinates>-3.70691,40.41839,0</coordinates></Point>
 </Placemark>
 <Placemark id="p-la-rebelde-records">
 <name>La Rebelde Records</name>

@@ -26,14 +26,14 @@ BEGIN:VEVENT
 UID:e-20261120-baldung-grien-prado@lacapillaoscura.es
 DTSTAMP:20261221T000000Z
 DTSTART;VALUE=DATE:20261120
-DTEND;VALUE=DATE:20270308
-SUMMARY:Baldung Grien: Las edades y la muerte ★
+DTEND;VALUE=DATE:20261225
+SUMMARY:Hans Baldung Grien ★
 LOCATION:Museo del Prado
-DESCRIPTION:ARTE SACRO · Cultura\nPrecio orientativo: 15 € · gratis 18
- –20 h (compra en la web oficial)\nMás info: https://www.esmadrid.com/ag
- enda/hans-baldung-grien-museo-prado\nHorario de misas · La Capilla Oscura
-  · https://lacapillaoscura.es/
-URL:https://www.esmadrid.com/agenda/hans-baldung-grien-museo-prado
+DESCRIPTION:ARTE SACRO · Cultura\nPrecio orientativo: 15 € · -50 % L–
+ S 18–20\, D 17–19 (compra en la web oficial)\nMás info: https://www.m
+ adridcitytourism.com/agenda/hans-baldung-grien-museo-prado\nHorario de mis
+ as · La Capilla Oscura · https://lacapillaoscura.es/
+URL:https://www.madridcitytourism.com/agenda/hans-baldung-grien-museo-prado
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -237,6 +237,20 @@ URL:https://www.gotifiestas.com/eventos/winter-ball-shadowplay-26-12/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:e-20261226-hans-baldung-grien@lacapillaoscura.es
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20270101
+SUMMARY:Hans Baldung Grien ★
+LOCATION:Museo del Prado
+DESCRIPTION:ARTE SACRO · Cultura\nPrecio orientativo: 15 € · -50 % L–
+ S 18–20\, D 17–19 (compra en la web oficial)\nMás info: https://www.m
+ adridcitytourism.com/agenda/hans-baldung-grien-museo-prado\nHorario de mis
+ as · La Capilla Oscura · https://lacapillaoscura.es/
+URL:https://www.madridcitytourism.com/agenda/hans-baldung-grien-museo-prado
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:e-20261227-rock-en-familia-christmas-part@lacapillaoscura.es
 DTSTAMP:20261221T000000Z
 DTSTART;TZID=Europe/Madrid:20261227T120000
@@ -390,6 +404,20 @@ DESCRIPTION:MISA · Conciertos · Rock y punk\nPrecio orientativo: 10 €
  s.club/madrid/conciertos/134031-the-bank-robbers\nHorario de misas · La C
  apilla Oscura · https://lacapillaoscura.es/
 URL:https://conciertos.club/madrid/conciertos/134031-the-bank-robbers
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e-20270102-hans-baldung-grien@lacapillaoscura.es
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270308
+SUMMARY:Hans Baldung Grien ★
+LOCATION:Museo del Prado
+DESCRIPTION:ARTE SACRO · Cultura\nPrecio orientativo: 15 € · -50 % L–
+ S 18–20\, D 17–19 (compra en la web oficial)\nMás info: https://www.m
+ adridcitytourism.com/agenda/hans-baldung-grien-museo-prado\nHorario de mis
+ as · La Capilla Oscura · https://lacapillaoscura.es/
+URL:https://www.madridcitytourism.com/agenda/hans-baldung-grien-museo-prado
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
