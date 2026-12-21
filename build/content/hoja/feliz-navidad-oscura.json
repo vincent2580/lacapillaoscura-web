@@ -4,7 +4,7 @@
  "time": "12:30",
  "kind": "nota",
  "title": "Feliz Navidad oscura",
- "dek": "Esta noche la capilla cierra. El sábado 26 vuelven las misas.",
+ "dek": "Hoy la capilla descansa. Mañana, 25, ya hay misa.",
  "cover": {
   "img": "wall-resurrection",
   "alt": "Escenario de un festival al aire libre bajo un cielo nublado, en blanco y negro"
@@ -12,13 +12,13 @@
  "blocks": [
   {
    "t": "texto",
-   "text": "Feliz Navidad oscura. Esta noche la capilla cierra. El sábado 26 vuelven las misas."
+   "text": "Feliz Navidad oscura. Hoy la capilla descansa. Mañana, 25, ya hay misa: Fiesta FOLC Records en Fun House. Y el sábado 26 es la noche grande, con el Tardeo de Depeche Mode, New Order y The Cure y la Winter Ball III."
   },
   {
    "t": "semana",
-   "from": "2026-12-26",
+   "from": "2026-12-25",
    "to": "2026-12-27",
-   "title": "Vuelven las misas"
+   "title": "Del 25 al 27"
   },
   {
    "t": "botones",
