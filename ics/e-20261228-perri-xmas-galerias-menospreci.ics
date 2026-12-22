@@ -24,7 +24,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:e-20261228-perri-xmas-galerias-menospreci@lacapillaoscura.es
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=Europe/Madrid:20261228T203000
 DTEND;TZID=Europe/Madrid:20261228T233000
 SUMMARY:Perri Xmas: Galerías Menospreciados + Santa Canela + Samsara
