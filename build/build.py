@@ -342,7 +342,9 @@ def main():
     ap.add_argument("--today")
     ap.add_argument("--weeks", type=int, default=8)
     ap.add_argument("--og-image", help="PNG of this week's feed image (og:image)")
+    ap.add_argument("--og-image-week", help="Monday (YYYY-MM-DD) of --og-image; another week = the picture is not used")
     ap.add_argument("--og-keep", help="already published og-semana.jpg, reused byte for byte when no --og-image")
+    ap.add_argument("--og-keep-week", help="Monday (YYYY-MM-DD) of --og-keep; another week = the picture is not used")
     ap.add_argument("--titular", default="Vincent Emmanuel Guacaran Bencomo")
     ap.add_argument("--site", default=SITE, help="absolute site URL used in share links and og tags")
     ap.add_argument("--allow-empty", action="store_true", help="build even with 0 events or 0 templos")
@@ -398,8 +400,15 @@ def main():
     if src_monday and src_monday != monday.isoformat():
         print(f"  ! source week starts {src_monday}, this build's week starts {monday} (clock/time zone?)",
               file=sys.stderr)
+    # the week picture carries its dates: one of another week is never published (Inicio/Agenda then share SHARE_IMG)
+    og_image = a.og_image
+    if og_image and a.og_image_week is not None and a.og_image_week != monday.isoformat():
+        print(f"  ! og image: La Sacristía's week image is of week {a.og_image_week or '?'}, not {monday}: not used",
+              file=sys.stderr)
+        og_image = None
     keep = None
-    if a.og_keep and Path(a.og_keep).is_file():
+    keep_ok = a.og_keep_week is None or a.og_keep_week == monday.isoformat()
+    if a.og_keep and keep_ok and Path(a.og_keep).is_file():
         from PIL import Image
         try:
             with Image.open(a.og_keep) as im:
@@ -537,7 +546,11 @@ def main():
     if feed_css:  # only when the feed brings news / page texts: without them the site stays byte-identical
         shutil.copy2(HERE / "static" / "feed.css", out / "assets" / "feed.css")
     fetcher.write(out)
-    og, og_note = pb.og_image(ag["monday"], a.og_image, out / "assets", keep)
+    og, og_note = pb.og_image(ag["monday"], og_image, out / "assets", keep)
+    if og:
+        og["alt"] = f"Horario de misas, Madrid, {cur['label']}"
+    else:
+        og, og_note = SHARE_IMG, f"no picture of this week: Inicio and Agenda share {SHARE_IMG['path']}"
     if og_note:
         print("  !", og_note, file=sys.stderr)
 

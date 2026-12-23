@@ -8,7 +8,7 @@
 <meta property="og:url" content="{{ site }}/agenda/">
 <meta property="og:title" content="Horario de misas · La Capilla Oscura">
 <meta property="og:description" content="Conciertos de rock, metal y cultura oscura en Madrid, día a día. Esta semana ({{ cur.label }}): {{ cur.count }} planes.">
-{% if og %}<meta property="og:image" content="{{ site }}/{{ og.path }}"><meta property="og:image:width" content="{{ og.w }}"><meta property="og:image:height" content="{{ og.h }}"><meta property="og:image:alt" content="Horario de misas, Madrid, {{ cur.label }}"><meta name="twitter:card" content="summary_large_image">{% endif %}
+{{ m.og_image(site, og) }}
 <link rel="alternate" type="application/json" href="/agenda.json" title="Agenda (JSON)">
 <link rel="alternate" type="text/calendar" href="/agenda.ics" title="Agenda (iCalendar)">
 {% endblock %}

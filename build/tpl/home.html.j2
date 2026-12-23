@@ -7,7 +7,7 @@
 <meta property="og:url" content="{{ site }}/">
 <meta property="og:title" content="La Capilla Oscura (LCO) · Conciertos, salas y discos del Madrid rock y metal">
 <meta property="og:description" content="Horario de misas de Madrid ({{ cur.label }}: {{ cur.count }} planes), crónicas con velas, lo que suena y los templos de la ciudad.">
-{% if og %}<meta property="og:image" content="{{ site }}/{{ og.path }}"><meta property="og:image:width" content="{{ og.w }}"><meta property="og:image:height" content="{{ og.h }}"><meta property="og:image:alt" content="Horario de misas, Madrid, {{ cur.label }}"><meta name="twitter:card" content="summary_large_image">{% endif %}
+{{ m.og_image(site, og) }}
 {% endblock %}
 {% block body %}
 <main id="main">
