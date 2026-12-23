@@ -404,12 +404,25 @@ Más en lacapillaoscura.es/templos/#p-la-metralleta</description>
 <name>La Rebelde Records</name>
 <description>Tienda de discos · Rock y punk, Oscuro (goth · darkwave · EBM · post-punk)
 C/ Felipe Fraile 6 · Puente de Vallecas · Madrid
-Nueva (nov 2026): punk, rock, darkwave, goth; vende camisetas
+Nueva (nov 2026): punk, rock, darkwave, goth; vende camisetas. X–S 12–14 y 17–20
 https://larebelderecords.com/
+https://www.instagram.com/larebelderecords/
 Más en lacapillaoscura.es/templos/#p-la-rebelde-records</description>
 <styleUrl>#lco-tienda</styleUrl>
 <ExtendedData><Data name="Tipo"><value>Tienda de discos</value></Data><Data name="Ubicación"><value>exacta</value></Data><Data name="Ficha LCO"><value>https://lacapillaoscura.es/templos/#p-la-rebelde-records</value></Data></ExtendedData>
 <Point><coordinates>-3.66592,40.39701,0</coordinates></Point>
+</Placemark>
+<Placemark id="p-rara-avis-store">
+<name>Rara Avis Store</name>
+<description>Tienda de discos · Oscuro (goth · darkwave · EBM · post-punk), Rock y punk
+Mercado de la Cebada, 2.ª planta, puesto 142 (Pl. de la Cebada) · La Latina · Madrid
+Tienda y sello desde 2002: gótico, punk, psychobilly, EBM y neofolk. Abre al público solo los sábados, 12–15
+https://www.raraavisstore.com/es/
+https://www.instagram.com/raraavismadrid/
+Más en lacapillaoscura.es/templos/#p-rara-avis-store</description>
+<styleUrl>#lco-tienda</styleUrl>
+<ExtendedData><Data name="Tipo"><value>Tienda de discos</value></Data><Data name="Ubicación"><value>exacta</value></Data><Data name="Ficha LCO"><value>https://lacapillaoscura.es/templos/#p-rara-avis-store</value></Data></ExtendedData>
+<Point><coordinates>-3.70993,40.41116,0</coordinates></Point>
 </Placemark>
 </Folder>
 <Folder>
