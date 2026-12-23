@@ -387,6 +387,19 @@
    "pick": true
   },
   {
+   "id": "e-20270107-spike-karrona",
+   "date": "2027-01-07",
+   "date_end": null,
+   "time": "20:30",
+   "title": "Spike + Karroña",
+   "venue": "Barracudas Rock Bar",
+   "type": "misa",
+   "genre": "rock-punk",
+   "price": "6 €",
+   "url": "https://barracudasrockbar.com/event/spike-karrona/",
+   "pick": false
+  },
+  {
    "id": "e-20270108-carolina-durante-fin-de-la-ave",
    "date": "2027-01-08",
    "date_end": null,
@@ -397,6 +410,19 @@
    "genre": "rock-punk",
    "price": "desde 38 €",
    "url": "https://www.movistararena.es/programacion/evento/carolina-durante-fin-de-la-aventura/8-1-2027/20:00",
+   "pick": false
+  },
+  {
+   "id": "e-20270108-crucifucked-mutilated-judge-mo",
+   "date": "2027-01-08",
+   "date_end": null,
+   "time": "21:00",
+   "title": "Crucifucked + Mutilated Judge + Mörkt",
+   "venue": "Barracudas Rock Bar",
+   "type": "misa",
+   "genre": "metal",
+   "price": "12 € · 15 € taquilla",
+   "url": "https://barracudasrockbar.com/event/crucifucked-mutilated-judge-morkt/",
    "pick": false
   },
   {
@@ -465,6 +491,19 @@
    "pick": false
   },
   {
+   "id": "e-20270114-candypuke-darkvald-walo",
+   "date": "2027-01-14",
+   "date_end": null,
+   "time": "20:30",
+   "title": "Candypuke + Darkvald + Walo",
+   "venue": "Sala Rockville",
+   "type": "misa",
+   "genre": "rock-punk",
+   "price": "Gratis",
+   "url": "https://rockville.es/candypuke-darkvald-walo/",
+   "pick": false
+  },
+  {
    "id": "e-20270115-motosierras-del-tornados",
    "date": "2027-01-15",
    "date_end": null,
@@ -514,6 +553,32 @@
    "genre": "metal",
    "price": "38 €",
    "url": "https://www.wagon.live/",
+   "pick": false
+  },
+  {
+   "id": "e-20270116-trago-mortal-wateke-watusi",
+   "date": "2027-01-16",
+   "date_end": null,
+   "time": "22:00",
+   "title": "Trago Mortal + Wateke Watusi",
+   "venue": "Barracudas Rock Bar",
+   "type": "misa",
+   "genre": "rock-punk",
+   "price": "10 € + gastos · 14 € taquilla",
+   "url": "https://barracudasrockbar.com/event/trago-mortal-wateke-watusi/",
+   "pick": false
+  },
+  {
+   "id": "e-20270117-los-tuzios-desbanda2",
+   "date": "2027-01-17",
+   "date_end": null,
+   "time": "13:00",
+   "title": "Los Tuzios + Desbanda2",
+   "venue": "Sala Rockville",
+   "type": "misa",
+   "genre": "rock-punk",
+   "price": "Gratis",
+   "url": "https://rockville.es/los-tuzios-desbanda2/",
    "pick": false
   },
   {
@@ -595,6 +660,19 @@
    "pick": false
   },
   {
+   "id": "e-20270123-disgob-hydra-flagellum",
+   "date": "2027-01-23",
+   "date_end": null,
+   "time": "21:00",
+   "title": "Disgob + Hydra + Flagellum",
+   "venue": "Barracudas Rock Bar",
+   "type": "misa",
+   "genre": "metal",
+   "price": "12 € · 15 € taquilla",
+   "url": "https://barracudasrockbar.com/event/disgob-hydra-flagellum/",
+   "pick": false
+  },
+  {
    "id": "e-20270124-u-d-o-striker",
    "date": "2027-01-24",
    "date_end": null,
@@ -608,6 +686,45 @@
    "pick": false
   },
   {
+   "id": "e-20270127-jam-session-con-jorge-mora",
+   "date": "2027-01-27",
+   "date_end": null,
+   "time": "21:00",
+   "title": "Jam session con Jorge Mora",
+   "venue": "Sala Rockville",
+   "type": "misa",
+   "genre": "otros",
+   "price": "Gratis",
+   "url": "https://rockville.es/",
+   "pick": false
+  },
+  {
+   "id": "e-20270128-new-caravels",
+   "date": "2027-01-28",
+   "date_end": null,
+   "time": "21:30",
+   "title": "New Caravels",
+   "venue": "Sala Rockville",
+   "type": "misa",
+   "genre": "otros",
+   "price": "8 € · 10 € taquilla",
+   "url": "https://rockville.es/new-caravels/",
+   "pick": false
+  },
+  {
+   "id": "e-20270130-masters-of-rock-xl-festival-de",
+   "date": "2027-01-30",
+   "date_end": null,
+   "time": "19:00",
+   "title": "Masters of Rock XL · festival de tributos",
+   "venue": "Wagon",
+   "type": "procesion",
+   "genre": "otros",
+   "price": null,
+   "url": "https://www.notikumi.com/2027/1/30/festival-de-tributos-masters-of-rock-sl-madrid",
+   "pick": false
+  },
+  {
    "id": "e-20270130-ktulu",
    "date": "2027-01-30",
    "date_end": null,
@@ -618,6 +735,32 @@
    "genre": "metal",
    "price": "22 €",
    "url": "https://www.ticketmaster.es/event/ktulu-entradas/1960241368",
+   "pick": false
+  },
+  {
+   "id": "e-20270130-motley-queens-tributo-a-motley",
+   "date": "2027-01-30",
+   "date_end": null,
+   "time": "21:30",
+   "title": "Motley Queens · tributo a Mötley Crüe",
+   "venue": "Sala Rockville",
+   "type": "misa",
+   "genre": "otros",
+   "price": "10 € · 14 € taquilla",
+   "url": "https://rockville.es/motley-queens-tributo-motley-crue/",
+   "pick": false
+  },
+  {
+   "id": "e-20270131-carlos-yebenes-band",
+   "date": "2027-01-31",
+   "date_end": null,
+   "time": "13:00",
+   "title": "Carlos Yébenes Band",
+   "venue": "Sala Rockville",
+   "type": "misa",
+   "genre": "otros",
+   "price": "12 € · 15 € taquilla",
+   "url": "https://rockville.es/carlos-yebenes-band/",
    "pick": false
   },
   {

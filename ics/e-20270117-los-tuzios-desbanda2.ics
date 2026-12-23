@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//La Capilla Oscura//Horario de misas//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Los Tuzios + Desbanda2
+X-WR-TIMEZONE:Europe/Madrid
+BEGIN:VTIMEZONE
+TZID:Europe/Madrid
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:e-20270117-los-tuzios-desbanda2@lacapillaoscura.es
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=Europe/Madrid:20270117T130000
+DTEND;TZID=Europe/Madrid:20270117T160000
+SUMMARY:Los Tuzios + Desbanda2
+LOCATION:Sala Rockville\, Av. Brasil 3 / C/ Orense 32
+DESCRIPTION:MISA · Conciertos · Rock y punk\nPrecio orientativo: Gratis (
+ compra en la web oficial)\nEntradas: https://rockville.es/los-tuzios-desba
+ nda2/\nHorario de misas · La Capilla Oscura · https://lacapillaoscura.es
+ /
+URL:https://rockville.es/los-tuzios-desbanda2/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

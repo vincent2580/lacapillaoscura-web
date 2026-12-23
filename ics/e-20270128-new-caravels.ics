@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//La Capilla Oscura//Horario de misas//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:New Caravels
+X-WR-TIMEZONE:Europe/Madrid
+BEGIN:VTIMEZONE
+TZID:Europe/Madrid
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:e-20270128-new-caravels@lacapillaoscura.es
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=Europe/Madrid:20270128T213000
+DTEND;TZID=Europe/Madrid:20270129T003000
+SUMMARY:New Caravels
+LOCATION:Sala Rockville\, Av. Brasil 3 / C/ Orense 32
+DESCRIPTION:MISA · Conciertos · Fuera del altar (jazz\, folk\, otros)\nPr
+ ecio orientativo: 8 € · 10 € taquilla (compra en la web oficial)\nEnt
+ radas: https://rockville.es/new-caravels/\nHorario de misas · La Capilla 
+ Oscura · https://lacapillaoscura.es/
+URL:https://rockville.es/new-caravels/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

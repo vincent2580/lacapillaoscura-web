@@ -424,6 +424,20 @@ URL:https://www.madridcitytourism.com/agenda/hans-baldung-grien-museo-prado
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:e-20270107-spike-karrona@lacapillaoscura.es
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=Europe/Madrid:20270107T203000
+DTEND;TZID=Europe/Madrid:20270107T233000
+SUMMARY:Spike + Karroña
+LOCATION:Barracudas Rock Bar\, C/ Brescia 19
+DESCRIPTION:MISA · Conciertos · Rock y punk\nPrecio orientativo: 6 € (c
+ ompra en la web oficial)\nEntradas: https://barracudasrockbar.com/event/sp
+ ike-karrona/\nHorario de misas · La Capilla Oscura · https://lacapillaos
+ cura.es/
+URL:https://barracudasrockbar.com/event/spike-karrona/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:e-20270108-carolina-durante-fin-de-la-ave@lacapillaoscura.es
 DTSTAMP:20261223T000000Z
 DTSTART;TZID=Europe/Madrid:20270108T200000
@@ -436,6 +450,20 @@ DESCRIPTION:MISA · Conciertos · Rock y punk\nPrecio orientativo: desde 38
  rio de misas · La Capilla Oscura · https://lacapillaoscura.es/
 URL:https://www.movistararena.es/programacion/evento/carolina-durante-fin-d
  e-la-aventura/8-1-2027/20:00
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e-20270108-crucifucked-mutilated-judge-mo@lacapillaoscura.es
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=Europe/Madrid:20270108T210000
+DTEND;TZID=Europe/Madrid:20270109T000000
+SUMMARY:Crucifucked + Mutilated Judge + Mörkt
+LOCATION:Barracudas Rock Bar\, C/ Brescia 19
+DESCRIPTION:MISA · Conciertos · Metal y heavy\nPrecio orientativo: 12 €
+  · 15 € taquilla (compra en la web oficial)\nEntradas: https://barracud
+ asrockbar.com/event/crucifucked-mutilated-judge-morkt/\nHorario de misas 
+ · La Capilla Oscura · https://lacapillaoscura.es/
+URL:https://barracudasrockbar.com/event/crucifucked-mutilated-judge-morkt/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -513,6 +541,20 @@ URL:https://www.movistararena.es/programacion/evento/warcry-xxv-aniversario
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:e-20270114-candypuke-darkvald-walo@lacapillaoscura.es
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=Europe/Madrid:20270114T203000
+DTEND;TZID=Europe/Madrid:20270114T233000
+SUMMARY:Candypuke + Darkvald + Walo
+LOCATION:Sala Rockville\, Av. Brasil 3 / C/ Orense 32
+DESCRIPTION:MISA · Conciertos · Rock y punk\nPrecio orientativo: Gratis (
+ compra en la web oficial)\nEntradas: https://rockville.es/candypuke-darkva
+ ld-walo/\nHorario de misas · La Capilla Oscura · https://lacapillaoscura
+ .es/
+URL:https://rockville.es/candypuke-darkvald-walo/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:e-20270115-motosierras-del-tornados@lacapillaoscura.es
 DTSTAMP:20261223T000000Z
 DTSTART;TZID=Europe/Madrid:20270115T203000
@@ -564,6 +606,34 @@ DESCRIPTION:MISA · Conciertos · Metal y heavy\nPrecio orientativo: 38 €
   (compra en la web oficial)\nEntradas: https://www.wagon.live/\nHorario de
   misas · La Capilla Oscura · https://lacapillaoscura.es/
 URL:https://www.wagon.live/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e-20270116-trago-mortal-wateke-watusi@lacapillaoscura.es
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=Europe/Madrid:20270116T220000
+DTEND;TZID=Europe/Madrid:20270117T010000
+SUMMARY:Trago Mortal + Wateke Watusi
+LOCATION:Barracudas Rock Bar\, C/ Brescia 19
+DESCRIPTION:MISA · Conciertos · Rock y punk\nPrecio orientativo: 10 € +
+  gastos · 14 € taquilla (compra en la web oficial)\nEntradas: https://b
+ arracudasrockbar.com/event/trago-mortal-wateke-watusi/\nHorario de misas 
+ · La Capilla Oscura · https://lacapillaoscura.es/
+URL:https://barracudasrockbar.com/event/trago-mortal-wateke-watusi/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e-20270117-los-tuzios-desbanda2@lacapillaoscura.es
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=Europe/Madrid:20270117T130000
+DTEND;TZID=Europe/Madrid:20270117T160000
+SUMMARY:Los Tuzios + Desbanda2
+LOCATION:Sala Rockville\, Av. Brasil 3 / C/ Orense 32
+DESCRIPTION:MISA · Conciertos · Rock y punk\nPrecio orientativo: Gratis (
+ compra en la web oficial)\nEntradas: https://rockville.es/los-tuzios-desba
+ nda2/\nHorario de misas · La Capilla Oscura · https://lacapillaoscura.es
+ /
+URL:https://rockville.es/los-tuzios-desbanda2/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -656,6 +726,20 @@ URL:https://www.ticketmaster.es/event/dead-poet-society-entradas/93876810
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:e-20270123-disgob-hydra-flagellum@lacapillaoscura.es
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=Europe/Madrid:20270123T210000
+DTEND;TZID=Europe/Madrid:20270124T000000
+SUMMARY:Disgob + Hydra + Flagellum
+LOCATION:Barracudas Rock Bar\, C/ Brescia 19
+DESCRIPTION:MISA · Conciertos · Metal y heavy\nPrecio orientativo: 12 €
+  · 15 € taquilla (compra en la web oficial)\nEntradas: https://barracud
+ asrockbar.com/event/disgob-hydra-flagellum/\nHorario de misas · La Capill
+ a Oscura · https://lacapillaoscura.es/
+URL:https://barracudasrockbar.com/event/disgob-hydra-flagellum/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:e-20270124-u-d-o-striker@lacapillaoscura.es
 DTSTAMP:20261223T000000Z
 DTSTART;TZID=Europe/Madrid:20270124T190000
@@ -671,6 +755,50 @@ URL:https://www.madnesslive.es/es/conciertos-en-madrid/1990-comprar-entrada
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:e-20270127-jam-session-con-jorge-mora@lacapillaoscura.es
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=Europe/Madrid:20270127T210000
+DTEND;TZID=Europe/Madrid:20270128T000000
+SUMMARY:Jam session con Jorge Mora
+LOCATION:Sala Rockville\, Av. Brasil 3 / C/ Orense 32
+DESCRIPTION:MISA · Conciertos · Fuera del altar (jazz\, folk\, otros)\nPr
+ ecio orientativo: Gratis (compra en la web oficial)\nEntradas: https://roc
+ kville.es/\nHorario de misas · La Capilla Oscura · https://lacapillaoscu
+ ra.es/
+URL:https://rockville.es/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e-20270128-new-caravels@lacapillaoscura.es
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=Europe/Madrid:20270128T213000
+DTEND;TZID=Europe/Madrid:20270129T003000
+SUMMARY:New Caravels
+LOCATION:Sala Rockville\, Av. Brasil 3 / C/ Orense 32
+DESCRIPTION:MISA · Conciertos · Fuera del altar (jazz\, folk\, otros)\nPr
+ ecio orientativo: 8 € · 10 € taquilla (compra en la web oficial)\nEnt
+ radas: https://rockville.es/new-caravels/\nHorario de misas · La Capilla 
+ Oscura · https://lacapillaoscura.es/
+URL:https://rockville.es/new-caravels/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e-20270130-masters-of-rock-xl-festival-de@lacapillaoscura.es
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=Europe/Madrid:20270130T190000
+DTEND;TZID=Europe/Madrid:20270130T220000
+SUMMARY:Masters of Rock XL · festival de tributos
+LOCATION:Wagon\, Estación de Chamartín\, planta Ático
+DESCRIPTION:PROCESIÓN · Festivales · Fuera del altar (jazz\, folk\, otro
+ s)\nPrecio orientativo: sin confirmar (compra en la web oficial)\nEntradas
+ : https://www.notikumi.com/2027/1/30/festival-de-tributos-masters-of-rock-
+ sl-madrid\nHorario de misas · La Capilla Oscura · https://lacapillaoscur
+ a.es/
+URL:https://www.notikumi.com/2027/1/30/festival-de-tributos-masters-of-rock
+ -sl-madrid
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:e-20270130-ktulu@lacapillaoscura.es
 DTSTAMP:20261223T000000Z
 DTSTART;TZID=Europe/Madrid:20270130T200000
@@ -682,6 +810,34 @@ DESCRIPTION:MISA · Conciertos · Metal y heavy\nPrecio orientativo: 22 €
  tulu-entradas/1960241368\nHorario de misas · La Capilla Oscura · https:/
  /lacapillaoscura.es/
 URL:https://www.ticketmaster.es/event/ktulu-entradas/1960241368
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e-20270130-motley-queens-tributo-a-motley@lacapillaoscura.es
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=Europe/Madrid:20270130T213000
+DTEND;TZID=Europe/Madrid:20270131T003000
+SUMMARY:Motley Queens · tributo a Mötley Crüe
+LOCATION:Sala Rockville\, Av. Brasil 3 / C/ Orense 32
+DESCRIPTION:MISA · Conciertos · Fuera del altar (jazz\, folk\, otros)\nPr
+ ecio orientativo: 10 € · 14 € taquilla (compra en la web oficial)\nEn
+ tradas: https://rockville.es/motley-queens-tributo-motley-crue/\nHorario d
+ e misas · La Capilla Oscura · https://lacapillaoscura.es/
+URL:https://rockville.es/motley-queens-tributo-motley-crue/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e-20270131-carlos-yebenes-band@lacapillaoscura.es
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=Europe/Madrid:20270131T130000
+DTEND;TZID=Europe/Madrid:20270131T160000
+SUMMARY:Carlos Yébenes Band
+LOCATION:Sala Rockville\, Av. Brasil 3 / C/ Orense 32
+DESCRIPTION:MISA · Conciertos · Fuera del altar (jazz\, folk\, otros)\nPr
+ ecio orientativo: 12 € · 15 € taquilla (compra en la web oficial)\nEn
+ tradas: https://rockville.es/carlos-yebenes-band/\nHorario de misas · La 
+ Capilla Oscura · https://lacapillaoscura.es/
+URL:https://rockville.es/carlos-yebenes-band/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
