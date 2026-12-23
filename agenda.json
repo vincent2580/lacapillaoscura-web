@@ -387,6 +387,19 @@
    "pick": true
   },
   {
+   "id": "e-20270107-3chords-and-the-shout-superpez",
+   "date": "2027-01-07",
+   "date_end": null,
+   "time": "20:30",
+   "title": "3Chords and the Shout + Superpez",
+   "venue": "Sala Rockville",
+   "type": "misa",
+   "genre": "rock-punk",
+   "price": "10 € taquilla",
+   "url": "https://rockville.es/3chords-and-the-shout-superpez/",
+   "pick": false
+  },
+  {
    "id": "e-20270107-spike-karrona",
    "date": "2027-01-07",
    "date_end": null,
@@ -403,13 +416,26 @@
    "id": "e-20270108-carolina-durante-fin-de-la-ave",
    "date": "2027-01-08",
    "date_end": null,
-   "time": "20:00",
+   "time": "20:30",
    "title": "Carolina Durante · Fin de la aventura",
    "venue": "Movistar Arena",
    "type": "misa",
    "genre": "rock-punk",
-   "price": "desde 38 €",
-   "url": "https://www.movistararena.es/programacion/evento/carolina-durante-fin-de-la-aventura/8-1-2027/20:00",
+   "price": "Entradas agotadas",
+   "url": "https://www.movistararena.es/programacion/evento/carolina-durante-fin-de-la-aventura/8-1-2027/20:30",
+   "pick": false
+  },
+  {
+   "id": "e-20270108-the-ella-speed-reaction-pop-ro",
+   "date": "2027-01-08",
+   "date_end": null,
+   "time": "20:30",
+   "title": "The Ella Speed Reaction + Pop Robinson",
+   "venue": "Sala Rockville",
+   "type": "misa",
+   "genre": "rock-punk",
+   "price": "10 € · 12 € taquilla",
+   "url": "https://rockville.es/the-ella-speed-reaction-pop-robinson/",
    "pick": false
   },
   {
@@ -488,6 +514,32 @@
    "genre": "metal",
    "price": "desde 43 €",
    "url": "https://www.movistararena.es/programacion/evento/warcry-xxv-aniversario/9-1-2027/20:30",
+   "pick": false
+  },
+  {
+   "id": "e-20270109-titeres",
+   "date": "2027-01-09",
+   "date_end": null,
+   "time": "21:30",
+   "title": "Títeres",
+   "venue": "Sala Rockville",
+   "type": "misa",
+   "genre": "rock-punk",
+   "price": "12 € · 15 € taquilla",
+   "url": "https://rockville.es/titeres/",
+   "pick": false
+  },
+  {
+   "id": "e-20270110-mayores-con-reparos",
+   "date": "2027-01-10",
+   "date_end": null,
+   "time": "13:00",
+   "title": "Mayores con Reparos",
+   "venue": "Sala Rockville",
+   "type": "misa",
+   "genre": "otros",
+   "price": "10 € taquilla con cerveza",
+   "url": "https://rockville.es/mayores-con-reparos/",
    "pick": false
   },
   {

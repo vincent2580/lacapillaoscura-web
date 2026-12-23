@@ -424,6 +424,20 @@ URL:https://www.madridcitytourism.com/agenda/hans-baldung-grien-museo-prado
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:e-20270107-3chords-and-the-shout-superpez@lacapillaoscura.es
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=Europe/Madrid:20270107T203000
+DTEND;TZID=Europe/Madrid:20270107T233000
+SUMMARY:3Chords and the Shout + Superpez
+LOCATION:Sala Rockville\, Av. Brasil 3 / C/ Orense 32
+DESCRIPTION:MISA · Conciertos · Rock y punk\nPrecio orientativo: 10 € t
+ aquilla (compra en la web oficial)\nEntradas: https://rockville.es/3chords
+ -and-the-shout-superpez/\nHorario de misas · La Capilla Oscura · https:/
+ /lacapillaoscura.es/
+URL:https://rockville.es/3chords-and-the-shout-superpez/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:e-20270107-spike-karrona@lacapillaoscura.es
 DTSTAMP:20261223T000000Z
 DTSTART;TZID=Europe/Madrid:20270107T203000
@@ -440,16 +454,30 @@ END:VEVENT
 BEGIN:VEVENT
 UID:e-20270108-carolina-durante-fin-de-la-ave@lacapillaoscura.es
 DTSTAMP:20261223T000000Z
-DTSTART;TZID=Europe/Madrid:20270108T200000
-DTEND;TZID=Europe/Madrid:20270108T230000
+DTSTART;TZID=Europe/Madrid:20270108T203000
+DTEND;TZID=Europe/Madrid:20270108T233000
 SUMMARY:Carolina Durante · Fin de la aventura
 LOCATION:Movistar Arena
-DESCRIPTION:MISA · Conciertos · Rock y punk\nPrecio orientativo: desde 38
-  € (compra en la web oficial)\nEntradas: https://www.movistararena.es/pr
- ogramacion/evento/carolina-durante-fin-de-la-aventura/8-1-2027/20:00\nHora
- rio de misas · La Capilla Oscura · https://lacapillaoscura.es/
+DESCRIPTION:MISA · Conciertos · Rock y punk\nPrecio orientativo: Entradas
+  agotadas (compra en la web oficial)\nEntradas: https://www.movistararena.
+ es/programacion/evento/carolina-durante-fin-de-la-aventura/8-1-2027/20:30\
+ nHorario de misas · La Capilla Oscura · https://lacapillaoscura.es/
 URL:https://www.movistararena.es/programacion/evento/carolina-durante-fin-d
- e-la-aventura/8-1-2027/20:00
+ e-la-aventura/8-1-2027/20:30
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e-20270108-the-ella-speed-reaction-pop-ro@lacapillaoscura.es
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=Europe/Madrid:20270108T203000
+DTEND;TZID=Europe/Madrid:20270108T233000
+SUMMARY:The Ella Speed Reaction + Pop Robinson
+LOCATION:Sala Rockville\, Av. Brasil 3 / C/ Orense 32
+DESCRIPTION:MISA · Conciertos · Rock y punk\nPrecio orientativo: 10 € 
+ · 12 € taquilla (compra en la web oficial)\nEntradas: https://rockville
+ .es/the-ella-speed-reaction-pop-robinson/\nHorario de misas · La Capilla 
+ Oscura · https://lacapillaoscura.es/
+URL:https://rockville.es/the-ella-speed-reaction-pop-robinson/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -538,6 +566,34 @@ DESCRIPTION:MISA · Conciertos · Metal y heavy\nPrecio orientativo: desde
  s · La Capilla Oscura · https://lacapillaoscura.es/
 URL:https://www.movistararena.es/programacion/evento/warcry-xxv-aniversario
  /9-1-2027/20:30
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e-20270109-titeres@lacapillaoscura.es
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=Europe/Madrid:20270109T213000
+DTEND;TZID=Europe/Madrid:20270110T003000
+SUMMARY:Títeres
+LOCATION:Sala Rockville\, Av. Brasil 3 / C/ Orense 32
+DESCRIPTION:MISA · Conciertos · Rock y punk\nPrecio orientativo: 12 € 
+ · 15 € taquilla (compra en la web oficial)\nEntradas: https://rockville
+ .es/titeres/\nHorario de misas · La Capilla Oscura · https://lacapillaos
+ cura.es/
+URL:https://rockville.es/titeres/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e-20270110-mayores-con-reparos@lacapillaoscura.es
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=Europe/Madrid:20270110T130000
+DTEND;TZID=Europe/Madrid:20270110T160000
+SUMMARY:Mayores con Reparos
+LOCATION:Sala Rockville\, Av. Brasil 3 / C/ Orense 32
+DESCRIPTION:MISA · Conciertos · Fuera del altar (jazz\, folk\, otros)\nPr
+ ecio orientativo: 10 € taquilla con cerveza (compra en la web oficial)\n
+ Entradas: https://rockville.es/mayores-con-reparos/\nHorario de misas · L
+ a Capilla Oscura · https://lacapillaoscura.es/
+URL:https://rockville.es/mayores-con-reparos/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

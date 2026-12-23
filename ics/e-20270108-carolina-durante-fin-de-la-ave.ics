@@ -25,16 +25,16 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:e-20270108-carolina-durante-fin-de-la-ave@lacapillaoscura.es
 DTSTAMP:20261223T000000Z
-DTSTART;TZID=Europe/Madrid:20270108T200000
-DTEND;TZID=Europe/Madrid:20270108T230000
+DTSTART;TZID=Europe/Madrid:20270108T203000
+DTEND;TZID=Europe/Madrid:20270108T233000
 SUMMARY:Carolina Durante · Fin de la aventura
 LOCATION:Movistar Arena
-DESCRIPTION:MISA · Conciertos · Rock y punk\nPrecio orientativo: desde 38
-  € (compra en la web oficial)\nEntradas: https://www.movistararena.es/pr
- ogramacion/evento/carolina-durante-fin-de-la-aventura/8-1-2027/20:00\nHora
- rio de misas · La Capilla Oscura · https://lacapillaoscura.es/
+DESCRIPTION:MISA · Conciertos · Rock y punk\nPrecio orientativo: Entradas
+  agotadas (compra en la web oficial)\nEntradas: https://www.movistararena.
+ es/programacion/evento/carolina-durante-fin-de-la-aventura/8-1-2027/20:30\
+ nHorario de misas · La Capilla Oscura · https://lacapillaoscura.es/
 URL:https://www.movistararena.es/programacion/evento/carolina-durante-fin-d
- e-la-aventura/8-1-2027/20:00
+ e-la-aventura/8-1-2027/20:30
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
