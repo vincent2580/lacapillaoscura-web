@@ -1,7 +1,7 @@
 {% extends 'base.html.j2' %}
 {% block title %}Saber: deberes antes del concierto, velas y glosario | La Capilla Oscura{% endblock %}
 {% block description %}Deberes antes del concierto (el último disco y el primero), cómo puntúo con velas y el glosario de La Capilla Oscura: misas, vigilias, procesiones, reliquias y arte sacro.{% endblock %}
-{% block meta %}<link rel="canonical" href="{{ site }}/saber/"><meta property="og:type" content="website"><meta property="og:title" content="Saber · La Capilla Oscura">{% endblock %}
+{% block meta %}<link rel="canonical" href="{{ site }}/saber/"><meta property="og:type" content="website"><meta property="og:title" content="Saber · La Capilla Oscura">{{ m.og_section(site, share_img, self.description()) }}{% endblock %}
 {% block body %}
 <main id="main">
 <section class="hero hero-s hero-plain" aria-labelledby="hero-h">

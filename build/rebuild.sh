@@ -31,16 +31,20 @@ fail() { echo "::error::$*"; }
 case "$MODE" in branch|artifact) ;; *) fail "MODE must be branch or artifact"; exit 2;; esac
 rm -rf "$WORK"; mkdir -p "$WORK"
 
-# 1. og image: this week's feed picture from La Sacristía (optional; else the published og-semana.jpg is kept)
+# 1. og image: this week's feed picture from La Sacristía. /public/week-image answers with the NEWEST week that has a
+#    public picture with role "week-feed", which may be an old one, so its week is read from the media path
+#    (gallery/weekly/<monday>/) and build.py uses it only in its own week. Same for the published og-semana.jpg
+#    (its week = the published agenda.json). No picture of this week = Inicio and Agenda share the undated site photo.
 OG=()
 if [ -n "${WEEK_IMAGE_URL:-}" ]; then
-  if curl -fsSL --proto '=https' --proto-redir '=https' --max-time 30 --retry 2 --max-filesize 15000000 \
-       -o "$WORK/week.png" "$WEEK_IMAGE_URL" 2>"$WORK/week.err" \
+  if WEEK_URL="$(curl -fsSL -w '%{url_effective}' --proto '=https' --proto-redir '=https' --max-time 30 --retry 2 --max-filesize 15000000 \
+       -o "$WORK/week.png" "$WEEK_IMAGE_URL" 2>"$WORK/week.err")" \
      && "$PY" -c 'import sys; b=open(sys.argv[1],"rb").read(8); sys.exit(0 if b==b"\x89PNG\r\n\x1a\n" else 1)' "$WORK/week.png"; then
-    OG=(--og-image "$WORK/week.png")
-    echo "== og image: week image fetched"
+    IMG_WEEK="$(sed -nE 's#^[^?]*/weekly/([0-9]{4}-[0-9]{2}-[0-9]{2})/.*#\1#p' <<< "$WEEK_URL")"
+    OG=(--og-image "$WORK/week.png" --og-image-week "$IMG_WEEK")
+    echo "== og image: week image fetched (week ${IMG_WEEK:-unknown})"
   else
-    echo "== og image: none fetched; keeping the published one"
+    echo "== og image: none fetched; the published one stays if it is of this week"
     rm -f "$WORK/week.png"
   fi
 fi
@@ -51,9 +55,10 @@ if [ -n "${SITE_FILE:-}" ]; then SIT=(--site-file "$SITE_FILE"); else SIT=(--sit
 read -r -a EXTRA <<< "${BUILD_ARGS:-}"
 PHOTOS=()
 [ -d assets/noticias ] && PHOTOS=(--photo-cache assets/noticias)
+KEEP_WEEK="$("$PY" -c 'import json; print(json.load(open("agenda.json"))["week"]["start"])' 2>/dev/null || true)"
 set +e
 "$PY" build/build.py "${SRC[@]}" "${SIT[@]}" --out "$WORK/site" --report "$WORK/build-report.json" \
-  --og-keep assets/og-semana.jpg ${OG[@]+"${OG[@]}"} ${PHOTOS[@]+"${PHOTOS[@]}"} ${EXTRA[@]+"${EXTRA[@]}"}
+  --og-keep assets/og-semana.jpg --og-keep-week "$KEEP_WEEK" ${OG[@]+"${OG[@]}"} ${PHOTOS[@]+"${PHOTOS[@]}"} ${EXTRA[@]+"${EXTRA[@]}"}
 rc=$?
 set -e
 if [ "$rc" != 0 ]; then

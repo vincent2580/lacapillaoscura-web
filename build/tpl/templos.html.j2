@@ -1,7 +1,7 @@
 {% extends 'base.html.j2' %}
 {% block title %}Templos: salas, clubs, bares y tiendas de discos de rock y metal en Madrid | La Capilla Oscura{% endblock %}
 {% block description %}{{ n_templos }} templos del rock, el metal y lo oscuro en Madrid: salas, clubs, bares y tiendas de discos, con su barrio, su estilo y sus próximas misas. Guárdalos en tu Google Maps.{% endblock %}
-{% block meta %}<link rel="canonical" href="{{ site }}/templos/"><meta property="og:type" content="website"><meta property="og:title" content="Templos · La Capilla Oscura">{% endblock %}
+{% block meta %}<link rel="canonical" href="{{ site }}/templos/"><meta property="og:type" content="website"><meta property="og:title" content="Templos · La Capilla Oscura">{{ m.og_section(site, share_img, self.description()) }}{% endblock %}
 {% block body %}
 <main id="main">
 {% call m.hero('wall-rig', 'Madrid', 'Templos', 'Salas, clubs, bares y tiendas de discos donde se celebra el culto.', '', True) %}{% endcall %}

@@ -531,7 +531,6 @@ html.js .tp.off{display:none}
 .prose p{margin-bottom:8px}
 .dl-list li{padding:7px 0;border-bottom:1px solid var(--line)}
 .lead-p{border-left:4px solid var(--red);padding-left:12px}
-.draft{display:flex;flex-wrap:wrap;align-items:center;gap:10px;color:var(--amber);font-size:17px}
 .nf{min-height:66vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:14px;padding-top:30px}
 .nf-t{font:400 clamp(48px,11vw,96px)/.95 var(--display)}
 .nf .acts{justify-content:center}
