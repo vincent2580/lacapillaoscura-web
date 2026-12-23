@@ -17,6 +17,14 @@
 
 {% macro stamp(text, cls='') -%}<span class="stamp {{ cls }}"><span>{{ text }}</span></span>{%- endmacro %}
 
+{# share picture (og:image) of a page; section pages also get og:description = their own meta description #}
+{% macro og_image(site, img) -%}
+<meta property="og:image" content="{{ site }}/{{ img.path }}"><meta property="og:image:width" content="{{ img.w }}"><meta property="og:image:height" content="{{ img.h }}"><meta property="og:image:alt" content="{{ img.alt }}"><meta name="twitter:card" content="summary_large_image">
+{%- endmacro %}
+{% macro og_section(site, img, description) -%}
+<meta property="og:description" content="{{ description }}">{{ og_image(site, img) }}
+{%- endmacro %}
+
 {# ¿Vamos? to WhatsApp (static link) + native share / copy link (JS shows it) #}
 {% macro share(wa, text, url, label='¿Vamos?', what='') -%}
 <a class="btn wa" href="{{ wa }}" rel="noopener external" target="_blank">{{ label }}<span class="sr"> Compartir {{ what }} por WhatsApp (abre en otra pestaña)</span></a><button type="button" class="btn ghost js-share" data-text="{{ text }}" data-url="{{ url }}" hidden>Compartir<span class="sr"> {{ what }}</span></button>

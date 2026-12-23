@@ -62,6 +62,9 @@ KINDS = {"sala": ("Sala", "Salas"), "club": ("Club", "Clubs"), "bar": ("Bar", "B
 CSP_BASE = ("default-src 'self'; img-src 'self' data:{img}; style-src 'self'; script-src 'self'; font-src 'self'; "
             "connect-src 'self'; base-uri 'self'; form-action 'none'; object-src 'none'")
 OSM_TILES = "https://tile.openstreetmap.org"
+# share picture of the pages without one of their own: the Inicio hero photo (no text, no dates: it never goes stale)
+SHARE_IMG = {"path": "assets/img/wall-riviera-1080.jpg", "w": 1080, "h": 590,
+             "alt": "Escenario de La Riviera con los focos encendidos antes de un concierto, en blanco y negro"}
 HOME_MORE = 5  # plans listed in the week card of Inicio under the picks
 AVISAME_SUBJECT = "Avísame · Edición 001"
 PLACEHOLDER = "[tu texto"
@@ -544,6 +547,7 @@ def main():
     ctx = {
         "site": site, "email": EMAIL, "instagram": INSTAGRAM, "tiktok": TIKTOK, "today": today.isoformat(),
         "nav": nav, "weeks": ag["weeks"], "months": ag["months"], "cur": cur, "next_week": next_week, "og": og,
+        "share_img": SHARE_IMG,
         "types": [{"id": k, "lit": v[0], "label": v[1]} for k, v in pb.TYPES.items()],
         "genres": [{"id": k, "label": v[0], "long": v[1]} for k, v in pb.GENRES.items()],
         "updated": f"{today.day} {MONTHS_LONG[today.month - 1]} {today.year}", "titular": a.titular,
