@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:e-20261222-perri-xmas-perro-cadaver-quinc@lacapillaoscura.es
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261224T000000Z
 DTSTART;TZID=Europe/Madrid:20261222T203000
 DTEND;TZID=Europe/Madrid:20261222T233000
 SUMMARY:Perri Xmas: Perro Cadáver + Quincalla + Princess Margaret & The Sl
