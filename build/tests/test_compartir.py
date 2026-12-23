@@ -104,9 +104,20 @@ def test_templos_are_a_list_with_filters_before_the_map(tmp_path):
     assert page.index("data-tp-any") < page.index('id="map"') < page.index('class="tp-grid"')
 
 
+def test_a_closed_templo_is_marked_so_the_surprise_button_skips_it(tmp_path):
+    site = base_site()
+    site["templos"][0]["status"] = "cerrado"
+    r, out = run_build(tmp_path, site, extra=("--today", "2026-12-23", "--allow-empty"))
+    assert r.returncode == 0, r.stderr
+    page = _page(out, "templos/index.html")
+    closed = re.findall(r'<li class="card tp" id="p-([^"]+)" data-kind="\w+" data-cerrado>', page)
+    assert closed == [site["templos"][0]["id"].removeprefix("p-")]
+
+
 def test_zones():
     import build
-    assert build.zone_of("Embajadores (La Latina)") == "Lavapiés, La Latina y Embajadores"
+    assert build.zone_of("Embajadores (La Latina)") == build.zone_of("La Latina") == "Lavapiés, La Latina y Embajadores"
+    assert build.zone_of("Latina (Alto de Extremadura)") == "Carabanchel, Latina, Usera y Arganzuela"
     assert build.zone_of("Conde Duque / Malasaña") == "Malasaña y Conde Duque"
     assert build.zone_of("Puente de Vallecas") == "Vallecas"
     assert build.zone_of("Tetuán (Azca)") == "Tetuán, Azca y Chamartín"

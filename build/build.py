@@ -61,11 +61,12 @@ KINDS = {"sala": ("Sala", "Salas"), "club": ("Club", "Clubs"), "bar": ("Bar", "B
          "museo": ("Museo", "Museos"), "otro": ("Otro", "Otros")}
 # zones of the Templos filter: first match of the area text (accents/case ignored) wins; anything else = «Más barrios»
 ZONES = [("Malasaña y Conde Duque", ("malasana", "conde duque", "noviciado")),
-         ("Lavapiés, La Latina y Embajadores", ("lavapies", "latina", "embajadores", "rastro", "tirso")),
+         ("Lavapiés, La Latina y Embajadores", ("lavapies", "la latina", "embajadores", "rastro", "tirso")),
          ("Centro y Gran Vía", ("centro", "gran via", "sol", "chueca", "opera", "letras", "atocha", "santo domingo")),
          ("Chamberí y Argüelles", ("chamberi", "arguelles", "moncloa", "arapiles")),
          ("Tetuán, Azca y Chamartín", ("tetuan", "azca", "chamartin", "cuatro caminos")),
-         ("Carabanchel, Usera y Arganzuela", ("carabanchel", "usera", "arganzuela", "opanel", "legazpi", "madrid rio")),
+         # «latina» alone is the district across the river, not the barrio de La Latina above
+         ("Carabanchel, Latina, Usera y Arganzuela", ("carabanchel", "latina", "usera", "arganzuela", "opanel", "legazpi", "madrid rio")),
          ("Vallecas", ("vallecas",))]
 ZONE_REST = "Más barrios"
 CSP_BASE = ("default-src 'self'; img-src 'self' data:{img}; style-src 'self'; script-src 'self'; font-src 'self'; "

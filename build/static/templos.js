@@ -15,6 +15,8 @@
   var zoneSel = doc.querySelector("[data-tp-zone]"), styleSel = doc.querySelector("[data-tp-style]");
   var kind = "", map = null, marks = {};
   function shown() { return cards.filter(function (c) { return !c.classList.contains("off"); }); }
+  // a place that has closed for good stays on the list, but «Sorpréndeme» never sends anyone there
+  function pickable() { return shown().filter(function (c) { return !c.hasAttribute("data-cerrado"); }); }
   function apply() {
     var zone = zoneSel ? zoneSel.value : "", style = styleSel ? styleSel.value : "";
     cards.forEach(function (c) {
@@ -33,7 +35,7 @@
     });
     var n = shown().length;
     if (status) status.textContent = n ? n + (n === 1 ? " templo" : " templos") : "Ningún templo con estos filtros";
-    ctl.querySelector("[data-tp-any]").disabled = !n;
+    ctl.querySelector("[data-tp-any]").disabled = !pickable().length;
   }
   function open(card) {
     card.querySelector("details").open = true;
@@ -50,7 +52,7 @@
     [zoneSel, styleSel].forEach(function (s) { s.addEventListener("change", apply); });
     var last = null;
     ctl.querySelector("[data-tp-any]").addEventListener("click", function () {
-      var pool = shown();
+      var pool = pickable();
       if (pool.length > 1) pool = pool.filter(function (c) { return c !== last; });
       if (last) last.querySelector("details").open = false;
       last = pool[Math.floor(Math.random() * pool.length)];

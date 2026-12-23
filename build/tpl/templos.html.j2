@@ -29,7 +29,7 @@
 
   <ul class="tp-grid">
     {% for p in templos %}
-    <li class="card tp" id="{{ p.id }}" data-kind="{{ p.kind }}">
+    <li class="card tp" id="{{ p.id }}" data-kind="{{ p.kind }}"{% if p.status == 'cerrado' %} data-cerrado{% endif %}>
       <p class="tp-k"><span class="kind kind-{{ p.kind }}">{{ p.kind_label }}</span>{% if p.status == 'cierra' %} {{ m.stamp('Cierra', 'st-s') }}{% elif p.status == 'cerrado' %} {{ m.stamp('Cerrado', 'st-s') }}{% endif %}</p>
       <details data-zone="{{ p.zone }}" data-styles="{{ p.style_ids|join(' ') }}">
       <summary><h3 class="tp-t">{{ p.name }}</h3><span class="tp-a">{{ p.area or 'Madrid' }}{% if p.styles %} · {{ p.styles|join(', ') }}{% endif %}</span>{% if p.next %}<span class="tp-x">Próxima misa: {{ p.next[0].when }}</span>{% endif %}</summary>
