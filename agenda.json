@@ -283,6 +283,19 @@
    "pick": false
   },
   {
+   "id": "e-20261230-especial-anual-ramones-edicion",
+   "date": "2026-12-30",
+   "date_end": null,
+   "time": "20:00",
+   "title": "Especial Anual Ramones · Edición 27",
+   "venue": "Sala Clamores",
+   "type": "misa",
+   "genre": "rock-punk",
+   "price": "10 € / 14 € + gastos",
+   "url": "https://gruta77.com/events/especial-anual-ramones-edicion-27-lukas-macarrones-bannanos-anti-idols-reaparicion-sorpresa-de-mosquito-pick-pd-indio-en-la-sala-clamores/",
+   "pick": false
+  },
+  {
    "id": "e-20261230-los-imposibles",
    "date": "2026-12-30",
    "date_end": null,
@@ -397,6 +410,19 @@
    "genre": "oscuro",
    "price": "16,86 €",
    "url": "https://link.dice.fm/qce7c03a16f3",
+   "pick": false
+  },
+  {
+   "id": "e-20270108-metalcore-and-nu-metal-history",
+   "date": "2027-01-08",
+   "date_end": null,
+   "time": "23:30",
+   "title": "Metalcore and Nu Metal History",
+   "venue": "Independance Club",
+   "type": "vigilia",
+   "genre": "metal",
+   "price": "11 € con copa · 18 € con dos",
+   "url": "https://independanceclub.com/products/metalcore-and-nu-metal-history-special-party-viernes-08-enero-de-23-30h-a-06h",
    "pick": false
   },
   {
@@ -696,6 +722,19 @@
    "genre": "metal",
    "price": "35 €",
    "url": "https://www.madnesslive.es/es/conciertos-en-madrid/2058-comprar-entrada-frozen-soul-darkest-hour-denial-of-life-dethroned-madrid.html",
+   "pick": false
+  },
+  {
+   "id": "e-20270211-gbh",
+   "date": "2027-02-11",
+   "date_end": null,
+   "time": "19:15",
+   "title": "G.B.H. + Sham 69 + Bladders",
+   "venue": "Sala Mon Live",
+   "type": "misa",
+   "genre": "rock-punk",
+   "price": "24 € / 30 € + gastos",
+   "url": "https://gruta77.com/events/g-b-h-reino-unido-en-la-sala-mon/",
    "pick": false
   },
   {

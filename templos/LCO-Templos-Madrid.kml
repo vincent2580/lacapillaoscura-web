@@ -36,13 +36,13 @@
 <Placemark id="p-cafe-la-palma">
 <name>Café La Palma</name>
 <description>Sala · Oscuro (goth · darkwave · EBM · post-punk), Fuera del altar (jazz, folk, otros)
-Malasaña · ubicación aproximada
+C/ La Palma 62 · Malasaña · Madrid
 Indie y darkwave
 https://www.gotifiestas.com/
 Más en lacapillaoscura.es/templos/#p-cafe-la-palma</description>
 <styleUrl>#lco-sala</styleUrl>
-<ExtendedData><Data name="Tipo"><value>Sala</value></Data><Data name="Ubicación"><value>aproximada</value></Data><Data name="Ficha LCO"><value>https://lacapillaoscura.es/templos/#p-cafe-la-palma</value></Data></ExtendedData>
-<Point><coordinates>-3.70423,40.42671,0</coordinates></Point>
+<ExtendedData><Data name="Tipo"><value>Sala</value></Data><Data name="Ubicación"><value>exacta</value></Data><Data name="Ficha LCO"><value>https://lacapillaoscura.es/templos/#p-cafe-la-palma</value></Data></ExtendedData>
+<Point><coordinates>-3.70799,40.42677,0</coordinates></Point>
 </Placemark>
 <Placemark id="p-fun-house">
 <name>Fun House</name>
@@ -149,13 +149,13 @@ Más en lacapillaoscura.es/templos/#p-sala-nazca</description>
 <Placemark id="p-sala-pirandello">
 <name>Sala Pirandello</name>
 <description>Sala · Oscuro (goth · darkwave · EBM · post-punk)
-C/ Ventura Rodríguez 7 · Argüelles · Madrid
+C/ Martín de los Heros 14, esquina con C/ Ventura Rodríguez 7 · Argüelles · Madrid
 Dark Entries: Spain Goth Day (mayo) y Post-Punk Fest (sept)
 https://xceed.me/en/madrid
 Más en lacapillaoscura.es/templos/#p-sala-pirandello</description>
 <styleUrl>#lco-sala</styleUrl>
 <ExtendedData><Data name="Tipo"><value>Sala</value></Data><Data name="Ubicación"><value>exacta</value></Data><Data name="Ficha LCO"><value>https://lacapillaoscura.es/templos/#p-sala-pirandello</value></Data></ExtendedData>
-<Point><coordinates>-3.71372,40.42530,0</coordinates></Point>
+<Point><coordinates>-3.71380,40.42484,0</coordinates></Point>
 </Placemark>
 <Placemark id="p-sala-rockville">
 <name>Sala Rockville</name>
@@ -171,13 +171,13 @@ Más en lacapillaoscura.es/templos/#p-sala-rockville</description>
 <Placemark id="p-sala-silikona">
 <name>Sala Silikona</name>
 <description>Sala · Metal y heavy
-Moratalaz · ubicación aproximada
+Plaza del Encuentro 1 · Moratalaz · Madrid
 Club con más de 30 años: metal extremo y post-metal
 https://www.instagram.com/salasilikona.conciertos/
 Más en lacapillaoscura.es/templos/#p-sala-silikona</description>
 <styleUrl>#lco-sala</styleUrl>
-<ExtendedData><Data name="Tipo"><value>Sala</value></Data><Data name="Ubicación"><value>aproximada</value></Data><Data name="Ficha LCO"><value>https://lacapillaoscura.es/templos/#p-sala-silikona</value></Data></ExtendedData>
-<Point><coordinates>-3.64487,40.40593,0</coordinates></Point>
+<ExtendedData><Data name="Tipo"><value>Sala</value></Data><Data name="Ubicación"><value>exacta</value></Data><Data name="Ficha LCO"><value>https://lacapillaoscura.es/templos/#p-sala-silikona</value></Data></ExtendedData>
+<Point><coordinates>-3.65226,40.40588,0</coordinates></Point>
 </Placemark>
 <Placemark id="p-sala-villanos">
 <name>Sala Villanos (ex-Caracol)</name>
@@ -215,13 +215,13 @@ Más en lacapillaoscura.es/templos/#p-siroco</description>
 <Placemark id="p-wagon">
 <name>Wagon</name>
 <description>Sala · Metal y heavy
-Chamartín · ubicación aproximada
+Estación de Chamartín, planta Ático · Chamartín · Madrid
 Metal y prog
 https://www.instagram.com/wagon.live/
 Más en lacapillaoscura.es/templos/#p-wagon</description>
 <styleUrl>#lco-sala</styleUrl>
-<ExtendedData><Data name="Tipo"><value>Sala</value></Data><Data name="Ubicación"><value>aproximada</value></Data><Data name="Ficha LCO"><value>https://lacapillaoscura.es/templos/#p-wagon</value></Data></ExtendedData>
-<Point><coordinates>-3.67613,40.45899,0</coordinates></Point>
+<ExtendedData><Data name="Tipo"><value>Sala</value></Data><Data name="Ubicación"><value>exacta</value></Data><Data name="Ficha LCO"><value>https://lacapillaoscura.es/templos/#p-wagon</value></Data></ExtendedData>
+<Point><coordinates>-3.68243,40.47127,0</coordinates></Point>
 </Placemark>
 <Placemark id="p-wurlitzer-ballroom">
 <name>Wurlitzer Ballroom</name>
@@ -286,7 +286,7 @@ Más en lacapillaoscura.es/templos/#p-la-reina-lagarta</description>
 <name>Maravillas Club</name>
 <description>Club · Rock y punk
 C/ San Vicente Ferrer 33 · Malasaña · Madrid
-Conciertos a 11 €; antes una noche mensual «Remember 80s» (puede estar desactualizado)
+Conciertos, tardeos y noches de club
 https://conciertos.club/madrid
 Más en lacapillaoscura.es/templos/#p-maravillas-club</description>
 <styleUrl>#lco-club</styleUrl>
@@ -376,12 +376,24 @@ Más en lacapillaoscura.es/templos/#p-killers-discos</description>
 <ExtendedData><Data name="Tipo"><value>Tienda de discos</value></Data><Data name="Ubicación"><value>exacta</value></Data><Data name="Ficha LCO"><value>https://lacapillaoscura.es/templos/#p-killers-discos</value></Data></ExtendedData>
 <Point><coordinates>-3.70215,40.41870,0</coordinates></Point>
 </Placemark>
-<Placemark id="p-la-metralleta">
-<name>Discos La Metralleta</name>
+<Placemark id="p-discos-la-metralleta-extremadura">
+<name>Discos La Metralleta (Paseo de Extremadura)</name>
 <description>Tienda de discos · Rock y punk, Metal y heavy, Fuera del altar (jazz, folk, otros)
-Pl. de San Martín 1-B (galería del parking de Descalzas) · Centro (Sol) · Madrid
+Paseo de Extremadura 151 · Latina (Alto de Extremadura) · Madrid
+Compraventa de discos, CD y DVD de segunda mano de todos los estilos, en su nueva tienda
+https://todomusicaycine.com/
+https://www.instagram.com/discos_la_metralleta/
+Más en lacapillaoscura.es/templos/#p-discos-la-metralleta-extremadura</description>
+<styleUrl>#lco-tienda</styleUrl>
+<ExtendedData><Data name="Tipo"><value>Tienda de discos</value></Data><Data name="Ubicación"><value>exacta</value></Data><Data name="Ficha LCO"><value>https://lacapillaoscura.es/templos/#p-discos-la-metralleta-extremadura</value></Data></ExtendedData>
+<Point><coordinates>-3.74182,40.40855,0</coordinates></Point>
+</Placemark>
+<Placemark id="p-la-metralleta">
+<name>La Metralleta</name>
+<description>Tienda de discos · Rock y punk, Metal y heavy, Fuera del altar (jazz, folk, otros)
+Plaza de las Descalzas, galería del parking (entrada por Pl. de San Martín) · Centro (Sol) · Madrid
 Compraventa de discos y CD de segunda mano de todos los estilos, desde 1965
-https://www.discoslametralleta.com/
+https://www.lametralleta.com/
 https://www.instagram.com/discos_lametralleta/
 Más en lacapillaoscura.es/templos/#p-la-metralleta</description>
 <styleUrl>#lco-tienda</styleUrl>

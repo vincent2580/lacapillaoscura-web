@@ -1,0 +1,41 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//La Capilla Oscura//Horario de misas//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Metalcore and Nu Metal History
+X-WR-TIMEZONE:Europe/Madrid
+BEGIN:VTIMEZONE
+TZID:Europe/Madrid
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:e-20270108-metalcore-and-nu-metal-history@lacapillaoscura.es
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=Europe/Madrid:20270108T233000
+DTEND;TZID=Europe/Madrid:20270109T023000
+SUMMARY:Metalcore and Nu Metal History
+LOCATION:Independance Club\, C/ Atocha 127
+DESCRIPTION:VIGILIA · Fiestas · Metal y heavy\nPrecio orientativo: 11 €
+  con copa · 18 € con dos (compra en la web oficial)\nEntradas: https://
+ independanceclub.com/products/metalcore-and-nu-metal-history-special-party
+ -viernes-08-enero-de-23-30h-a-06h\nHorario de misas · La Capilla Oscura 
+ · https://lacapillaoscura.es/
+URL:https://independanceclub.com/products/metalcore-and-nu-metal-history-sp
+ ecial-party-viernes-08-enero-de-23-30h-a-06h
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
