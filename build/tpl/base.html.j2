@@ -17,6 +17,8 @@
 {% endif %}
 {% if hoja_css %}<link rel="stylesheet" href="/assets/hoja.css">
 {% endif %}
+{% if section in ('inicio', 'citacion', 'mis-misas') %}<link rel="stylesheet" href="/assets/papel.css">
+{% endif %}
 <meta property="og:site_name" content="La Capilla Oscura">
 <meta property="og:locale" content="es_ES">
 {% block meta %}{% endblock %}

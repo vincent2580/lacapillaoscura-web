@@ -1,7 +1,7 @@
 {% extends 'base.html.j2' %}
 {% block title %}Tienda · Edición 001: próximamente | La Capilla Oscura{% endblock %}
 {% block description %}La ropa de La Capilla Oscura: poca y numerada. Edición 001, próximamente. Escríbenos y te avisamos.{% endblock %}
-{% block meta %}<link rel="canonical" href="{{ site }}/tienda/"><meta property="og:type" content="website"><meta property="og:title" content="Tienda · Edición 001 · La Capilla Oscura">{{ m.og_section(site, share_img, self.description()) }}{% endblock %}
+{% block meta %}<link rel="canonical" href="{{ site }}/tienda/"><meta property="og:type" content="website"><meta property="og:title" content="Tienda · Edición 001 · La Capilla Oscura">{{ m.og_section(site, share_img, self.description(), path) }}{% endblock %}
 {% block body %}
 <main id="main">
 <section class="hero hero-plain tienda-hero" aria-labelledby="hero-h">

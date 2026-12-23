@@ -1,7 +1,7 @@
 {% extends 'base.html.j2' %}
 {% block title %}Noticias | La Capilla Oscura{% endblock %}
 {% block description %}Noticias de La Capilla Oscura: discos, conciertos y lo que pasa en la capilla, en Madrid.{% endblock %}
-{% block meta %}<link rel="canonical" href="{{ site }}/noticias/"><meta property="og:type" content="website"><meta property="og:title" content="Noticias · La Capilla Oscura">{{ m.og_section(site, share_img, self.description()) }}{% endblock %}
+{% block meta %}<link rel="canonical" href="{{ site }}/noticias/"><meta property="og:type" content="website"><meta property="og:title" content="Noticias · La Capilla Oscura">{{ m.og_section(site, share_img, self.description(), path) }}{% endblock %}
 {% block body %}
 <main id="main">
 <section class="hero hero-s hero-plain" aria-labelledby="hero-h">

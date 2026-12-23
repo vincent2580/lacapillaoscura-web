@@ -11,11 +11,30 @@
 {% endblock %}
 {% block body %}
 <main id="main">
-{% call m.hero('wall-riviera', 'Madrid · rock · metal · oscuro', 'La Capilla Oscura', manif.lead, 'Escenario de La Riviera con los focos encendidos antes de un concierto, en blanco y negro') %}
+{% call m.hero('wall-riviera-color', 'Madrid · rock · metal · oscuro', 'La Capilla Oscura', manif.lead, 'Escenario de La Riviera con los focos encendidos en azul, antes de un concierto') %}
     <p class="hero-motto">Colto a la música</p>
 {% endcall %}
 
 <div class="wrap dash{{ ' has-news' if news_home }}">
+  {# ---- the ticket: what is on today (or the next day with plans) #}
+  {% if ticket %}
+  <section class="tk" aria-labelledby="h-tk" data-tk>
+    <div class="tk-in">
+      <h2 id="h-tk" class="tk-h">{{ 'Hoy hay misa' if ticket.today else 'Hoy no hay misa' }}</h2>
+      <p class="tk-d">{{ 'La próxima, el ' if not ticket.today }}{{ ticket.label }}</p>
+      <ul class="tk-l">
+        {% for r in ticket.rows[:ticket_rows] %}<li><a href="/agenda/#e-{{ r.id }}"><b>{{ r.title }}</b><span>{{ r.venue }}{% if r.time %}, {{ r.time }}{% endif %}{% if r.price_known %} · {{ r.price }}{% endif %}</span></a></li>
+        {% endfor %}
+      </ul>
+      {% if ticket.rows|length > ticket_rows %}<p class="tk-m"><a href="/agenda/">Y {{ ticket.rows|length - ticket_rows }} más</a></p>{% endif %}
+    </div>
+    <div class="tk-s">
+      <a class="btn" href="/citacion/">Citar a alguien</a>
+      <button type="button" class="btn tk-b" data-any hidden>Sorpréndeme</button>
+    </div>
+  </section>
+  <script type="application/json" id="lco-planes">{{ surprise_json|safe }}</script>
+  {% endif %}
   {# ---- this week: the main thing #}
   <section class="card c-week" aria-labelledby="h-week">
     <div class="card-h">
@@ -26,11 +45,13 @@
       {% for d in strip %}<li class="{{ 'past ' if d.past }}{{ 'today ' if d.today }}{{ 'zero' if not d.count }}"><a href="/agenda/#d-{{ d.date }}"><span class="s-wd">{{ d.wd }}</span> <span class="s-n">{{ d.n }}</span> {% if d.count %}<span class="s-c">{{ d.count }}</span><span class="sr"> plan{{ 'es' if d.count != 1 }}{{ ', hoy' if d.today }}</span>{% else %}<span class="s-c" aria-hidden="true">–</span><span class="sr">: sin planes{{ ', hoy' if d.today }}</span>{% endif %}</a></li>{% endfor %}
     </ol>
     {% macro wrow(r) %}<li class="row{{ ' past' if r.past }}"><a href="/agenda/#e-{{ r.id }}"><span class="r-d">{{ r.day }}{% if r.time %} · {{ r.time }}{% endif %}</span><span class="r-t"><i class="dot d-{{ r.type }}" aria-hidden="true"></i>{{ r.title }}</span><span class="r-v">{{ r.venue }}{% if r.span %} · {{ r.span }}{% endif %}</span><span class="r-p">{{ r.price }}</span></a></li>{% endmacro %}
+    {% if picks %}
     <h3 class="mini-h">{{ m.star(False) }} Iría</h3>
     <ul class="rows">
       {% for r in picks %}{{ wrow(r) }}
-      {% else %}<li class="empty">Sin ★ esta semana. Mira el horario completo.</li>{% endfor %}
+      {% endfor %}
     </ul>
+    {% endif %}
     {% for g in week_more %}
     <h3 class="mini-h">{{ g.label }}</h3>
     <ul class="rows">
@@ -65,6 +86,19 @@
     </a>
   </article>
 
+  {# ---- pictures to send: the summons, and the year's recap while it is in season #}
+  <section class="card c-obj c-cita" aria-labelledby="h-cita">
+    <h2 id="h-cita" class="obj-t">Citación</h2>
+    <p>Elige un concierto, escribe un nombre y mándale la citación. Sin excusas.</p>
+    <p class="card-f"><a class="btn" href="/citacion/">Citar a alguien a misa</a></p>
+  </section>
+  {% if recap_season %}
+  <section class="card c-obj c-recap" aria-labelledby="h-recap">
+    <h2 id="h-recap" class="obj-t">Mis misas de {{ recap_year }}</h2>
+    <p>Cuántas fueron, cuál fue la mejor y qué perdiste por el camino.</p>
+    <p class="card-f"><a class="btn" href="/mis-misas/">Hacer mi tique</a></p>
+  </section>
+  {% endif %}
   {# ---- La Hoja Parroquial: the newest web articles (content/hoja/), only when one is due #}
   {% if hoja_home %}
   <section class="card c-hoja" aria-labelledby="h-hoja">
@@ -119,3 +153,4 @@
 </div>
 </main>
 {% endblock %}
+{% block scripts %}<script src="/assets/inicio.js" defer></script>{% endblock %}
