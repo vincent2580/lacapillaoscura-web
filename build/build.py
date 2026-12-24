@@ -81,6 +81,7 @@ PLACEHOLDER = "[tu texto"
 NOINDEX = {"/aviso-legal/", "/privacidad/"}  # robots noindex pages: never in sitemap.xml
 TICKET_ROWS = 4  # plans printed on the ticket of Inicio ("Y N más" under them)
 SURPRISE_DAYS = 14  # «Sorpréndeme» (Inicio) draws from the plans of the next two weeks
+TEMPLOS_FIRST = 6  # places of a kind on view in Templos before «Ver las 23 salas» (site.css: .tp-g.cut)
 
 # §14.7 shapes (exact keys). Anything else in the feed = refuse (a private field must never reach the site).
 TEMPLO_KEYS = {"id", "name", "kind", "area", "address", "approx", "lat", "lon", "styles", "info", "status",
@@ -493,16 +494,24 @@ def main():
 
     # Templos + upcoming public events per templo (matched by venue name)
     upcoming_by_place, matched = {}, 0
-    for e in ag["upcoming"]:
+    for n, e in enumerate(ag["upcoming"]):  # n = its place in the agenda's order
         pid = place_of_venue(e.get("venue"), feed_templos)
         if pid:
             matched += 1
-            upcoming_by_place.setdefault(pid, []).append({"id": e["id"], "title": e["title"], "when": when_text(e)})
+            upcoming_by_place.setdefault(pid, []).append({"id": e["id"], "title": e["title"], "when": when_text(e), "n": n})
     templos = [public_place(t, upcoming_by_place) for t in feed_templos]
     kind_order = list(KINDS)
     templos.sort(key=lambda p: (kind_order.index(p["kind"]), p["name"].lower()))
     kinds_count = [{"id": k, "label": KINDS[k][1], "n": n} for k in kind_order
                    if (n := sum(1 for p in templos if p["kind"] == k))]
+    # the list of the page: one group per kind; first who has a misa soonest, then by name, and what closed for good last
+    tp_groups = []
+    for k in kinds_count:
+        group = sorted((p for p in templos if p["kind"] == k["id"]),
+                       key=lambda p: (p["status"] == "cerrado", not p["next"], p["next"][0]["n"] if p["next"] else 0, p["name"].lower()))
+        the = "las" if k["label"].split()[0].endswith("as") else "los"
+        tp_groups.append({**k, "places": group, "cut": k["n"] > TEMPLOS_FIRST + 2,  # never a button for one or two more
+                          "more": f"Ver {the} {k['n']} {k['label'].lower()}"})
     map_json = json.dumps([{"id": p["id"], "n": p["name"], "k": p["kind"], "kl": p["kind_label"], "lat": p["lat"],
                             "lon": p["lon"], "ap": p["approx"], "a": p["area"]}
                            for p in templos if p["lat"] is not None and p["lon"] is not None],
@@ -637,7 +646,7 @@ def main():
         "updated": f"{today.day} {MONTHS_LONG[today.month - 1]} {today.year}", "titular": a.titular,
         "day_ids_json": json.dumps(ag["day_ids"], ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/"),
         "cronicas": cron, "manif": manif, "listening": lis, "edicion": edicion, "templos": templos,
-        "kinds_count": kinds_count, "map_json": map_json, "closing": closing, "n_templos": len(templos),
+        "kinds_count": kinds_count, "tp_groups": tp_groups, "map_json": map_json, "closing": closing, "n_templos": len(templos),
         "strip": strip, "picks": picks, "week_more": week_more, "csp": CSP_BASE.format(img=""), "preview": a.preview,
         "mymaps_url": cfg["MYMAPS_URL"], "exports": exports, "textos": textos,
         "avisame_href": f"mailto:{EMAIL}?subject=" + urllib.parse.quote(AVISAME_SUBJECT, safe=""),

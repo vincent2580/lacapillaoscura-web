@@ -475,16 +475,28 @@ ol{list-style:none;padding:0;margin:0}
   -webkit-appearance:none;appearance:none;text-overflow:ellipsis;background:linear-gradient(45deg,transparent 50%,var(--bone) 50%) calc(100% - 17px) 20px/7px 7px no-repeat,
   linear-gradient(135deg,var(--bone) 50%,transparent 50%) calc(100% - 10px) 20px/7px 7px no-repeat,var(--ink2)}
 .tp-sel option{background:var(--black);color:var(--bone)}
+.tp-sel .tp-q{grid-column:1/-1}
+.tp-sel input{width:100%;min-height:48px;padding:0 12px;border:1.5px solid var(--line);border-radius:0;color:var(--bone);background:var(--black);font:600 18px/1 var(--sans)}
+.tp-sel input::placeholder{color:var(--ash);opacity:1}
 .tp-ctl .acts{margin-top:12px}
 .tp-ctl .btn{cursor:pointer}
 .tp-c{margin-top:14px;font:800 24px/1 var(--sans)}
 .tp-grid{display:grid;grid-template-columns:1fr;gap:10px;margin-top:12px;align-items:start}
 @media (min-width:640px){.tp-grid{grid-template-columns:repeat(2,1fr)}}
 @media (min-width:1040px){.tp-grid{grid-template-columns:repeat(3,1fr)}}
+/* one group per kind; with JS, the first six and a button (build.py: TEMPLOS_FIRST) */
+.tp-g .sec-h{margin-bottom:0}
+.tp-g h2{display:flex;align-items:center;gap:10px}
+.tp-gn{font:800 24px/1 var(--sans);color:var(--ash)}
+.tp-more{margin-top:12px}
+.tp-more .btn{cursor:pointer}
+html:not(.js) .tp-more,.tp-g.all .tp-more,.tp-g.fil .tp-more{display:none}
+html.js .tp-g.cut:not(.all):not(.fil) .tp:nth-child(n+7){display:none}
 /* one place = its name, zone and next date; the rest opens with a tap */
 .tp{padding:12px 16px 0;scroll-margin-top:72px}
 .tp-k{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
 .kind{display:inline-flex;align-items:center;gap:6px;font:700 16px/1 var(--sans);color:var(--ash)}
+.tp-g .kind{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}  /* the group's heading says it */
 .kind::before{content:"";width:11px;height:11px;border-radius:50%;border:2px solid var(--bone)}
 .kind-sala::before{background:var(--k-sala)}.kind-club::before{background:var(--k-club)}.kind-bar::before{background:var(--k-bar)}
 .kind-tienda::before{background:var(--k-tienda)}.kind-ropa::before{background:var(--k-ropa)}.kind-museo::before{background:var(--k-museo)}.kind-otro::before{background:var(--k-otro)}

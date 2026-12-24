@@ -1,4 +1,5 @@
-/* La Capilla Oscura v2 · Templos: filters (kind, zone, style), «Sorpréndeme», and the map ON DEMAND.
+/* La Capilla Oscura v2 · Templos: search and filters (kind, zone, style), groups that open, «Sorpréndeme», and the
+   map ON DEMAND.
    Leaflet (vendored, same origin) and the OpenStreetMap tiles (the only outside request of the whole site) are
    loaded only after a click on "Ver en el mapa". Pins are SVG circles (no marker images). */
 (function () {
@@ -13,21 +14,37 @@
   var cards = Array.prototype.slice.call(doc.querySelectorAll(".tp[data-kind]"));
   var status = doc.querySelector("[data-tp-status]");
   var zoneSel = doc.querySelector("[data-tp-zone]"), styleSel = doc.querySelector("[data-tp-style]");
+  var search = doc.querySelector("[data-tp-q]");
+  var groups = Array.prototype.slice.call(doc.querySelectorAll("[data-g]"));
   var kind = "", map = null, marks = {};
+  function plain(s) { return s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase(); }
+  // what the search looks in: name, area, styles, address, notes and the next misas (not the links' own words)
+  var texts = cards.map(function (c) {
+    return plain(Array.prototype.map.call(c.querySelectorAll(".kind,.tp-t,.tp-a,.tp-i,.tp-n li"), function (e) { return e.textContent; }).join(" "));
+  });
   function shown() { return cards.filter(function (c) { return !c.classList.contains("off"); }); }
   // a place that has closed for good stays on the list, but «Sorpréndeme» never sends anyone there
   function pickable() { return shown().filter(function (c) { return !c.hasAttribute("data-cerrado"); }); }
   function apply() {
     var zone = zoneSel ? zoneSel.value : "", style = styleSel ? styleSel.value : "";
-    cards.forEach(function (c) {
+    var words = search ? plain(search.value).split(/\s+/).filter(Boolean) : [];
+    cards.forEach(function (c, i) {
       var d = c.querySelector("details");
       var on = (!kind || c.getAttribute("data-kind") === kind) &&
         (!zone || d.getAttribute("data-zone") === zone) &&
-        (!style || (" " + d.getAttribute("data-styles") + " ").indexOf(" " + style + " ") >= 0);
+        (!style || (" " + d.getAttribute("data-styles") + " ").indexOf(" " + style + " ") >= 0) &&
+        words.every(function (w) { return texts[i].indexOf(w) >= 0; });
       c.classList.toggle("off", !on);
       var mk = marks[c.id];
       if (mk && on && !map.hasLayer(mk)) mk.addTo(map);
       if (mk && !on && map.hasLayer(mk)) map.removeLayer(mk);
+    });
+    // with a filter or a search every match is on view; without them, the first ones of each kind and a button
+    groups.forEach(function (g) {
+      var n = g.querySelectorAll(".tp:not(.off)").length;
+      g.hidden = !n;
+      g.classList.toggle("fil", !!(kind || zone || style || words.length));
+      g.querySelector("[data-g-n]").textContent = n;
     });
     if (!ctl) return;
     Array.prototype.forEach.call(ctl.querySelectorAll("[data-k]"), function (b) {
@@ -35,9 +52,11 @@
     });
     var n = shown().length;
     if (status) status.textContent = n ? n + (n === 1 ? " templo" : " templos") : "Ningún templo con estos filtros";
+    ctl.querySelector("[data-tp-none]").hidden = !!n;
     ctl.querySelector("[data-tp-any]").disabled = !pickable().length;
   }
   function open(card) {
+    if (!card.offsetParent) card.closest("[data-g]").classList.add("all");  // behind «Ver las 23 salas»
     card.querySelector("details").open = true;
     card.classList.remove("tp-hit");
     void card.offsetWidth;  // restart the flash
@@ -50,6 +69,15 @@
       b.addEventListener("click", function () { kind = b.getAttribute("data-k"); apply(); });
     });
     [zoneSel, styleSel].forEach(function (s) { s.addEventListener("change", apply); });
+    search.addEventListener("input", apply);
+    groups.forEach(function (g) {
+      var more = g.querySelector("[data-g-more]");
+      if (more) more.addEventListener("click", function () {
+        var first = Array.prototype.filter.call(g.querySelectorAll(".tp"), function (c) { return !c.offsetParent; })[0];
+        g.classList.add("all");
+        if (first) first.querySelector("summary").focus({ preventScroll: true });
+      });
+    });
     var last = null;
     ctl.querySelector("[data-tp-any]").addEventListener("click", function () {
       var pool = pickable();
@@ -63,7 +91,7 @@
   function fromHash() {
     var card = location.hash.indexOf("#p-") === 0 ? doc.getElementById(location.hash.slice(1)) : null;
     if (!card) return;
-    if (card.classList.contains("off")) { kind = ""; zoneSel.value = ""; styleSel.value = ""; apply(); }
+    if (card.classList.contains("off")) { kind = ""; zoneSel.value = styleSel.value = search.value = ""; apply(); }
     open(card);
   }
   window.addEventListener("hashchange", fromHash);

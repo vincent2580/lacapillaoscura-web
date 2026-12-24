@@ -13,11 +13,13 @@
       {% for k in kinds_count %}<button type="button" class="chip" data-k="{{ k.id }}" aria-pressed="false"><i class="pin pin-{{ k.id }}" aria-hidden="true"></i>{{ k.label }} <span class="n">{{ k.n }}</span></button>{% endfor %}
     </div>
     <div class="tp-sel">
+      <label class="tp-q"><span>Buscar</span><input type="search" data-tp-q placeholder="Nombre, calle, barrio o grupo" autocomplete="off" enterkeyhint="search"></label>
       <label><span>Zona</span><select data-tp-zone><option value="">Todo Madrid</option>{% for z in zones %}<option>{{ z }}</option>{% endfor %}</select></label>
       <label><span>Estilo</span><select data-tp-style><option value="">Todos</option>{% for g in genres if g.id in styles_used %}<option value="{{ g.id }}">{{ g.label }}</option>{% endfor %}</select></label>
     </div>
     <p class="acts"><button type="button" class="btn" data-tp-any>Sorpréndeme</button><button type="button" class="btn ghost" data-map-open hidden>Ver en el mapa</button></p>
     <p class="tp-c" aria-live="polite" data-tp-status>{{ n_templos }} templos</p>
+    <p data-tp-none hidden>¿Falta un templo que conoces? <a href="mailto:{{ email }}?subject=Falta%20un%20templo">Escríbenos</a> y lo añadimos.</p>
   </div>
   <section class="mapbox" aria-labelledby="h-map">
     <h2 id="h-map" class="sr">El mapa</h2>
@@ -27,8 +29,11 @@
     <ul class="map-leg" data-map-leg hidden aria-label="Leyenda del mapa">{% for k in kinds_count %}<li><i class="pin pin-{{ k.id }}" aria-hidden="true"></i>{{ k.label }}</li>{% endfor %}<li><i class="pin pin-ap" aria-hidden="true"></i>Ubicación aproximada</li></ul>
   </section>
 
+  {% for g in tp_groups %}
+  <section class="tp-g{% if g.cut %} cut{% endif %}" data-g="{{ g.id }}" aria-labelledby="g-{{ g.id }}">
+  <div class="sec-h"><h2 id="g-{{ g.id }}"><i class="pin pin-{{ g.id }}" aria-hidden="true"></i>{{ g.label }}</h2><span class="tp-gn" data-g-n>{{ g.n }}</span></div>
   <ul class="tp-grid">
-    {% for p in templos %}
+    {% for p in g.places %}
     <li class="card tp" id="{{ p.id }}" data-kind="{{ p.kind }}"{% if p.status == 'cerrado' %} data-cerrado{% endif %}>
       <p class="tp-k"><span class="kind kind-{{ p.kind }}">{{ p.kind_label }}</span>{% if p.status == 'cierra' %} {{ m.stamp('Cierra', 'st-s') }}{% elif p.status == 'cerrado' %} {{ m.stamp('Cerrado', 'st-s') }}{% endif %}</p>
       <details data-zone="{{ p.zone }}" data-styles="{{ p.style_ids|join(' ') }}">
@@ -45,6 +50,9 @@
     </li>
     {% endfor %}
   </ul>
+  {% if g.cut %}<p class="acts tp-more"><button type="button" class="btn ghost" data-g-more>{{ g.more }}</button></p>{% endif %}
+  </section>
+  {% endfor %}
   <section class="card gm" id="en-tu-mapa" aria-labelledby="h-gm">
     <h2 id="h-gm" class="card-t">Guarda los Templos LCO en tu Google Maps</h2>
     {% if mymaps_url %}

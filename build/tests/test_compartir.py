@@ -104,6 +104,25 @@ def test_templos_are_a_list_with_filters_before_the_map(tmp_path):
     assert page.index("data-tp-any") < page.index('id="map"') < page.index('class="tp-grid"')
 
 
+def test_templos_are_grouped_by_kind_with_the_next_misa_first(tmp_path):
+    out = _build(tmp_path)
+    page = _page(out, "templos/index.html")
+    groups = re.findall(r'<section class="tp-g( cut)?" data-g="(\w+)".*?data-g-n>(\d+)</span>(.*?)</section>', page, re.S)
+    chips = re.findall(r'data-k="(\w+)" aria-pressed="false">.*?<span class="n">(\d+)</span>', page)
+    assert [(k, n) for _, k, n, _ in groups] == chips
+    for cut, kind, n, body in groups:
+        cards = re.findall(r'<li class="card tp" id="p-[^"]+" data-kind="(\w+)".*?</li>\s*(?=<li class="card tp"|</ul>)', body, re.S)
+        assert cards == [kind] * int(n)
+        # a button only when it opens three or more
+        assert bool(cut) == ("data-g-more" in body) == (int(n) > 8)
+        soon = ["Próxima misa" in c for c in body.split('<li class="card tp"')[1:]]
+        assert soon == sorted(soon, reverse=True), kind
+    assert f">Ver las {dict(chips)['sala']} salas</button>" in page
+    css = _page(out, "assets/site.css") if (out / "assets/site.css").exists() else next(out.rglob("site*.css")).read_text(encoding="utf-8")
+    import build
+    assert f"nth-child(n+{build.TEMPLOS_FIRST + 1})" in css
+
+
 def test_a_closed_templo_is_marked_so_the_surprise_button_skips_it(tmp_path):
     site = base_site()
     site["templos"][0]["status"] = "cerrado"
