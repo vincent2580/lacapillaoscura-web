@@ -53,3 +53,15 @@ def test_kml_colour_of_ropa():
     assert mx.KIND_META["ropa"] == ("Tienda de ropa", "Tiendas de ropa", "#D46FA6")
     assert mx.kml_color("#D46FA6").lower() == "ffa66fd4"  # KML is aabbggrr
     assert mx.KIND_META["tienda"][0] == "Tienda de discos"
+
+
+def test_a_place_outside_the_city_carries_its_town_in_the_map_links_and_the_csv():
+    t = {"id": "p-venom", "name": "Sala Venom", "kind": "sala", "area": "Coslada", "address": "C/ Uruguay 12",
+         "approx": False, "lat": 40.42412, "lon": -3.5488}
+    assert mx.query_text(t) == "Sala Venom, C/ Uruguay 12, Coslada, Madrid"
+    assert mx.query_text({**t, "area": "Coslada (centro)"}) == "Sala Venom, C/ Uruguay 12, Coslada, Madrid"
+    assert mx.query_text({**t, "approx": True}) == "Sala Venom, Coslada, Madrid"
+    assert mx.query_text({**t, "area": "Malasaña"}) == "Sala Venom, C/ Uruguay 12, Madrid"
+    assert "Coslada" in mx.google_url(t) and "Coslada" in mx.apple_url(t)
+    row = next(csv.DictReader(io.StringIO(mx.csv_text([t], lambda _: []))))
+    assert row["address"] == "C/ Uruguay 12, Coslada, Madrid"
