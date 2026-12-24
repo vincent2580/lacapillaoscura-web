@@ -5,8 +5,17 @@
 <link rel="alternate" type="text/html" href="https://lacapillaoscura.es/hoja/"/>
 <link rel="self" type="application/atom+xml" href="https://lacapillaoscura.es/hoja/feed.xml"/>
 <id>https://lacapillaoscura.es/hoja/</id>
-<updated>2026-12-23T20:30:00+01:00</updated>
+<updated>2026-12-24T12:30:00+01:00</updated>
 <author><name>La Capilla Oscura</name></author>
+<entry>
+<title>Feliz Navidad oscura</title>
+<link rel="alternate" type="text/html" href="https://lacapillaoscura.es/hoja/feliz-navidad-oscura/"/>
+<id>https://lacapillaoscura.es/hoja/feliz-navidad-oscura/</id>
+<published>2026-12-24T12:30:00+01:00</published>
+<updated>2026-12-24T12:30:00+01:00</updated>
+<category term="Desde la capilla"/>
+<summary>Hoy la capilla descansa. Mañana, 25, ya hay misa.</summary>
+</entry>
 <entry>
 <title>Lo que suena: salió el viernes 18</title>
 <link rel="alternate" type="text/html" href="https://lacapillaoscura.es/hoja/lo-que-suena-18-dic/"/>
