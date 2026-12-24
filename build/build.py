@@ -80,6 +80,7 @@ AVISAME_SUBJECT = "Avísame · Edición 001"
 PLACEHOLDER = "[tu texto"
 NOINDEX = {"/aviso-legal/", "/privacidad/"}  # robots noindex pages: never in sitemap.xml
 TICKET_ROWS = 4  # plans printed on the ticket of Inicio ("Y N más" under them)
+NIGHT_ENDS = "06:00"  # a plan at 01:00 belongs to the night before: the parties of New Year's Eve are dated 1 January
 SURPRISE_DAYS = 14  # «Sorpréndeme» (Inicio) draws from the plans of the next two weeks
 TEMPLOS_FIRST = 6  # places of a kind on view in Templos before «Ver las 23 salas» (site.css: .tp-g.cut)
 
@@ -213,6 +214,25 @@ def when_text(e):
     if de and de != d:
         return f"del {d.day} {MONTHS[d.month - 1]} al {de.day} {MONTHS[de.month - 1]}"
     return short_date(d) + (f", {e['time']}" if e.get("time") else "")
+
+
+def small_hours(e):
+    return "" < (e.get("time") or "") < NIGHT_ENDS
+
+
+def ticket_of(weeks, today, now):
+    """The ticket of Inicio: the plans of today, or of the next day that has any. What starts in the small hours goes with
+    the night before, unless that night is already this one (at 00:20, the plan of 01:00 is still today's)."""
+    days = {}
+    for r in (r for w in weeks for d in w["days"] for r in d["rows"] if not d["past"]):
+        d = d_(r["date"])
+        late = small_hours(r) and not (d == today and r["time"] > now)
+        days.setdefault(d - dt.timedelta(days=1) if late else max(d, today), []).append({**r, "late": late})
+    day = min((d for d in days if d >= today), default=None)
+    if not day:
+        return None
+    return {"today": day == today, "rows": sorted(days[day], key=lambda r: r["late"]),  # sort is stable: by time as they came
+            "label": f"{pb.DAYS_LOWER[day.weekday()]} {day.day} de {MONTHS_LONG[day.month - 1]}"}
 
 
 def share_bits(e, site):
@@ -493,8 +513,11 @@ def main():
     lis = listening(feed_escucha, today)
 
     # Templos + upcoming public events per templo (matched by venue name)
+    now = "12:00" if a.today else dt.datetime.now().strftime("%H:%M")
+    # what is still to come: the 01:00 party of today was last night
+    ahead = [e for e in ag["upcoming"] if not (d_(e["date"]) == today and small_hours(e) and e["time"] <= now)]
     upcoming_by_place, matched = {}, 0
-    for n, e in enumerate(ag["upcoming"]):  # n = its place in the agenda's order
+    for n, e in enumerate(ahead):  # n = its place in the agenda's order
         pid = place_of_venue(e.get("venue"), feed_templos)
         if pid:
             matched += 1
@@ -535,18 +558,12 @@ def main():
     for r in cur["allweek"]:
         if r["pick"] and not (r["date_end"] and d_(r["date_end"]) < today):
             picks.append({**r, "day": "toda la semana", "past": False})
-    # the ticket of Inicio: today's plans, or the next day that has any
-    days_ahead = [d for w in ag["weeks"] for d in w["days"] if d["date"] >= today.isoformat() and d["rows"]]
-    ticket = days_ahead[0] if days_ahead else None
-    if ticket:
-        td = d_(ticket["date"])
-        ticket = {"today": td == today, "rows": ticket["rows"],
-                  "label": f"{pb.DAYS_LOWER[td.weekday()]} {td.day} de {MONTHS_LONG[td.month - 1]}"}
-    summons = summons_plans(ag["upcoming"], today)
+    ticket = ticket_of(ag["weeks"], today, now)
+    summons = summons_plans(ahead, today)
     last = (today + dt.timedelta(days=SURPRISE_DAYS)).isoformat()
     surprise = json.dumps([{"i": e["id"], "t": e["title"], "v": e.get("venue") or "", "w": when_text(e),
                             "p": e.get("price") or ""}
-                           for e in ag["upcoming"] if today.isoformat() <= e["date"] <= last],
+                           for e in ahead if today.isoformat() <= e["date"] <= last],
                           ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
     # «Mis misas de <año>»: December and January talk about the year that ends, the rest of the year about this one
     recap_year = (today - dt.timedelta(days=31)).year

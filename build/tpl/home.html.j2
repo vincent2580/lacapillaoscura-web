@@ -23,7 +23,7 @@
       <h2 id="h-tk" class="tk-h">{{ 'Hoy hay misa' if ticket.today else 'Hoy no hay misa' }}</h2>
       <p class="tk-d">{{ 'La próxima, el ' if not ticket.today }}{{ ticket.label }}</p>
       <ul class="tk-l">
-        {% for r in ticket.rows[:ticket_rows] %}<li><a href="/agenda/#e-{{ r.id }}"><b>{{ r.title }}</b><span>{{ r.venue }}{% if r.time %}, {{ r.time }}{% endif %}{% if r.price_known %} · {{ r.price }}{% endif %}</span></a></li>
+        {% for r in ticket.rows[:ticket_rows] %}<li><a href="/agenda/#e-{{ r.id }}"><b>{{ r.title }}</b><span>{{ r.venue }}{% if r.time %}, {{ r.time }}{% if r.late %} (madrugada){% endif %}{% endif %}{% if r.price_known %} · {{ r.price }}{% endif %}</span></a></li>
         {% endfor %}
       </ul>
       {% if ticket.rows|length > ticket_rows %}<p class="tk-m"><a href="/agenda/">Y {{ ticket.rows|length - ticket_rows }} más</a></p>{% endif %}

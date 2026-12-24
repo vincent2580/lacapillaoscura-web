@@ -6,7 +6,7 @@ import re
 
 from PIL import Image
 
-from conftest import TODAY, base_site, run_build
+from conftest import FIX, TODAY, base_site, run_build
 
 SECTIONS = ("templos", "cronicas", "lo-que-suena", "saber", "tienda", "sobre", "citacion", "mis-misas")
 
@@ -55,6 +55,40 @@ def test_ticket_prints_the_next_day_with_plans_once(tmp_path):
     assert 'class="row past"' not in week  # a ★ that already happened is no advice
     surprise = json.loads(re.search(r'id="lco-planes">(.*?)</script>', home, re.S).group(1))
     assert surprise and all(events[p["i"]]["date"] >= TODAY for p in surprise)
+
+
+def test_a_plan_in_the_small_hours_belongs_to_the_night_before(tmp_path):
+    """New Year's Eve: the parties are dated 1 January, 01:00, and they are what is on tonight."""
+    feed = json.loads((FIX / "agenda.json").read_text(encoding="utf-8"))
+    party = {**next(e for e in feed["events"] if not e.get("date_end")), "id": "e-fiesta", "title": "Fiesta de madrugada",
+             "date": "2026-12-02", "time": "01:00", "pick": False}
+    feed["events"].append(party)
+    agenda = tmp_path / "agenda-fiesta.json"
+    agenda.write_text(json.dumps(feed, ensure_ascii=False), encoding="utf-8")
+    shown = {}
+    for day in ("2026-12-01", "2026-12-02"):
+        r, out = run_build(tmp_path, base_site(), out_name=day, agenda=agenda, extra=("--today", day))
+        assert r.returncode == 0, r.stderr
+        home = _page(out, "index.html")
+        shown[day] = home[home.index('class="tk"'):home.index("</section>", home.index('class="tk"'))]
+        plans = json.loads(re.search(r'id="lco-planes">(.*?)</script>', home, re.S).group(1))
+        assert ("e-fiesta" in [p["i"] for p in plans]) == (day == "2026-12-01")
+    assert "Hoy hay misa" in shown["2026-12-01"] and "martes 1 de diciembre" in shown["2026-12-01"]
+    assert "Fiesta de madrugada" in shown["2026-12-01"] and "01:00 (madrugada)" in shown["2026-12-01"]
+    assert "Fiesta de madrugada" not in shown["2026-12-02"]
+
+
+def test_at_twenty_past_midnight_the_party_of_one_is_still_to_come():
+    import datetime as dt
+
+    import build
+    weeks = [{"days": [{"past": False, "rows": [{"id": "a", "date": "2026-12-25", "time": "01:00"},
+                                                {"id": "b", "date": "2026-12-25", "time": "20:30"}]},
+                       {"past": False, "rows": [{"id": "c", "date": "2026-12-26", "time": "00:30"}]}]}]
+    ids = lambda now: [(r["id"], r["late"]) for r in build.ticket_of(weeks, dt.date(2026, 12, 25), now)["rows"]]
+    assert ids("00:20") == [("a", False), ("b", False), ("c", True)]
+    assert ids("12:00") == [("b", False), ("c", True)]
+    assert build.ticket_of([], dt.date(2026, 12, 25), "12:00") is None
 
 
 def test_summons_offers_every_plan_ahead(tmp_path):
