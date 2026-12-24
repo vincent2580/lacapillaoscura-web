@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//La Capilla Oscura//Horario de misas//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Boviván + Los Recortables
+X-WR-TIMEZONE:Europe/Madrid
+BEGIN:VTIMEZONE
+TZID:Europe/Madrid
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:e-20270116-bovivan-los-recortables@lacapillaoscura.es
+DTSTAMP:20261224T000000Z
+DTSTART;TZID=Europe/Madrid:20270116T210000
+DTEND;TZID=Europe/Madrid:20270117T000000
+SUMMARY:Boviván + Los Recortables
+LOCATION:Sala Rockville\, Av. Brasil 3 / C/ Orense 32
+DESCRIPTION:MISA · Conciertos · Rock y punk\nPrecio orientativo: 10 € a
+ nticipada (compra en la web oficial)\nEntradas: https://rockville.es/boviv
+ an-los-recortables/\nHorario de misas · La Capilla Oscura · https://laca
+ pillaoscura.es/
+URL:https://rockville.es/bovivan-los-recortables/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

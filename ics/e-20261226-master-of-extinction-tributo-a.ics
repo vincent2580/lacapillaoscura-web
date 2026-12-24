@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//La Capilla Oscura//Horario de misas//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Master of Extinction · tributo a Metallica y Megadeth
+X-WR-TIMEZONE:Europe/Madrid
+BEGIN:VTIMEZONE
+TZID:Europe/Madrid
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:e-20261226-master-of-extinction-tributo-a@lacapillaoscura.es
+DTSTAMP:20261224T000000Z
+DTSTART;TZID=Europe/Madrid:20261226T213000
+DTEND;TZID=Europe/Madrid:20261227T003000
+SUMMARY:Master of Extinction · tributo a Metallica y Megadeth
+LOCATION:Honky Tonk\, C/ Covarrubias 24
+DESCRIPTION:MISA · Conciertos · Metal y heavy\nPrecio orientativo: 13\,20
+  € · 15 € taquilla (compra en la web oficial)\nEntradas: https://club
+ honky.com/\nHorario de misas · La Capilla Oscura · https://lacapillaoscu
+ ra.es/
+URL:https://clubhonky.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

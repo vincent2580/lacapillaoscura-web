@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//La Capilla Oscura//Horario de misas//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Nochevieja · Pastos Gansos
+X-WR-TIMEZONE:Europe/Madrid
+BEGIN:VTIMEZONE
+TZID:Europe/Madrid
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:e-20270101-nochevieja-pastos-gansos@lacapillaoscura.es
+DTSTAMP:20261224T000000Z
+DTSTART;TZID=Europe/Madrid:20270101T003000
+DTEND;TZID=Europe/Madrid:20270101T033000
+SUMMARY:Nochevieja · Pastos Gansos
+LOCATION:Honky Tonk\, C/ Covarrubias 24
+DESCRIPTION:VIGILIA · Fiestas · Fuera del altar (jazz\, folk\, otros)\nPr
+ ecio orientativo: 20 € con copa (compra en la web oficial)\nEntradas: ht
+ tps://clubhonky.com/programacion/pastos-gansos-202612/\nHorario de misas 
+ · La Capilla Oscura · https://lacapillaoscura.es/
+URL:https://clubhonky.com/programacion/pastos-gansos-202612/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

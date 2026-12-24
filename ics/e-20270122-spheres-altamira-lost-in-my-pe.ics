@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//La Capilla Oscura//Horario de misas//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Spheres + Altamira + Lost in my Perception
+X-WR-TIMEZONE:Europe/Madrid
+BEGIN:VTIMEZONE
+TZID:Europe/Madrid
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:e-20270122-spheres-altamira-lost-in-my-pe@lacapillaoscura.es
+DTSTAMP:20261224T000000Z
+DTSTART;TZID=Europe/Madrid:20270122T210000
+DTEND;TZID=Europe/Madrid:20270123T000000
+SUMMARY:Spheres + Altamira + Lost in my Perception
+LOCATION:Revi Space
+DESCRIPTION:MISA · Conciertos · Metal y heavy\nPrecio orientativo: sin co
+ nfirmar (compra en la web oficial)\nEntradas: https://conciertos.revi.live
+ /\nHorario de misas · La Capilla Oscura · https://lacapillaoscura.es/
+URL:https://conciertos.revi.live/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

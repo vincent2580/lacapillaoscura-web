@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//La Capilla Oscura//Horario de misas//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Golpe Kritiko + Taktel + Gard Life
+X-WR-TIMEZONE:Europe/Madrid
+BEGIN:VTIMEZONE
+TZID:Europe/Madrid
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:e-20261226-golpe-kritiko-taktel-gard-life@lacapillaoscura.es
+DTSTAMP:20261224T000000Z
+DTSTART;TZID=Europe/Madrid:20261226T200000
+DTEND;TZID=Europe/Madrid:20261226T230000
+SUMMARY:Golpe Kritiko + Taktel + Gard Life
+LOCATION:Sala La Trinchera\, C/ Josefa Díaz 4
+DESCRIPTION:MISA · Conciertos · Rock y punk\nPrecio orientativo: Taquilla
+  (compra en la web oficial)\nEntradas: https://primeralineavkbar.com/index
+ .php/2026/12/02/sabado-26-de-diciembre-krdiakos-taktel-gard-life/\nHorario
+  de misas · La Capilla Oscura · https://lacapillaoscura.es/
+URL:https://primeralineavkbar.com/index.php/2026/12/02/sabado-26-de-diciemb
+ re-krdiakos-taktel-gard-life/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//La Capilla Oscura//Horario de misas//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Dynamite Shakers + Kinki Boys
+X-WR-TIMEZONE:Europe/Madrid
+BEGIN:VTIMEZONE
+TZID:Europe/Madrid
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:e-20270119-dynamite-shakers-kinki-boys@lacapillaoscura.es
+DTSTAMP:20261224T000000Z
+DTSTART;TZID=Europe/Madrid:20270119T200000
+DTEND;TZID=Europe/Madrid:20270119T230000
+SUMMARY:Dynamite Shakers + Kinki Boys
+LOCATION:Sala El Sol\, C/ Jardines 3
+DESCRIPTION:MISA · Conciertos · Rock y punk\nPrecio orientativo: 22 € +
+  gastos · 27 € taquilla (compra en la web oficial)\nEntradas: https://s
+ alaelsol.com/eventos/dynamite-shakers/\nHorario de misas · La Capilla Osc
+ ura · https://lacapillaoscura.es/
+URL:https://salaelsol.com/eventos/dynamite-shakers/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

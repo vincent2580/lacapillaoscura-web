@@ -33,6 +33,18 @@
 </Style>
 <Folder>
 <name>Salas</name>
+<Placemark id="p-cafe-central-ateneo">
+<name>Café Central Ateneo</name>
+<description>Sala · Fuera del altar (jazz, folk, otros)
+C/ del Prado 21 · Barrio de las Letras · Madrid
+El Café Central de 1982, que ahora vive dentro del Ateneo. Jazz a las 20:00 y a las 22:00
+https://cafecentralmadrid.com/
+https://www.instagram.com/cafecentralmadrid/
+Más en lacapillaoscura.es/templos/#p-cafe-central-ateneo</description>
+<styleUrl>#lco-sala</styleUrl>
+<ExtendedData><Data name="Tipo"><value>Sala</value></Data><Data name="Ubicación"><value>exacta</value></Data><Data name="Ficha LCO"><value>https://lacapillaoscura.es/templos/#p-cafe-central-ateneo</value></Data></ExtendedData>
+<Point><coordinates>-3.69823,40.41509,0</coordinates></Point>
+</Placemark>
 <Placemark id="p-cafe-la-palma">
 <name>Café La Palma</name>
 <description>Sala · Oscuro (goth · darkwave · EBM · post-punk), Fuera del altar (jazz, folk, otros)
@@ -128,6 +140,18 @@ Más en lacapillaoscura.es/templos/#p-sala-el-sol</description>
 <ExtendedData><Data name="Tipo"><value>Sala</value></Data><Data name="Ubicación"><value>exacta</value></Data><Data name="Ficha LCO"><value>https://lacapillaoscura.es/templos/#p-sala-el-sol</value></Data></ExtendedData>
 <Point><coordinates>-3.70152,40.41898,0</coordinates></Point>
 </Placemark>
+<Placemark id="p-sala-la-trinchera">
+<name>Sala La Trinchera</name>
+<description>Sala · Rock y punk, Metal y heavy
+C/ Josefa Díaz 4 · Puente de Vallecas · Madrid
+Punk y hardcore en los bajos del antiguo Mercado de Numancia, con sesión vermú algunos domingos a las 12:00
+https://primeralineavkbar.com/index.php/trinchera/
+https://www.instagram.com/salalatrinchera/
+Más en lacapillaoscura.es/templos/#p-sala-la-trinchera</description>
+<styleUrl>#lco-sala</styleUrl>
+<ExtendedData><Data name="Tipo"><value>Sala</value></Data><Data name="Ubicación"><value>exacta</value></Data><Data name="Ficha LCO"><value>https://lacapillaoscura.es/templos/#p-sala-la-trinchera</value></Data></ExtendedData>
+<Point><coordinates>-3.65793,40.39338,0</coordinates></Point>
+</Placemark>
 <Placemark id="p-sala-mon-live">
 <name>Sala Mon Live</name>
 <description>Sala · Rock y punk
@@ -185,6 +209,17 @@ Más en lacapillaoscura.es/templos/#p-sala-silikona</description>
 <ExtendedData><Data name="Tipo"><value>Sala</value></Data><Data name="Ubicación"><value>exacta</value></Data><Data name="Ficha LCO"><value>https://lacapillaoscura.es/templos/#p-sala-silikona</value></Data></ExtendedData>
 <Point><coordinates>-3.65226,40.40588,0</coordinates></Point>
 </Placemark>
+<Placemark id="p-sala-venom">
+<name>Sala Venom</name>
+<description>Sala · Metal y heavy, Rock y punk
+C/ Uruguay 12 · Coslada · Madrid
+Sala de heavy y metal de Coslada
+https://ticketandroll.com/local/sala-venom-coslada
+Más en lacapillaoscura.es/templos/#p-sala-venom</description>
+<styleUrl>#lco-sala</styleUrl>
+<ExtendedData><Data name="Tipo"><value>Sala</value></Data><Data name="Ubicación"><value>exacta</value></Data><Data name="Ficha LCO"><value>https://lacapillaoscura.es/templos/#p-sala-venom</value></Data></ExtendedData>
+<Point><coordinates>-3.54880,40.42412,0</coordinates></Point>
+</Placemark>
 <Placemark id="p-sala-villanos">
 <name>Sala Villanos (ex-Caracol)</name>
 <description>Sala · Rock y punk
@@ -221,6 +256,28 @@ Más en lacapillaoscura.es/templos/#p-siroco</description>
 <ExtendedData><Data name="Tipo"><value>Sala</value></Data><Data name="Ubicación"><value>exacta</value></Data><Data name="Ficha LCO"><value>https://lacapillaoscura.es/templos/#p-siroco</value></Data></ExtendedData>
 <Point><coordinates>-3.70774,40.42692,0</coordinates></Point>
 </Placemark>
+<Placemark id="p-the-godfather-rock-club">
+<name>The Godfather Rock Club</name>
+<description>Sala · Metal y heavy, Rock y punk
+C/ Payaso Fofó 24 · Puente de Vallecas (Portazgo) · Madrid
+Hard rock y metal para unas 110 personas, en el local que fue el Jimmy Jazz
+Más en lacapillaoscura.es/templos/#p-the-godfather-rock-club</description>
+<styleUrl>#lco-sala</styleUrl>
+<ExtendedData><Data name="Tipo"><value>Sala</value></Data><Data name="Ubicación"><value>exacta</value></Data><Data name="Ficha LCO"><value>https://lacapillaoscura.es/templos/#p-the-godfather-rock-club</value></Data></ExtendedData>
+<Point><coordinates>-3.66056,40.39027,0</coordinates></Point>
+</Placemark>
+<Placemark id="p-the-rocklab">
+<name>The RockLab</name>
+<description>Sala · Metal y heavy, Rock y punk, Oscuro (goth · darkwave · EBM · post-punk)
+C/ Constantino Lobo s/n · Coslada · Madrid
+Rock y metal para unas 250 personas. En 2026 acogió una semifinal de la Wacken Metal Battle
+https://www.therocklab.es/
+https://www.instagram.com/the_rocklab_madrid/
+Más en lacapillaoscura.es/templos/#p-the-rocklab</description>
+<styleUrl>#lco-sala</styleUrl>
+<ExtendedData><Data name="Tipo"><value>Sala</value></Data><Data name="Ubicación"><value>exacta</value></Data><Data name="Ficha LCO"><value>https://lacapillaoscura.es/templos/#p-the-rocklab</value></Data></ExtendedData>
+<Point><coordinates>-3.52847,40.43597,0</coordinates></Point>
+</Placemark>
 <Placemark id="p-wagon">
 <name>Wagon</name>
 <description>Sala · Metal y heavy
@@ -247,6 +304,18 @@ Más en lacapillaoscura.es/templos/#p-wurlitzer-ballroom</description>
 </Folder>
 <Folder>
 <name>Clubs</name>
+<Placemark id="p-big-mama-ballroom">
+<name>Big Mama Ballroom</name>
+<description>Club · Fuera del altar (jazz, folk, otros)
+C/ Bernardino Obregón 3 · Embajadores · Madrid
+Swing, jazz y blues con banda en directo y pista de baile. Gumbo Jam algunos jueves a las 22:15
+https://bigmamaballroom.com/
+https://www.instagram.com/bigmamaballroom/
+Más en lacapillaoscura.es/templos/#p-big-mama-ballroom</description>
+<styleUrl>#lco-club</styleUrl>
+<ExtendedData><Data name="Tipo"><value>Club</value></Data><Data name="Ubicación"><value>exacta</value></Data><Data name="Ficha LCO"><value>https://lacapillaoscura.es/templos/#p-big-mama-ballroom</value></Data></ExtendedData>
+<Point><coordinates>-3.69973,40.40408,0</coordinates></Point>
+</Placemark>
 <Placemark id="p-cadavra-club">
 <name>Cadavra Club</name>
 <description>Club · Oscuro (goth · darkwave · EBM · post-punk)
@@ -269,6 +338,16 @@ Más en lacapillaoscura.es/templos/#p-copernico</description>
 <styleUrl>#lco-club</styleUrl>
 <ExtendedData><Data name="Tipo"><value>Club</value></Data><Data name="Ubicación"><value>exacta</value></Data><Data name="Ficha LCO"><value>https://lacapillaoscura.es/templos/#p-copernico</value></Data></ExtendedData>
 <Point><coordinates>-3.71358,40.43527,0</coordinates></Point>
+</Placemark>
+<Placemark id="p-el-perro-de-la-parte-de-atras-del-coch">
+<name>El Perro de la Parte de Atrás del Coche</name>
+<description>Club · Rock y punk, Fuera del altar (jazz, folk, otros)
+C/ de la Puebla 15 · Malasaña · Madrid
+Club con conciertos de rock, metal, post-hardcore, funk y soul
+Más en lacapillaoscura.es/templos/#p-el-perro-de-la-parte-de-atras-del-coch</description>
+<styleUrl>#lco-club</styleUrl>
+<ExtendedData><Data name="Tipo"><value>Club</value></Data><Data name="Ubicación"><value>exacta</value></Data><Data name="Ficha LCO"><value>https://lacapillaoscura.es/templos/#p-el-perro-de-la-parte-de-atras-del-coch</value></Data></ExtendedData>
+<Point><coordinates>-3.70387,40.42224,0</coordinates></Point>
 </Placemark>
 <Placemark id="p-independance-club">
 <name>Independance Club</name>
@@ -304,6 +383,17 @@ Más en lacapillaoscura.es/templos/#p-maravillas-club</description>
 <ExtendedData><Data name="Tipo"><value>Club</value></Data><Data name="Ubicación"><value>exacta</value></Data><Data name="Ficha LCO"><value>https://lacapillaoscura.es/templos/#p-maravillas-club</value></Data></ExtendedData>
 <Point><coordinates>-3.70431,40.42576,0</coordinates></Point>
 </Placemark>
+<Placemark id="p-medias-puri">
+<name>Medias Puri</name>
+<description>Club · Fuera del altar (jazz, folk, otros)
+Plaza de Tirso de Molina 1 · Centro (Tirso de Molina) · Madrid
+Se entra por la trastienda de una mercería. Dentro hay espectáculo y baile. Viernes, sábados y vísperas, 23:00–6:00
+https://mediaspuri.com/
+Más en lacapillaoscura.es/templos/#p-medias-puri</description>
+<styleUrl>#lco-club</styleUrl>
+<ExtendedData><Data name="Tipo"><value>Club</value></Data><Data name="Ubicación"><value>exacta</value></Data><Data name="Ficha LCO"><value>https://lacapillaoscura.es/templos/#p-medias-puri</value></Data></ExtendedData>
+<Point><coordinates>-3.70336,40.41234,0</coordinates></Point>
+</Placemark>
 <Placemark id="p-sala-twin-rockola">
 <name>Sala Twin / Rockola</name>
 <description>Club · Oscuro (goth · darkwave · EBM · post-punk)
@@ -315,9 +405,42 @@ Más en lacapillaoscura.es/templos/#p-sala-twin-rockola</description>
 <ExtendedData><Data name="Tipo"><value>Club</value></Data><Data name="Ubicación"><value>exacta</value></Data><Data name="Ficha LCO"><value>https://lacapillaoscura.es/templos/#p-sala-twin-rockola</value></Data></ExtendedData>
 <Point><coordinates>-3.71554,40.43327,0</coordinates></Point>
 </Placemark>
+<Placemark id="p-sala-varvi">
+<name>Sala Varvi</name>
+<description>Club · Oscuro (goth · darkwave · EBM · post-punk)
+Paseo del Pintor Rosales 30 · Argüelles · Madrid
+Acoge Shadowplay, la noche de post-punk, gothic rock, darkwave y EBM
+Más en lacapillaoscura.es/templos/#p-sala-varvi</description>
+<styleUrl>#lco-club</styleUrl>
+<ExtendedData><Data name="Tipo"><value>Club</value></Data><Data name="Ubicación"><value>exacta</value></Data><Data name="Ficha LCO"><value>https://lacapillaoscura.es/templos/#p-sala-varvi</value></Data></ExtendedData>
+<Point><coordinates>-3.71963,40.42715,0</coordinates></Point>
+</Placemark>
+<Placemark id="p-tempo-audiophile-club">
+<name>Tempo Audiophile Club</name>
+<description>Club · Fuera del altar (jazz, folk, otros)
+C/ Duque de Osuna 8 · Conde Duque · Madrid
+Vinilo para escuchar arriba y para bailar abajo: jazz, soul y funk. Abre a las 19:00
+https://tempoclub.es/
+https://www.instagram.com/tempoaudiophileclub/
+Más en lacapillaoscura.es/templos/#p-tempo-audiophile-club</description>
+<styleUrl>#lco-club</styleUrl>
+<ExtendedData><Data name="Tipo"><value>Club</value></Data><Data name="Ubicación"><value>exacta</value></Data><Data name="Ficha LCO"><value>https://lacapillaoscura.es/templos/#p-tempo-audiophile-club</value></Data></ExtendedData>
+<Point><coordinates>-3.71190,40.42530,0</coordinates></Point>
+</Placemark>
 </Folder>
 <Folder>
 <name>Bares</name>
+<Placemark id="p-algo-salvaje-rock-bar">
+<name>Algo Salvaje Rock Bar</name>
+<description>Bar · Metal y heavy, Rock y punk
+C/ Párroco Don Emilio Franco 11 · Puente de Vallecas · Madrid
+Heavy y hard rock en el local del antiguo VKaos, con DJ, terraza y algún concierto. Jueves a sábado desde las 21:00
+https://www.instagram.com/algo.salvaje.rock.bar/
+Más en lacapillaoscura.es/templos/#p-algo-salvaje-rock-bar</description>
+<styleUrl>#lco-bar</styleUrl>
+<ExtendedData><Data name="Tipo"><value>Bar</value></Data><Data name="Ubicación"><value>exacta</value></Data><Data name="Ficha LCO"><value>https://lacapillaoscura.es/templos/#p-algo-salvaje-rock-bar</value></Data></ExtendedData>
+<Point><coordinates>-3.66605,40.39194,0</coordinates></Point>
+</Placemark>
 <Placemark id="p-barracudas-rock-bar">
 <name>Barracudas Rock Bar</name>
 <description>Bar · Rock y punk, Metal y heavy
@@ -328,6 +451,28 @@ Más en lacapillaoscura.es/templos/#p-barracudas-rock-bar</description>
 <styleUrl>#lco-bar</styleUrl>
 <ExtendedData><Data name="Tipo"><value>Bar</value></Data><Data name="Ubicación"><value>exacta</value></Data><Data name="Ficha LCO"><value>https://lacapillaoscura.es/templos/#p-barracudas-rock-bar</value></Data></ExtendedData>
 <Point><coordinates>-3.66237,40.43669,0</coordinates></Point>
+</Placemark>
+<Placemark id="p-bastard-heavy-rock-pub">
+<name>Bastard Heavy Rock Pub</name>
+<description>Bar · Metal y heavy, Rock y punk
+C/ Andrés Mellado 33 · Argüelles · Madrid
+Heavy, thrash y hard rock en los Bajos de Argüelles. Su chupito lleva receta secreta. Viernes y sábados, 21:00–3:00
+https://www.instagram.com/bastardheavyrockbar/
+Más en lacapillaoscura.es/templos/#p-bastard-heavy-rock-pub</description>
+<styleUrl>#lco-bar</styleUrl>
+<ExtendedData><Data name="Tipo"><value>Bar</value></Data><Data name="Ubicación"><value>exacta</value></Data><Data name="Ficha LCO"><value>https://lacapillaoscura.es/templos/#p-bastard-heavy-rock-pub</value></Data></ExtendedData>
+<Point><coordinates>-3.71455,40.43378,0</coordinates></Point>
+</Placemark>
+<Placemark id="p-cabaret-satan">
+<name>Cabaret Satán</name>
+<description>Bar · Oscuro (goth · darkwave · EBM · post-punk)
+C/ Libreros 18 · Centro (Gran Vía) · Madrid
+Recupera el Cabaret Satán de 1934, que el franquismo obligó a llamar Tarzán. El cóctel secreto solo se sirve en los últimos 45 minutos. Desde las 20:00; domingos, 19:00
+https://cabaretsatan.com/
+Más en lacapillaoscura.es/templos/#p-cabaret-satan</description>
+<styleUrl>#lco-bar</styleUrl>
+<ExtendedData><Data name="Tipo"><value>Bar</value></Data><Data name="Ubicación"><value>exacta</value></Data><Data name="Ficha LCO"><value>https://lacapillaoscura.es/templos/#p-cabaret-satan</value></Data></ExtendedData>
+<Point><coordinates>-3.70632,40.42206,0</coordinates></Point>
 </Placemark>
 <Placemark id="p-cadillac-solitario">
 <name>Cadillac Solitario</name>
@@ -340,6 +485,115 @@ Más en lacapillaoscura.es/templos/#p-cadillac-solitario</description>
 <ExtendedData><Data name="Tipo"><value>Bar</value></Data><Data name="Ubicación"><value>exacta</value></Data><Data name="Ficha LCO"><value>https://lacapillaoscura.es/templos/#p-cadillac-solitario</value></Data></ExtendedData>
 <Point><coordinates>-3.69957,40.48741,0</coordinates></Point>
 </Placemark>
+<Placemark id="p-cafe-el-despertar">
+<name>Café El Despertar</name>
+<description>Bar · Fuera del altar (jazz, folk, otros)
+C/ Torrecilla del Leal 18 · Lavapiés · Madrid
+Café de jazz en directo, sobre todo los fines de semana
+https://cafeeldespertar.com/
+https://www.instagram.com/cafe_el_despertar/
+Más en lacapillaoscura.es/templos/#p-cafe-el-despertar</description>
+<styleUrl>#lco-bar</styleUrl>
+<ExtendedData><Data name="Tipo"><value>Bar</value></Data><Data name="Ubicación"><value>exacta</value></Data><Data name="Ficha LCO"><value>https://lacapillaoscura.es/templos/#p-cafe-el-despertar</value></Data></ExtendedData>
+<Point><coordinates>-3.69953,40.41082,0</coordinates></Point>
+</Placemark>
+<Placemark id="p-cathouse-rock-bar">
+<name>Cathouse Rock Bar</name>
+<description>Bar · Rock y punk, Metal y heavy
+C/ Robles 14 · Puente de Vallecas · Madrid
+Bar de rock, heavy y glam con las paredes llenas de carteles
+Más en lacapillaoscura.es/templos/#p-cathouse-rock-bar</description>
+<styleUrl>#lco-bar</styleUrl>
+<ExtendedData><Data name="Tipo"><value>Bar</value></Data><Data name="Ubicación"><value>exacta</value></Data><Data name="Ficha LCO"><value>https://lacapillaoscura.es/templos/#p-cathouse-rock-bar</value></Data></ExtendedData>
+<Point><coordinates>-3.66892,40.39621,0</coordinates></Point>
+</Placemark>
+<Placemark id="p-diplodocus-rock-bar">
+<name>Diplodocus Rock Bar</name>
+<description>Bar · Rock y punk, Metal y heavy
+C/ Manuela Malasaña 31 · Malasaña · Madrid
+Hard rock, heavy y la leche de brontosaurio, su cóctel más famoso. Viernes y sábados, 21:00–3:00
+Más en lacapillaoscura.es/templos/#p-diplodocus-rock-bar</description>
+<styleUrl>#lco-bar</styleUrl>
+<ExtendedData><Data name="Tipo"><value>Bar</value></Data><Data name="Ubicación"><value>exacta</value></Data><Data name="Ficha LCO"><value>https://lacapillaoscura.es/templos/#p-diplodocus-rock-bar</value></Data></ExtendedData>
+<Point><coordinates>-3.70504,40.42874,0</coordinates></Point>
+</Placemark>
+<Placemark id="p-el-intruso">
+<name>El Intruso</name>
+<description>Bar · Fuera del altar (jazz, folk, otros)
+C/ Augusto Figueroa 3 · Chueca · Madrid
+Jams gratis a las 23:30 varias noches por semana. La de los martes, Acid Jam, mezcla soul, funk, jazz y boogaloo
+Más en lacapillaoscura.es/templos/#p-el-intruso</description>
+<styleUrl>#lco-bar</styleUrl>
+<ExtendedData><Data name="Tipo"><value>Bar</value></Data><Data name="Ubicación"><value>exacta</value></Data><Data name="Ficha LCO"><value>https://lacapillaoscura.es/templos/#p-el-intruso</value></Data></ExtendedData>
+<Point><coordinates>-3.70018,40.42303,0</coordinates></Point>
+</Placemark>
+<Placemark id="p-el-mono-vk">
+<name>El Mono VK</name>
+<description>Bar · Metal y heavy, Rock y punk
+C/ Arroyo del Olivar 52 · Puente de Vallecas · Madrid
+Bar heavy y motero con un mural de Ozzy, Lemmy y Eddie. Vende entradas de conciertos en papel y tiene micro abierto los domingos a las 19:00
+https://www.instagram.com/elmonovk/
+Más en lacapillaoscura.es/templos/#p-el-mono-vk</description>
+<styleUrl>#lco-bar</styleUrl>
+<ExtendedData><Data name="Tipo"><value>Bar</value></Data><Data name="Ubicación"><value>exacta</value></Data><Data name="Ficha LCO"><value>https://lacapillaoscura.es/templos/#p-el-mono-vk</value></Data></ExtendedData>
+<Point><coordinates>-3.66246,40.39237,0</coordinates></Point>
+</Placemark>
+<Placemark id="p-el-penta">
+<name>El Penta</name>
+<description>Bar · Rock y punk
+C/ La Palma 4 · Malasaña · Madrid
+El Penta que nombra Nacha Pop en «Chica de ayer». Bar de la Movida con pista pequeña, todos los días desde las 22:00
+Más en lacapillaoscura.es/templos/#p-el-penta</description>
+<styleUrl>#lco-bar</styleUrl>
+<ExtendedData><Data name="Tipo"><value>Bar</value></Data><Data name="Ubicación"><value>exacta</value></Data><Data name="Ficha LCO"><value>https://lacapillaoscura.es/templos/#p-el-penta</value></Data></ExtendedData>
+<Point><coordinates>-3.70167,40.42616,0</coordinates></Point>
+</Placemark>
+<Placemark id="p-el-willy-hifi-bar">
+<name>El Willy HiFi Bar</name>
+<description>Bar · Fuera del altar (jazz, folk, otros)
+C/ Campoamor 12 · Chueca (Justicia) · Madrid
+Solo pincha vinilo, y los cócteles los diseña su DJ. Martes a domingo desde las 19:00, sin reservas
+https://www.elwilly.es/
+https://www.instagram.com/elwillyhifi/
+Más en lacapillaoscura.es/templos/#p-el-willy-hifi-bar</description>
+<styleUrl>#lco-bar</styleUrl>
+<ExtendedData><Data name="Tipo"><value>Bar</value></Data><Data name="Ubicación"><value>exacta</value></Data><Data name="Ficha LCO"><value>https://lacapillaoscura.es/templos/#p-el-willy-hifi-bar</value></Data></ExtendedData>
+<Point><coordinates>-3.69565,40.42606,0</coordinates></Point>
+</Placemark>
+<Placemark id="p-entre-darts-rock">
+<name>Entre Darts Rock</name>
+<description>Bar · Rock y punk, Metal y heavy
+Av. de Oporto 40 · Carabanchel (Opañel) · Madrid
+En la Plaza del Rock, junto al metro Oporto: dardos, futbolín y conciertos de bandas pequeñas
+https://www.instagram.com/entredartsrock/
+Más en lacapillaoscura.es/templos/#p-entre-darts-rock</description>
+<styleUrl>#lco-bar</styleUrl>
+<ExtendedData><Data name="Tipo"><value>Bar</value></Data><Data name="Ubicación"><value>exacta</value></Data><Data name="Ficha LCO"><value>https://lacapillaoscura.es/templos/#p-entre-darts-rock</value></Data></ExtendedData>
+<Point><coordinates>-3.72438,40.38578,0</coordinates></Point>
+</Placemark>
+<Placemark id="p-esoterica">
+<name>Esotérica</name>
+<description>Bar · Oscuro (goth · darkwave · EBM · post-punk)
+C/ del Pez 30 · Malasaña · Madrid
+Por fuera, una tienda de objetos esotéricos. Con la contraseña se pasa a la coctelería, con más de cien objetos de espiritismo. Todos los días, 17:00–2:00
+https://esotericamadrid.com/
+https://www.instagram.com/esotericamadrid/
+Más en lacapillaoscura.es/templos/#p-esoterica</description>
+<styleUrl>#lco-bar</styleUrl>
+<ExtendedData><Data name="Tipo"><value>Bar</value></Data><Data name="Ubicación"><value>exacta</value></Data><Data name="Ficha LCO"><value>https://lacapillaoscura.es/templos/#p-esoterica</value></Data></ExtendedData>
+<Point><coordinates>-3.70601,40.42406,0</coordinates></Point>
+</Placemark>
+<Placemark id="p-fenrir-metal-madrid">
+<name>Fenrir Metal Madrid</name>
+<description>Bar · Metal y heavy
+C/ Andrés Mellado 29 · Argüelles · Madrid
+Power, folk vikingo y death melódico en los Bajos de Argüelles. Jueves a sábado, 20:00–3:00
+https://www.instagram.com/fenrir_metal_madrid/
+Más en lacapillaoscura.es/templos/#p-fenrir-metal-madrid</description>
+<styleUrl>#lco-bar</styleUrl>
+<ExtendedData><Data name="Tipo"><value>Bar</value></Data><Data name="Ubicación"><value>exacta</value></Data><Data name="Ficha LCO"><value>https://lacapillaoscura.es/templos/#p-fenrir-metal-madrid</value></Data></ExtendedData>
+<Point><coordinates>-3.71459,40.43321,0</coordinates></Point>
+</Placemark>
 <Placemark id="p-honky-tonk">
 <name>Honky Tonk</name>
 <description>Bar · Rock y punk
@@ -351,6 +605,204 @@ Más en lacapillaoscura.es/templos/#p-honky-tonk</description>
 <styleUrl>#lco-bar</styleUrl>
 <ExtendedData><Data name="Tipo"><value>Bar</value></Data><Data name="Ubicación"><value>exacta</value></Data><Data name="Ficha LCO"><value>https://lacapillaoscura.es/templos/#p-honky-tonk</value></Data></ExtendedData>
 <Point><coordinates>-3.69752,40.43024,0</coordinates></Point>
+</Placemark>
+<Placemark id="p-la-analogica-hifi">
+<name>La Analógica HIFI</name>
+<description>Bar · Rock y punk, Fuera del altar (jazz, folk, otros)
+C/ Huertas 65 · Barrio de las Letras · Madrid
+Indie, rock y shoegaze en vinilo y casete. Miércoles a sábado desde las 19:00; domingos, desde las 15:00
+https://laanalogica.com/
+https://www.instagram.com/laanalogicabar/
+Más en lacapillaoscura.es/templos/#p-la-analogica-hifi</description>
+<styleUrl>#lco-bar</styleUrl>
+<ExtendedData><Data name="Tipo"><value>Bar</value></Data><Data name="Ubicación"><value>exacta</value></Data><Data name="Ficha LCO"><value>https://lacapillaoscura.es/templos/#p-la-analogica-hifi</value></Data></ExtendedData>
+<Point><coordinates>-3.69598,40.41315,0</coordinates></Point>
+</Placemark>
+<Placemark id="p-la-coquette-blues-bar">
+<name>La Coquette Blues Bar</name>
+<description>Bar · Fuera del altar (jazz, folk, otros), Rock y punk
+C/ Hileras 14 · Centro (Ópera) · Madrid
+Blues desde 1982 en un sótano de ladrillo para unas 40 personas. Jam los domingos por la noche. Lunes cerrado
+Más en lacapillaoscura.es/templos/#p-la-coquette-blues-bar</description>
+<styleUrl>#lco-bar</styleUrl>
+<ExtendedData><Data name="Tipo"><value>Bar</value></Data><Data name="Ubicación"><value>exacta</value></Data><Data name="Ficha LCO"><value>https://lacapillaoscura.es/templos/#p-la-coquette-blues-bar</value></Data></ExtendedData>
+<Point><coordinates>-3.70759,40.41767,0</coordinates></Point>
+</Placemark>
+<Placemark id="p-la-via-lactea">
+<name>La Vía Láctea</name>
+<description>Bar · Rock y punk
+C/ Velarde 18 · Malasaña · Madrid
+Bar de la Movida en una antigua carbonería de dos plantas, abierto desde 1979. Tiene placa del Ayuntamiento desde 2021
+Más en lacapillaoscura.es/templos/#p-la-via-lactea</description>
+<styleUrl>#lco-bar</styleUrl>
+<ExtendedData><Data name="Tipo"><value>Bar</value></Data><Data name="Ubicación"><value>exacta</value></Data><Data name="Ficha LCO"><value>https://lacapillaoscura.es/templos/#p-la-via-lactea</value></Data></ExtendedData>
+<Point><coordinates>-3.70292,40.42688,0</coordinates></Point>
+</Placemark>
+<Placemark id="p-madrid-me-mata">
+<name>Madrid Me Mata</name>
+<description>Bar · Rock y punk
+Corredera Alta de San Pablo 31 · Malasaña · Madrid
+Mitad bar, mitad museo de la Movida, con objetos, fotos y carteles de la época
+Más en lacapillaoscura.es/templos/#p-madrid-me-mata</description>
+<styleUrl>#lco-bar</styleUrl>
+<ExtendedData><Data name="Tipo"><value>Bar</value></Data><Data name="Ubicación"><value>exacta</value></Data><Data name="Ficha LCO"><value>https://lacapillaoscura.es/templos/#p-madrid-me-mata</value></Data></ExtendedData>
+<Point><coordinates>-3.70181,40.42632,0</coordinates></Point>
+</Placemark>
+<Placemark id="p-madriz-madrid-rock-bar">
+<name>Madriz Madrid Rock Bar</name>
+<description>Bar · Rock y punk
+C/ Gaztambide 20 · Argüelles · Madrid
+Bar de rock veterano junto a los Bajos de Argüelles, por el lado de Gaztambide. Miércoles a sábado, 20:00–3:30
+https://www.instagram.com/madrizrockbar/
+Más en lacapillaoscura.es/templos/#p-madriz-madrid-rock-bar</description>
+<styleUrl>#lco-bar</styleUrl>
+<ExtendedData><Data name="Tipo"><value>Bar</value></Data><Data name="Ubicación"><value>exacta</value></Data><Data name="Ficha LCO"><value>https://lacapillaoscura.es/templos/#p-madriz-madrid-rock-bar</value></Data></ExtendedData>
+<Point><coordinates>-3.71547,40.43326,0</coordinates></Point>
+</Placemark>
+<Placemark id="p-medieval-abbey-mont-san">
+<name>Medieval Abbey Mont San</name>
+<description>Bar
+C/ Guareña 7 · Latina (Aluche) · Madrid
+Un bar de barrio vestido de abadía: fachada de piedra, tres vidrieras y escudos. Cañas, raciones y terraza. Lunes cerrado
+https://www.instagram.com/montsanmedieval/
+Más en lacapillaoscura.es/templos/#p-medieval-abbey-mont-san</description>
+<styleUrl>#lco-bar</styleUrl>
+<ExtendedData><Data name="Tipo"><value>Bar</value></Data><Data name="Ubicación"><value>exacta</value></Data><Data name="Ficha LCO"><value>https://lacapillaoscura.es/templos/#p-medieval-abbey-mont-san</value></Data></ExtendedData>
+<Point><coordinates>-3.76538,40.38769,0</coordinates></Point>
+</Placemark>
+<Placemark id="p-mundorum-viator">
+<name>Mundorum Viator</name>
+<description>Bar
+C/ Miguel Yuste 18 · San Blas (Suanzes) · Madrid
+Fantasía medieval y ciencia ficción: hidromiel, pociones, rol, juegos de mesa y una recreativa
+https://www.mundorumviator.com/
+https://www.instagram.com/mundorumvbar/
+Más en lacapillaoscura.es/templos/#p-mundorum-viator</description>
+<styleUrl>#lco-bar</styleUrl>
+<ExtendedData><Data name="Tipo"><value>Bar</value></Data><Data name="Ubicación"><value>exacta</value></Data><Data name="Ficha LCO"><value>https://lacapillaoscura.es/templos/#p-mundorum-viator</value></Data></ExtendedData>
+<Point><coordinates>-3.62503,40.43943,0</coordinates></Point>
+</Placemark>
+<Placemark id="p-medium-club">
+<name>Médium Club</name>
+<description>Bar · Oscuro (goth · darkwave · EBM · post-punk)
+C/ del Pez 18 · Malasaña · Madrid
+Coctelería montada como un salón espiritista victoriano, con tarot, carta astral y biblioteca de parapsicología. Todos los días, 16:00–2:00
+https://www.mediumclub.eu/
+https://www.instagram.com/mediumclubmadrid/
+Más en lacapillaoscura.es/templos/#p-medium-club</description>
+<styleUrl>#lco-bar</styleUrl>
+<ExtendedData><Data name="Tipo"><value>Bar</value></Data><Data name="Ubicación"><value>exacta</value></Data><Data name="Ficha LCO"><value>https://lacapillaoscura.es/templos/#p-medium-club</value></Data></ExtendedData>
+<Point><coordinates>-3.70535,40.42382,0</coordinates></Point>
+</Placemark>
+<Placemark id="p-primera-linea-vk-bar">
+<name>Primera Línea VK Bar</name>
+<description>Bar · Rock y punk, Metal y heavy
+C/ Josefa Díaz 4 (Mercado de Numancia) · Puente de Vallecas · Madrid
+Bar de punk y metal en el antiguo Mercado de Numancia. También lleva la sala La Trinchera
+https://primeralineavkbar.com/
+https://www.instagram.com/primeralineavkbar/
+Más en lacapillaoscura.es/templos/#p-primera-linea-vk-bar</description>
+<styleUrl>#lco-bar</styleUrl>
+<ExtendedData><Data name="Tipo"><value>Bar</value></Data><Data name="Ubicación"><value>exacta</value></Data><Data name="Ficha LCO"><value>https://lacapillaoscura.es/templos/#p-primera-linea-vk-bar</value></Data></ExtendedData>
+<Point><coordinates>-3.65793,40.39338,0</coordinates></Point>
+</Placemark>
+<Placemark id="p-rockade">
+<name>Rockade</name>
+<description>Bar · Rock y punk
+C/ Marqués de Santa Ana 11 · Malasaña · Madrid
+Recreativas y pinballs de los 70 y 80 con cerveza artesana y comida callejera. Tiene otro local en C/ Almendro 9 (La Latina)
+https://rockade.es/
+Más en lacapillaoscura.es/templos/#p-rockade</description>
+<styleUrl>#lco-bar</styleUrl>
+<ExtendedData><Data name="Tipo"><value>Bar</value></Data><Data name="Ubicación"><value>exacta</value></Data><Data name="Ficha LCO"><value>https://lacapillaoscura.es/templos/#p-rockade</value></Data></ExtendedData>
+<Point><coordinates>-3.70510,40.42435,0</coordinates></Point>
+</Placemark>
+<Placemark id="p-siniestro-cafe">
+<name>Siniestro Café</name>
+<description>Bar · Fuera del altar (jazz, folk, otros)
+C/ Conde Duque 5 · Conde Duque · Madrid
+Café de especialidad con fotolibros, noches de jazz y DJ. Se llama así por el bar gótico que hubo antes en el local. Lunes cerrado
+https://www.instagram.com/siniestromadrid/
+Más en lacapillaoscura.es/templos/#p-siniestro-cafe</description>
+<styleUrl>#lco-bar</styleUrl>
+<ExtendedData><Data name="Tipo"><value>Bar</value></Data><Data name="Ubicación"><value>exacta</value></Data><Data name="Ficha LCO"><value>https://lacapillaoscura.es/templos/#p-siniestro-cafe</value></Data></ExtendedData>
+<Point><coordinates>-3.71144,40.42613,0</coordinates></Point>
+</Placemark>
+<Placemark id="p-taberna-la-dulce-harleey">
+<name>Taberna La Dulce Harleey</name>
+<description>Bar · Rock y punk
+C/ Andrés Saborit 14B · Alcalá de Henares · Madrid
+Rock sureño y country, con conciertos los domingos a mediodía. Jueves y viernes desde las 17:00; sábados y domingos, desde las 12:00
+https://ladulceharleey.com/
+https://www.instagram.com/tabernadulceharleey/
+Más en lacapillaoscura.es/templos/#p-taberna-la-dulce-harleey</description>
+<styleUrl>#lco-bar</styleUrl>
+<ExtendedData><Data name="Tipo"><value>Bar</value></Data><Data name="Ubicación"><value>exacta</value></Data><Data name="Ficha LCO"><value>https://lacapillaoscura.es/templos/#p-taberna-la-dulce-harleey</value></Data></ExtendedData>
+<Point><coordinates>-3.37297,40.48002,0</coordinates></Point>
+</Placemark>
+<Placemark id="p-the-sinner-metal-bar">
+<name>The Sinner Metal Bar</name>
+<description>Bar · Metal y heavy
+C/ Andrés Mellado 31 · Argüelles · Madrid
+Metal, futbolín y dardos en los Bajos de Argüelles. Todos los días, 20:00–3:00
+Más en lacapillaoscura.es/templos/#p-the-sinner-metal-bar</description>
+<styleUrl>#lco-bar</styleUrl>
+<ExtendedData><Data name="Tipo"><value>Bar</value></Data><Data name="Ubicación"><value>exacta</value></Data><Data name="Ficha LCO"><value>https://lacapillaoscura.es/templos/#p-the-sinner-metal-bar</value></Data></ExtendedData>
+<Point><coordinates>-3.71457,40.43356,0</coordinates></Point>
+</Placemark>
+<Placemark id="p-toni-2-piano-bar">
+<name>Toni 2 Piano Bar</name>
+<description>Bar · Fuera del altar (jazz, folk, otros)
+C/ Almirante 9 · Chueca · Madrid
+Un piano de cola y el público cantando alrededor. Viernes y sábados, 22:00–6:00; el resto de noches, 23:30–5:30
+https://toni2.es/
+https://www.instagram.com/toni2piano/
+Más en lacapillaoscura.es/templos/#p-toni-2-piano-bar</description>
+<styleUrl>#lco-bar</styleUrl>
+<ExtendedData><Data name="Tipo"><value>Bar</value></Data><Data name="Ubicación"><value>exacta</value></Data><Data name="Ficha LCO"><value>https://lacapillaoscura.es/templos/#p-toni-2-piano-bar</value></Data></ExtendedData>
+<Point><coordinates>-3.69472,40.42258,0</coordinates></Point>
+</Placemark>
+<Placemark id="p-tuareg-heavy-rock-bar">
+<name>Tuareg Heavy Rock Bar</name>
+<description>Bar · Metal y heavy, Rock y punk
+C/ Andrés Mellado 33 · Argüelles · Madrid
+Heavy en los Bajos de Argüelles desde 1987. Jueves a domingo, 21:00–3:00
+Más en lacapillaoscura.es/templos/#p-tuareg-heavy-rock-bar</description>
+<styleUrl>#lco-bar</styleUrl>
+<ExtendedData><Data name="Tipo"><value>Bar</value></Data><Data name="Ubicación"><value>exacta</value></Data><Data name="Ficha LCO"><value>https://lacapillaoscura.es/templos/#p-tuareg-heavy-rock-bar</value></Data></ExtendedData>
+<Point><coordinates>-3.71455,40.43378,0</coordinates></Point>
+</Placemark>
+<Placemark id="p-tupperware">
+<name>TupperWare</name>
+<description>Bar · Rock y punk, Fuera del altar (jazz, folk, otros)
+Corredera Alta de San Pablo 26 · Malasaña · Madrid
+Bar pequeño lleno de detalles de colores, con pop, rock e indie
+Más en lacapillaoscura.es/templos/#p-tupperware</description>
+<styleUrl>#lco-bar</styleUrl>
+<ExtendedData><Data name="Tipo"><value>Bar</value></Data><Data name="Ubicación"><value>exacta</value></Data><Data name="Ficha LCO"><value>https://lacapillaoscura.es/templos/#p-tupperware</value></Data></ExtendedData>
+<Point><coordinates>-3.70167,40.42626,0</coordinates></Point>
+</Placemark>
+<Placemark id="p-wild-thing-bar">
+<name>Wild Thing Bar</name>
+<description>Bar · Rock y punk
+C/ Martín Machío 2 · Chamartín (Prosperidad) · Madrid
+Bar de rock desde 1991, con ropa y complementos propios. Martes a sábado desde las 20:00
+https://wildthing.es/
+https://www.instagram.com/wildthingbar/
+Más en lacapillaoscura.es/templos/#p-wild-thing-bar</description>
+<styleUrl>#lco-bar</styleUrl>
+<ExtendedData><Data name="Tipo"><value>Bar</value></Data><Data name="Ubicación"><value>exacta</value></Data><Data name="Ficha LCO"><value>https://lacapillaoscura.es/templos/#p-wild-thing-bar</value></Data></ExtendedData>
+<Point><coordinates>-3.66389,40.44842,0</coordinates></Point>
+</Placemark>
+<Placemark id="p-wrong-way">
+<name>Wrong Way</name>
+<description>Bar · Rock y punk
+C/ La Palma 43 · Malasaña · Madrid
+Bar punk de la calle de la Palma, con DJ
+Más en lacapillaoscura.es/templos/#p-wrong-way</description>
+<styleUrl>#lco-bar</styleUrl>
+<ExtendedData><Data name="Tipo"><value>Bar</value></Data><Data name="Ubicación"><value>exacta</value></Data><Data name="Ficha LCO"><value>https://lacapillaoscura.es/templos/#p-wrong-way</value></Data></ExtendedData>
+<Point><coordinates>-3.70525,40.42639,0</coordinates></Point>
 </Placemark>
 </Folder>
 <Folder>
@@ -379,6 +831,18 @@ Más en lacapillaoscura.es/templos/#p-bajo-el-volcan</description>
 <ExtendedData><Data name="Tipo"><value>Tienda de discos</value></Data><Data name="Ubicación"><value>exacta</value></Data><Data name="Ficha LCO"><value>https://lacapillaoscura.es/templos/#p-bajo-el-volcan</value></Data></ExtendedData>
 <Point><coordinates>-3.70105,40.40988,0</coordinates></Point>
 </Placemark>
+<Placemark id="p-delia-records">
+<name>Delia Records</name>
+<description>Tienda de discos · Rock y punk, Fuera del altar (jazz, folk, otros)
+C/ Delicias 19 · Arganzuela (Delicias) · Madrid
+Discos y ropa de segunda mano, y sello propio de rock and roll en vinilo
+https://www.deliarecords.com/
+https://www.instagram.com/deliarecordsoficial/
+Más en lacapillaoscura.es/templos/#p-delia-records</description>
+<styleUrl>#lco-tienda</styleUrl>
+<ExtendedData><Data name="Tipo"><value>Tienda de discos</value></Data><Data name="Ubicación"><value>exacta</value></Data><Data name="Ficha LCO"><value>https://lacapillaoscura.es/templos/#p-delia-records</value></Data></ExtendedData>
+<Point><coordinates>-3.69324,40.40508,0</coordinates></Point>
+</Placemark>
 <Placemark id="p-killers-discos">
 <name>Discos Killer's</name>
 <description>Tienda de discos · Rock y punk, Metal y heavy, Fuera del altar (jazz, folk, otros)
@@ -390,6 +854,18 @@ Más en lacapillaoscura.es/templos/#p-killers-discos</description>
 <styleUrl>#lco-tienda</styleUrl>
 <ExtendedData><Data name="Tipo"><value>Tienda de discos</value></Data><Data name="Ubicación"><value>exacta</value></Data><Data name="Ficha LCO"><value>https://lacapillaoscura.es/templos/#p-killers-discos</value></Data></ExtendedData>
 <Point><coordinates>-3.70215,40.41870,0</coordinates></Point>
+</Placemark>
+<Placemark id="p-discos-la-gramola">
+<name>Discos La Gramola</name>
+<description>Tienda de discos · Rock y punk, Metal y heavy
+C/ Postigo de San Martín 4 · Centro (Callao) · Madrid
+Vinilo y CD descatalogados, grabaciones en directo y cajas de saldo de punk y metal. Lunes a sábado desde las 11:00
+https://la-gramola-discos.ueniweb.com/
+https://www.instagram.com/la.gramola.disco/
+Más en lacapillaoscura.es/templos/#p-discos-la-gramola</description>
+<styleUrl>#lco-tienda</styleUrl>
+<ExtendedData><Data name="Tipo"><value>Tienda de discos</value></Data><Data name="Ubicación"><value>exacta</value></Data><Data name="Ficha LCO"><value>https://lacapillaoscura.es/templos/#p-discos-la-gramola</value></Data></ExtendedData>
+<Point><coordinates>-3.70613,40.41906,0</coordinates></Point>
 </Placemark>
 <Placemark id="p-discos-la-metralleta-extremadura">
 <name>Discos La Metralleta (Paseo de Extremadura)</name>
@@ -403,6 +879,40 @@ Más en lacapillaoscura.es/templos/#p-discos-la-metralleta-extremadura</descript
 <ExtendedData><Data name="Tipo"><value>Tienda de discos</value></Data><Data name="Ubicación"><value>exacta</value></Data><Data name="Ficha LCO"><value>https://lacapillaoscura.es/templos/#p-discos-la-metralleta-extremadura</value></Data></ExtendedData>
 <Point><coordinates>-3.74182,40.40855,0</coordinates></Point>
 </Placemark>
+<Placemark id="p-discos-nakasha">
+<name>Discos Nakasha</name>
+<description>Tienda de discos · Rock y punk, Metal y heavy, Fuera del altar (jazz, folk, otros)
+C/ Andrés Mellado 24 · Argüelles · Madrid
+Local muy pequeño y lleno: vinilo, CD y casete, nuevo y de segunda mano, de rock, blues, heavy y jazz
+https://www.nakasha-spain.com/
+Más en lacapillaoscura.es/templos/#p-discos-nakasha</description>
+<styleUrl>#lco-tienda</styleUrl>
+<ExtendedData><Data name="Tipo"><value>Tienda de discos</value></Data><Data name="Ubicación"><value>exacta</value></Data><Data name="Ficha LCO"><value>https://lacapillaoscura.es/templos/#p-discos-nakasha</value></Data></ExtendedData>
+<Point><coordinates>-3.71438,40.43263,0</coordinates></Point>
+</Placemark>
+<Placemark id="p-el-almacen-de-discos">
+<name>El Almacén de Discos</name>
+<description>Tienda de discos · Fuera del altar (jazz, folk, otros)
+C/ Minas 13 · Malasaña (Conde Duque) · Madrid
+Vinilo de house, techno, jungle, dub y acid. Lunes a viernes, 17:00–21:00; sábados, 13:00–21:00
+https://www.discogs.com/es/seller/elalmacen/profile
+https://www.instagram.com/elalmacendediscos/
+Más en lacapillaoscura.es/templos/#p-el-almacen-de-discos</description>
+<styleUrl>#lco-tienda</styleUrl>
+<ExtendedData><Data name="Tipo"><value>Tienda de discos</value></Data><Data name="Ubicación"><value>exacta</value></Data><Data name="Ficha LCO"><value>https://lacapillaoscura.es/templos/#p-el-almacen-de-discos</value></Data></ExtendedData>
+<Point><coordinates>-3.70602,40.42487,0</coordinates></Point>
+</Placemark>
+<Placemark id="p-escridiscos">
+<name>Escridiscos</name>
+<description>Tienda de discos · Rock y punk, Metal y heavy
+C/ Navas de Tolosa 4 · Centro (Callao) · Madrid
+Abierta desde 1977: rock and roll, garage, soul, punk y metal. De aquí salió el sello Twins
+https://www.instagram.com/escridiscos/
+Más en lacapillaoscura.es/templos/#p-escridiscos</description>
+<styleUrl>#lco-tienda</styleUrl>
+<ExtendedData><Data name="Tipo"><value>Tienda de discos</value></Data><Data name="Ubicación"><value>exacta</value></Data><Data name="Ficha LCO"><value>https://lacapillaoscura.es/templos/#p-escridiscos</value></Data></ExtendedData>
+<Point><coordinates>-3.70646,40.41923,0</coordinates></Point>
+</Placemark>
 <Placemark id="p-la-metralleta">
 <name>La Metralleta</name>
 <description>Tienda de discos · Rock y punk, Metal y heavy, Fuera del altar (jazz, folk, otros)
@@ -414,6 +924,18 @@ Más en lacapillaoscura.es/templos/#p-la-metralleta</description>
 <styleUrl>#lco-tienda</styleUrl>
 <ExtendedData><Data name="Tipo"><value>Tienda de discos</value></Data><Data name="Ubicación"><value>exacta</value></Data><Data name="Ficha LCO"><value>https://lacapillaoscura.es/templos/#p-la-metralleta</value></Data></ExtendedData>
 <Point><coordinates>-3.70691,40.41839,0</coordinates></Point>
+</Placemark>
+<Placemark id="p-la-negra-shop">
+<name>La Negra Shop</name>
+<description>Tienda de discos · Rock y punk, Fuera del altar (jazz, folk, otros)
+C/ Eugenio Salazar 9 · Chamartín (Prosperidad) · Madrid
+Punk, hardcore, soul y cómic. Compra vinilos y los admite en depósito. L–V 11:00–14:00 y 17:00–20:30, S 11:00–14:00
+https://lanegrashop.es/
+https://www.instagram.com/lanegrashop/
+Más en lacapillaoscura.es/templos/#p-la-negra-shop</description>
+<styleUrl>#lco-tienda</styleUrl>
+<ExtendedData><Data name="Tipo"><value>Tienda de discos</value></Data><Data name="Ubicación"><value>exacta</value></Data><Data name="Ficha LCO"><value>https://lacapillaoscura.es/templos/#p-la-negra-shop</value></Data></ExtendedData>
+<Point><coordinates>-3.67357,40.44485,0</coordinates></Point>
 </Placemark>
 <Placemark id="p-la-rebelde-records">
 <name>La Rebelde Records</name>
@@ -427,6 +949,54 @@ Más en lacapillaoscura.es/templos/#p-la-rebelde-records</description>
 <ExtendedData><Data name="Tipo"><value>Tienda de discos</value></Data><Data name="Ubicación"><value>exacta</value></Data><Data name="Ficha LCO"><value>https://lacapillaoscura.es/templos/#p-la-rebelde-records</value></Data></ExtendedData>
 <Point><coordinates>-3.66592,40.39701,0</coordinates></Point>
 </Placemark>
+<Placemark id="p-liquidator-music">
+<name>Liquidator Music</name>
+<description>Tienda de discos · Fuera del altar (jazz, folk, otros), Rock y punk
+C/ Dos Hermanas 22 · Lavapiés · Madrid
+La tienda del sello Liquidator, de 1997: ska, rocksteady, reggae y soul, y ropa. También abre los domingos, 11:00–15:00
+https://www.liquidatormusic.com/
+https://www.instagram.com/liquidatormusic/
+Más en lacapillaoscura.es/templos/#p-liquidator-music</description>
+<styleUrl>#lco-tienda</styleUrl>
+<ExtendedData><Data name="Tipo"><value>Tienda de discos</value></Data><Data name="Ubicación"><value>exacta</value></Data><Data name="Ficha LCO"><value>https://lacapillaoscura.es/templos/#p-liquidator-music</value></Data></ExtendedData>
+<Point><coordinates>-3.70621,40.41030,0</coordinates></Point>
+</Placemark>
+<Placemark id="p-marilians-records">
+<name>Marilians Records</name>
+<description>Tienda de discos · Fuera del altar (jazz, folk, otros), Rock y punk
+C/ Noviciado 9 · Conde Duque · Madrid
+Vinilo indie y ediciones especiales, con acústicos, entrevistas y presentaciones de discos en la tienda
+https://www.marilians.com/
+https://www.instagram.com/marilians_records/
+Más en lacapillaoscura.es/templos/#p-marilians-records</description>
+<styleUrl>#lco-tienda</styleUrl>
+<ExtendedData><Data name="Tipo"><value>Tienda de discos</value></Data><Data name="Ubicación"><value>exacta</value></Data><Data name="Ficha LCO"><value>https://lacapillaoscura.es/templos/#p-marilians-records</value></Data></ExtendedData>
+<Point><coordinates>-3.70897,40.42565,0</coordinates></Point>
+</Placemark>
+<Placemark id="p-molar-discos-y-libros">
+<name>Molar Discos y Libros</name>
+<description>Tienda de discos · Fuera del altar (jazz, folk, otros), Rock y punk
+C/ de la Ruda 19 · La Latina · Madrid
+Discos, libros y cómic desde 2012, con sección de fanzines y conciertos en la planta baja
+https://www.molardiscosylibros.com/
+https://www.instagram.com/molarmucho/
+Más en lacapillaoscura.es/templos/#p-molar-discos-y-libros</description>
+<styleUrl>#lco-tienda</styleUrl>
+<ExtendedData><Data name="Tipo"><value>Tienda de discos</value></Data><Data name="Ubicación"><value>exacta</value></Data><Data name="Ficha LCO"><value>https://lacapillaoscura.es/templos/#p-molar-discos-y-libros</value></Data></ExtendedData>
+<Point><coordinates>-3.70844,40.41059,0</coordinates></Point>
+</Placemark>
+<Placemark id="p-quiosco-morrison">
+<name>Quiosco Morrison</name>
+<description>Tienda de discos · Rock y punk, Metal y heavy, Fuera del altar (jazz, folk, otros)
+C/ Alcalá 114 · Salamanca (Goya) · Madrid
+Un quiosco de prensa convertido en tienda de vinilo con café. También vende La Heavy y This Is Rock. L–S 11:00–21:00
+https://quioscomorrison.com/
+https://www.instagram.com/quioscomorrison/
+Más en lacapillaoscura.es/templos/#p-quiosco-morrison</description>
+<styleUrl>#lco-tienda</styleUrl>
+<ExtendedData><Data name="Tipo"><value>Tienda de discos</value></Data><Data name="Ubicación"><value>exacta</value></Data><Data name="Ficha LCO"><value>https://lacapillaoscura.es/templos/#p-quiosco-morrison</value></Data></ExtendedData>
+<Point><coordinates>-3.67340,40.42564,0</coordinates></Point>
+</Placemark>
 <Placemark id="p-rara-avis-store">
 <name>Rara Avis Store</name>
 <description>Tienda de discos · Oscuro (goth · darkwave · EBM · post-punk), Rock y punk
@@ -439,9 +1009,124 @@ Más en lacapillaoscura.es/templos/#p-rara-avis-store</description>
 <ExtendedData><Data name="Tipo"><value>Tienda de discos</value></Data><Data name="Ubicación"><value>exacta</value></Data><Data name="Ficha LCO"><value>https://lacapillaoscura.es/templos/#p-rara-avis-store</value></Data></ExtendedData>
 <Point><coordinates>-3.70993,40.41116,0</coordinates></Point>
 </Placemark>
+<Placemark id="p-recycled-music-center">
+<name>Recycled Music Center</name>
+<description>Tienda de discos · Fuera del altar (jazz, folk, otros)
+Corredera Baja de San Pablo 34 · Malasaña · Madrid
+Más de 20.000 discos de segunda mano de electrónica, hip hop y soul, y ropa vintage en el mismo local
+https://www.discogs.com/seller/recycledmusic.es
+Más en lacapillaoscura.es/templos/#p-recycled-music-center</description>
+<styleUrl>#lco-tienda</styleUrl>
+<ExtendedData><Data name="Tipo"><value>Tienda de discos</value></Data><Data name="Ubicación"><value>exacta</value></Data><Data name="Ficha LCO"><value>https://lacapillaoscura.es/templos/#p-recycled-music-center</value></Data></ExtendedData>
+<Point><coordinates>-3.70233,40.42372,0</coordinates></Point>
+</Placemark>
+<Placemark id="p-rotor-discos">
+<name>Rotor Discos</name>
+<description>Tienda de discos · Oscuro (goth · darkwave · EBM · post-punk), Fuera del altar (jazz, folk, otros)
+Gran Vía 40, 2.º, puerta 2 · Centro (Gran Vía) · Madrid
+Industrial, EBM, synth minimal y experimental en un piso de la Gran Vía. Tienda, distribuidora y sello
+https://www.rotordiscos.com/
+https://www.instagram.com/discosrotor/
+Más en lacapillaoscura.es/templos/#p-rotor-discos</description>
+<styleUrl>#lco-tienda</styleUrl>
+<ExtendedData><Data name="Tipo"><value>Tienda de discos</value></Data><Data name="Ubicación"><value>exacta</value></Data><Data name="Ficha LCO"><value>https://lacapillaoscura.es/templos/#p-rotor-discos</value></Data></ExtendedData>
+<Point><coordinates>-3.70502,40.42043,0</coordinates></Point>
+</Placemark>
+<Placemark id="p-satanasa">
+<name>Satanasa</name>
+<description>Tienda de discos · Rock y punk, Fuera del altar (jazz, folk, otros)
+Callejón del Mellizo 6 · La Latina (El Rastro) · Madrid
+La tienda de Munster Records en el Rastro: garage, punk, psicodelia y soul. El sello nació de un fanzine, La Herencia de los Munsters
+https://www.instagram.com/satanasadiscos/
+Más en lacapillaoscura.es/templos/#p-satanasa</description>
+<styleUrl>#lco-tienda</styleUrl>
+<ExtendedData><Data name="Tipo"><value>Tienda de discos</value></Data><Data name="Ubicación"><value>exacta</value></Data><Data name="Ficha LCO"><value>https://lacapillaoscura.es/templos/#p-satanasa</value></Data></ExtendedData>
+<Point><coordinates>-3.70889,40.40775,0</coordinates></Point>
+</Placemark>
+<Placemark id="p-sun-records">
+<name>Sun Records</name>
+<description>Tienda de discos · Metal y heavy, Rock y punk
+Plaza de Santo Domingo 8 · Centro (Santo Domingo) · Madrid
+Heavy, hard rock y AOR desde los noventa: vinilo, CD, merchandising y entradas
+https://sunrecords.es/
+Más en lacapillaoscura.es/templos/#p-sun-records</description>
+<styleUrl>#lco-tienda</styleUrl>
+<ExtendedData><Data name="Tipo"><value>Tienda de discos</value></Data><Data name="Ubicación"><value>exacta</value></Data><Data name="Ficha LCO"><value>https://lacapillaoscura.es/templos/#p-sun-records</value></Data></ExtendedData>
+<Point><coordinates>-3.70910,40.42052,0</coordinates></Point>
+</Placemark>
 </Folder>
 <Folder>
 <name>Tiendas de ropa</name>
+<Placemark id="p-acromatyx">
+<name>Acromatyx</name>
+<description>Tienda de ropa · Oscuro (goth · darkwave · EBM · post-punk), Fuera del altar (jazz, folk, otros)
+C/ Fúcar 18 · Barrio de las Letras · Madrid
+Marca propia de aire techno: abrigos, chaquetas, camisas, camisetas y bolsos
+https://www.acromatyx.com/
+https://www.instagram.com/acromatyx_official/
+Más en lacapillaoscura.es/templos/#p-acromatyx</description>
+<styleUrl>#lco-ropa</styleUrl>
+<ExtendedData><Data name="Tipo"><value>Tienda de ropa</value></Data><Data name="Ubicación"><value>exacta</value></Data><Data name="Ficha LCO"><value>https://lacapillaoscura.es/templos/#p-acromatyx</value></Data></ExtendedData>
+<Point><coordinates>-3.69570,40.41128,0</coordinates></Point>
+</Placemark>
+<Placemark id="p-aguja-del-metal">
+<name>Aguja del Metal</name>
+<description>Tienda de ropa · Metal y heavy, Rock y punk
+C/ Tomás Esteban 15 · Puente de Vallecas · Madrid
+Taller de arreglos y tienda heavy de barrio, con carteras de cuero artesanales. L–V 10:30–14:00 y 17:00–20:00, S 11:00–14:00
+https://www.instagram.com/aguja_del_metal/
+Más en lacapillaoscura.es/templos/#p-aguja-del-metal</description>
+<styleUrl>#lco-ropa</styleUrl>
+<ExtendedData><Data name="Tipo"><value>Tienda de ropa</value></Data><Data name="Ubicación"><value>exacta</value></Data><Data name="Ficha LCO"><value>https://lacapillaoscura.es/templos/#p-aguja-del-metal</value></Data></ExtendedData>
+<Point><coordinates>-3.66641,40.39178,0</coordinates></Point>
+</Placemark>
+<Placemark id="p-chopper-monster">
+<name>Chopper Monster</name>
+<description>Tienda de ropa · Rock y punk
+Corredera Alta de San Pablo 21 · Malasaña · Madrid
+Ropa rockabilly, garage y punk, con discos y libros. Todos los días, 11:30–20:30
+https://choppermonster.com/
+https://www.instagram.com/choppermonster_madrid/
+Más en lacapillaoscura.es/templos/#p-chopper-monster</description>
+<styleUrl>#lco-ropa</styleUrl>
+<ExtendedData><Data name="Tipo"><value>Tienda de ropa</value></Data><Data name="Ubicación"><value>exacta</value></Data><Data name="Ficha LCO"><value>https://lacapillaoscura.es/templos/#p-chopper-monster</value></Data></ExtendedData>
+<Point><coordinates>-3.70191,40.42580,0</coordinates></Point>
+</Placemark>
+<Placemark id="p-j-canovas">
+<name>J. Canovas</name>
+<description>Tienda de ropa · Oscuro (goth · darkwave · EBM · post-punk), Rock y punk
+C/ Fuencarral 35 · Malasaña (Fuencarral) · Madrid
+Ropa gótica, punk, rockabilly y pin-up: blusas victorianas, fajines y gargantillas
+https://www.facebook.com/canovasfuencarral/
+Más en lacapillaoscura.es/templos/#p-j-canovas</description>
+<styleUrl>#lco-ropa</styleUrl>
+<ExtendedData><Data name="Tipo"><value>Tienda de ropa</value></Data><Data name="Ubicación"><value>exacta</value></Data><Data name="Ficha LCO"><value>https://lacapillaoscura.es/templos/#p-j-canovas</value></Data></ExtendedData>
+<Point><coordinates>-3.70097,40.42238,0</coordinates></Point>
+</Placemark>
+<Placemark id="p-la-parada-del-diablo">
+<name>La Parada del Diablo</name>
+<description>Tienda de ropa · Rock y punk, Metal y heavy
+C/ Hospital 8 · Pinto · Madrid
+Ropa rock y tienda de guitarras en el mismo local, en el centro de Pinto
+https://laparadadeldiablo.com/
+https://www.instagram.com/la_parada_del_diablo_/
+Más en lacapillaoscura.es/templos/#p-la-parada-del-diablo</description>
+<styleUrl>#lco-ropa</styleUrl>
+<ExtendedData><Data name="Tipo"><value>Tienda de ropa</value></Data><Data name="Ubicación"><value>exacta</value></Data><Data name="Ficha LCO"><value>https://lacapillaoscura.es/templos/#p-la-parada-del-diablo</value></Data></ExtendedData>
+<Point><coordinates>-3.70007,40.24180,0</coordinates></Point>
+</Placemark>
+<Placemark id="p-milonga-vintage">
+<name>Milonga Vintage</name>
+<description>Tienda de ropa
+C/ Cabestreros 17 · Lavapiés · Madrid
+Ropa vintage elegida pieza a pieza, con cazadoras de cuero de los 80. L–S 11:00–20:30, D 12:00–18:00
+https://milongavintage.com/es/
+https://www.instagram.com/milonga_vintage/
+Más en lacapillaoscura.es/templos/#p-milonga-vintage</description>
+<styleUrl>#lco-ropa</styleUrl>
+<ExtendedData><Data name="Tipo"><value>Tienda de ropa</value></Data><Data name="Ubicación"><value>exacta</value></Data><Data name="Ficha LCO"><value>https://lacapillaoscura.es/templos/#p-milonga-vintage</value></Data></ExtendedData>
+<Point><coordinates>-3.70519,40.40894,0</coordinates></Point>
+</Placemark>
 <Placemark id="p-punk-rocket-madriz">
 <name>Punk Rocket Madriz</name>
 <description>Tienda de ropa · Rock y punk
@@ -469,6 +1154,64 @@ Más en lacapillaoscura.es/templos/#p-telon-de-acero</description>
 </Folder>
 <Folder>
 <name>Otros</name>
+<Placemark id="p-arcade-rebirth">
+<name>Arcade Rebirth</name>
+<description>Otro
+Av. de la Democracia 7, planta 6, local 9 · Villa de Vallecas · Madrid
+Salón recreativo escondido en la sexta planta de un edificio. De jueves a domingo, con reserva en su web
+https://arcaderebirth.com/
+https://www.instagram.com/arcaderebirth/
+Más en lacapillaoscura.es/templos/#p-arcade-rebirth</description>
+<styleUrl>#lco-otro</styleUrl>
+<ExtendedData><Data name="Tipo"><value>Otro</value></Data><Data name="Ubicación"><value>exacta</value></Data><Data name="Ficha LCO"><value>https://lacapillaoscura.es/templos/#p-arcade-rebirth</value></Data></ExtendedData>
+<Point><coordinates>-3.62507,40.38473,0</coordinates></Point>
+</Placemark>
+<Placemark id="p-arrebato-libros">
+<name>Arrebato Libros</name>
+<description>Otro
+C/ La Palma 21 · Malasaña · Madrid
+Librería de poesía, segunda mano y autoedición. Antes de ser librería fue un fanzine
+https://www.instagram.com/arrebatolibros/
+Más en lacapillaoscura.es/templos/#p-arrebato-libros</description>
+<styleUrl>#lco-otro</styleUrl>
+<ExtendedData><Data name="Tipo"><value>Otro</value></Data><Data name="Ubicación"><value>exacta</value></Data><Data name="Ficha LCO"><value>https://lacapillaoscura.es/templos/#p-arrebato-libros</value></Data></ExtendedData>
+<Point><coordinates>-3.70316,40.42619,0</coordinates></Point>
+</Placemark>
+<Placemark id="p-artistic-metropol">
+<name>Artistic Metropol</name>
+<description>Otro · Oscuro (goth · darkwave · EBM · post-punk)
+C/ Cigarreras 6 · Embajadores · Madrid
+Cine pequeño con mucho terror y cine de culto. En agosto hace la Muestra Lo + Prohibido
+https://artisticmetropol.es/
+https://www.instagram.com/art_metropol/
+Más en lacapillaoscura.es/templos/#p-artistic-metropol</description>
+<styleUrl>#lco-otro</styleUrl>
+<ExtendedData><Data name="Tipo"><value>Otro</value></Data><Data name="Ubicación"><value>exacta</value></Data><Data name="Ficha LCO"><value>https://lacapillaoscura.es/templos/#p-artistic-metropol</value></Data></ExtendedData>
+<Point><coordinates>-3.70746,40.40486,0</coordinates></Point>
+</Placemark>
+<Placemark id="p-cementerio-britanico">
+<name>Cementerio Británico</name>
+<description>Otro · Oscuro (goth · darkwave · EBM · post-punk)
+C/ Comandante Fontanes 7 · Carabanchel · Madrid
+Abierto en 1854 para enterrar a quien no era católico. Martes, jueves y sábados, 10:30–13:00, menos festivos
+https://britishcemeterymadrid.es/
+Más en lacapillaoscura.es/templos/#p-cementerio-britanico</description>
+<styleUrl>#lco-otro</styleUrl>
+<ExtendedData><Data name="Tipo"><value>Otro</value></Data><Data name="Ubicación"><value>exacta</value></Data><Data name="Ficha LCO"><value>https://lacapillaoscura.es/templos/#p-cementerio-britanico</value></Data></ExtendedData>
+<Point><coordinates>-3.72263,40.39520,0</coordinates></Point>
+</Placemark>
+<Placemark id="p-el-cisne-negro-tattoo">
+<name>El Cisne Negro Tattoo</name>
+<description>Otro
+C/ Manuela Malasaña 26 · Malasaña · Madrid
+Estudio de tatuaje con blackwork, blackout y neotribal, entre otros estilos. L–V 10:00–19:00; sábados, con cita
+https://elcisnenegrotattoo.com/
+https://www.instagram.com/elcisnenegrotattoo/
+Más en lacapillaoscura.es/templos/#p-el-cisne-negro-tattoo</description>
+<styleUrl>#lco-otro</styleUrl>
+<ExtendedData><Data name="Tipo"><value>Otro</value></Data><Data name="Ubicación"><value>exacta</value></Data><Data name="Ficha LCO"><value>https://lacapillaoscura.es/templos/#p-el-cisne-negro-tattoo</value></Data></ExtendedData>
+<Point><coordinates>-3.70525,40.42890,0</coordinates></Point>
+</Placemark>
 <Placemark id="p-el-rastro">
 <name>El Rastro</name>
 <description>Otro · Rock y punk, Fuera del altar (jazz, folk, otros)
@@ -479,6 +1222,145 @@ Más en lacapillaoscura.es/templos/#p-el-rastro</description>
 <styleUrl>#lco-otro</styleUrl>
 <ExtendedData><Data name="Tipo"><value>Otro</value></Data><Data name="Ubicación"><value>exacta</value></Data><Data name="Ficha LCO"><value>https://lacapillaoscura.es/templos/#p-el-rastro</value></Data></ExtendedData>
 <Point><coordinates>-3.70732,40.41058,0</coordinates></Point>
+</Placemark>
+<Placemark id="p-el-templo-del-arcade">
+<name>El Templo del Arcade</name>
+<description>Otro
+Camino de las Hormigueras 124, portal 4, 3.º J · Villa de Vallecas · Madrid
+Asociación con recreativas que van con monedas de 25 pesetas. Entrada gratis. L, M y D 11:00–15:00; S, también 17:00–21:00
+https://templodelarcade.com/
+https://www.instagram.com/el.templo.del.arcade/
+Más en lacapillaoscura.es/templos/#p-el-templo-del-arcade</description>
+<styleUrl>#lco-otro</styleUrl>
+<ExtendedData><Data name="Tipo"><value>Otro</value></Data><Data name="Ubicación"><value>exacta</value></Data><Data name="Ficha LCO"><value>https://lacapillaoscura.es/templos/#p-el-templo-del-arcade</value></Data></ExtendedData>
+<Point><coordinates>-3.64422,40.37362,0</coordinates></Point>
+</Placemark>
+<Placemark id="p-elastica-libreria">
+<name>Elástica Librería</name>
+<description>Otro
+C/ San Bernabé 14 · La Latina · Madrid
+Librería de fanzines y autoedición. En octubre organiza su propia feria
+https://www.instagram.com/elasticalibreria/
+Más en lacapillaoscura.es/templos/#p-elastica-libreria</description>
+<styleUrl>#lco-otro</styleUrl>
+<ExtendedData><Data name="Tipo"><value>Otro</value></Data><Data name="Ubicación"><value>exacta</value></Data><Data name="Ficha LCO"><value>https://lacapillaoscura.es/templos/#p-elastica-libreria</value></Data></ExtendedData>
+<Point><coordinates>-3.71421,40.40908,0</coordinates></Point>
+</Placemark>
+<Placemark id="p-estudio-en-escarlata">
+<name>Estudio en Escarlata</name>
+<description>Otro · Oscuro (goth · darkwave · EBM · post-punk)
+C/ Andrés Mellado 52 · Argüelles · Madrid
+Librería de terror, fantástico y novela negra. Club de lectura el último sábado de mes. L–S 10:30–14:30 y 17:00–20:30
+https://www.estudioenescarlata.com/
+Más en lacapillaoscura.es/templos/#p-estudio-en-escarlata</description>
+<styleUrl>#lco-otro</styleUrl>
+<ExtendedData><Data name="Tipo"><value>Otro</value></Data><Data name="Ubicación"><value>exacta</value></Data><Data name="Ficha LCO"><value>https://lacapillaoscura.es/templos/#p-estudio-en-escarlata</value></Data></ExtendedData>
+<Point><coordinates>-3.71423,40.43496,0</coordinates></Point>
+</Placemark>
+<Placemark id="p-la-mansion-del-terror">
+<name>La Mansión del Terror</name>
+<description>Otro · Oscuro (goth · darkwave · EBM · post-punk)
+C/ Alondra 44, local 4 · Carabanchel · Madrid
+Tienda de terror: cine en Blu-ray y VHS, cómic, libros, figuras y camisetas. M–V 10:00–14:00 y 17:30–20:30, S desde las 11:00
+https://lamansiondelterror.es/
+https://www.instagram.com/lamansiondelterror_lmt/
+Más en lacapillaoscura.es/templos/#p-la-mansion-del-terror</description>
+<styleUrl>#lco-otro</styleUrl>
+<ExtendedData><Data name="Tipo"><value>Otro</value></Data><Data name="Ubicación"><value>exacta</value></Data><Data name="Ficha LCO"><value>https://lacapillaoscura.es/templos/#p-la-mansion-del-terror</value></Data></ExtendedData>
+<Point><coordinates>-3.73827,40.38820,0</coordinates></Point>
+</Placemark>
+<Placemark id="p-libreria-la-felguera">
+<name>Librería La Felguera</name>
+<description>Otro · Oscuro (goth · darkwave · EBM · post-punk)
+C/ Laín Calvo 5 · Latina (Puerta del Ángel) · Madrid
+Librería de la editorial La Felguera: ocultismo, contracultura y fanzines, sin superventas
+https://lafelguera.net/
+https://www.instagram.com/la_felguera_editores/
+Más en lacapillaoscura.es/templos/#p-libreria-la-felguera</description>
+<styleUrl>#lco-otro</styleUrl>
+<ExtendedData><Data name="Tipo"><value>Otro</value></Data><Data name="Ubicación"><value>exacta</value></Data><Data name="Ficha LCO"><value>https://lacapillaoscura.es/templos/#p-libreria-la-felguera</value></Data></ExtendedData>
+<Point><coordinates>-3.72603,40.41332,0</coordinates></Point>
+</Placemark>
+<Placemark id="p-libreria-opar">
+<name>Librería Opar</name>
+<description>Otro · Oscuro (goth · darkwave · EBM · post-punk)
+C/ Alcalá 94, 2.º izda. · Salamanca (Goya) · Madrid
+Librería de terror, gótico y fantasía en un segundo piso, con descatalogados de Valdemar. Cierra los fines de semana
+Más en lacapillaoscura.es/templos/#p-libreria-opar</description>
+<styleUrl>#lco-otro</styleUrl>
+<ExtendedData><Data name="Tipo"><value>Otro</value></Data><Data name="Ubicación"><value>exacta</value></Data><Data name="Ficha LCO"><value>https://lacapillaoscura.es/templos/#p-libreria-opar</value></Data></ExtendedData>
+<Point><coordinates>-3.67754,40.42381,0</coordinates></Point>
+</Placemark>
+<Placemark id="p-los-bastardos-tattoo-club">
+<name>Los Bastardös Tattoo Club</name>
+<description>Otro
+C/ Santa Lucía 10 · Malasaña · Madrid
+Estudio de tatuaje de estilo libre, con semanas de flash sin cita previa
+https://bastardostatuaje.com/
+https://www.instagram.com/bastardos.tattoo/
+Más en lacapillaoscura.es/templos/#p-los-bastardos-tattoo-club</description>
+<styleUrl>#lco-otro</styleUrl>
+<ExtendedData><Data name="Tipo"><value>Otro</value></Data><Data name="Ubicación"><value>exacta</value></Data><Data name="Ficha LCO"><value>https://lacapillaoscura.es/templos/#p-los-bastardos-tattoo-club</value></Data></ExtendedData>
+<Point><coordinates>-3.70492,40.42596,0</coordinates></Point>
+</Placemark>
+<Placemark id="p-perros-de-lluvia">
+<name>Perros de Lluvia</name>
+<description>Otro · Rock y punk, Fuera del altar (jazz, folk, otros)
+C/ Sombrerería 1 · Lavapiés · Madrid
+Librería de música con nombre de disco de Tom Waits: biografías, fanzines, láminas y camisetas
+https://perrosdelluvia.com/
+https://www.instagram.com/perrosdelluvia_libreria/
+Más en lacapillaoscura.es/templos/#p-perros-de-lluvia</description>
+<styleUrl>#lco-otro</styleUrl>
+<ExtendedData><Data name="Tipo"><value>Otro</value></Data><Data name="Ubicación"><value>exacta</value></Data><Data name="Ficha LCO"><value>https://lacapillaoscura.es/templos/#p-perros-de-lluvia</value></Data></ExtendedData>
+<Point><coordinates>-3.69981,40.40756,0</coordinates></Point>
+</Placemark>
+<Placemark id="p-reliquia-tattoo-shop">
+<name>Reliquia Tattoo Shop</name>
+<description>Otro
+C/ Viriato 2 · Chamberí · Madrid
+Estudio de tatuaje con blackwork. Te asignan artista según el estilo del proyecto
+https://reliquiastudio.com/
+Más en lacapillaoscura.es/templos/#p-reliquia-tattoo-shop</description>
+<styleUrl>#lco-otro</styleUrl>
+<ExtendedData><Data name="Tipo"><value>Otro</value></Data><Data name="Ubicación"><value>exacta</value></Data><Data name="Ficha LCO"><value>https://lacapillaoscura.es/templos/#p-reliquia-tattoo-shop</value></Data></ExtendedData>
+<Point><coordinates>-3.70386,40.43590,0</coordinates></Point>
+</Placemark>
+<Placemark id="p-sanman-tattoo-parlor">
+<name>SanMan Tattoo Parlor</name>
+<description>Otro
+C/ Tribulete 8 · Lavapiés · Madrid
+Estudio de tatuaje: realismo, geometría, blackwork y dotwork. L–V 9:30–15:30; el resto, con cita
+https://www.sanmantattoo.com/
+https://www.instagram.com/sanmantattooparlor/
+Más en lacapillaoscura.es/templos/#p-sanman-tattoo-parlor</description>
+<styleUrl>#lco-otro</styleUrl>
+<ExtendedData><Data name="Tipo"><value>Otro</value></Data><Data name="Ubicación"><value>exacta</value></Data><Data name="Ficha LCO"><value>https://lacapillaoscura.es/templos/#p-sanman-tattoo-parlor</value></Data></ExtendedData>
+<Point><coordinates>-3.70217,40.40800,0</coordinates></Point>
+</Placemark>
+<Placemark id="p-true-love-tattoo">
+<name>True Love Tattoo</name>
+<description>Otro
+C/ Velarde 22 · Malasaña · Madrid
+Estudio de tatuaje tradicional y japonés, entre otros estilos. L 17:00–21:00, M–S 12:30–21:00
+https://truelovetatuajesmadrid.com/
+https://www.instagram.com/truelovetattoomadrid/
+Más en lacapillaoscura.es/templos/#p-true-love-tattoo</description>
+<styleUrl>#lco-otro</styleUrl>
+<ExtendedData><Data name="Tipo"><value>Otro</value></Data><Data name="Ubicación"><value>exacta</value></Data><Data name="Ficha LCO"><value>https://lacapillaoscura.es/templos/#p-true-love-tattoo</value></Data></ExtendedData>
+<Point><coordinates>-3.70335,40.42692,0</coordinates></Point>
+</Placemark>
+<Placemark id="p-woman-tattoo">
+<name>Woman Tattoo</name>
+<description>Otro
+C/ Concepción Jerónima 31 · Centro · Madrid
+Estudio de mujeres tatuadoras: blackwork, dotwork y puntillismo
+https://tatuajemujer.com/
+https://www.instagram.com/womantattoo_madrid/
+Más en lacapillaoscura.es/templos/#p-woman-tattoo</description>
+<styleUrl>#lco-otro</styleUrl>
+<ExtendedData><Data name="Tipo"><value>Otro</value></Data><Data name="Ubicación"><value>exacta</value></Data><Data name="Ficha LCO"><value>https://lacapillaoscura.es/templos/#p-woman-tattoo</value></Data></ExtendedData>
+<Point><coordinates>-3.70695,40.41369,0</coordinates></Point>
 </Placemark>
 </Folder>
 </Document>

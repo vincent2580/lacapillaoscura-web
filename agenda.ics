@@ -37,6 +37,20 @@ URL:https://www.madridcitytourism.com/agenda/hans-baldung-grien-museo-prado
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:e-20261225-x-mas-mixtapes-vol-1-nochebuen@lacapillaoscura.es
+DTSTAMP:20261224T000000Z
+DTSTART;TZID=Europe/Madrid:20261225T010000
+DTEND;TZID=Europe/Madrid:20261225T040000
+SUMMARY:X-Mas & Mixtapes vol. 1 · Nochebuena en el Wurli
+LOCATION:Wurlitzer Ballroom\, C/ Tres Cruces 12
+DESCRIPTION:VIGILIA · Fiestas · Rock y punk\nPrecio orientativo: Gratis (
+ compra en la web oficial)\nEntradas: https://wurlitzerballroom.com/concier
+ to/x-mas-mixtapes-2026-12-24\nHorario de misas · La Capilla Oscura · htt
+ ps://lacapillaoscura.es/
+URL:https://wurlitzerballroom.com/concierto/x-mas-mixtapes-2026-12-24
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:e-20261225-fiesta-folc-records-varonas-ca@lacapillaoscura.es
 DTSTAMP:20261224T000000Z
 DTSTART;TZID=Europe/Madrid:20261225T203000
@@ -66,6 +80,36 @@ URL:https://salaelsol.com/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:e-20261225-x-mas-mixtapes-vol-2-navidad-e@lacapillaoscura.es
+DTSTAMP:20261224T000000Z
+DTSTART;TZID=Europe/Madrid:20261225T220000
+DTEND;TZID=Europe/Madrid:20261226T010000
+SUMMARY:X-Mas & Mixtapes vol. 2 · Navidad en el Wurli
+LOCATION:Wurlitzer Ballroom\, C/ Tres Cruces 12
+DESCRIPTION:VIGILIA · Fiestas · Rock y punk\nPrecio orientativo: Gratis (
+ compra en la web oficial)\nEntradas: https://wurlitzerballroom.com/concier
+ to/x-mas-mixtapes-vol-2-2026-12-25\nHorario de misas · La Capilla Oscura 
+ · https://lacapillaoscura.es/
+URL:https://wurlitzerballroom.com/concierto/x-mas-mixtapes-vol-2-2026-12-25
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e-20261226-roots-blues-sessions-tonky-blu@lacapillaoscura.es
+DTSTAMP:20261224T000000Z
+DTSTART;TZID=Europe/Madrid:20261226T133000
+DTEND;TZID=Europe/Madrid:20261226T163000
+SUMMARY:Roots & Blues Sessions: Tonky Blues Band
+LOCATION:Centro Cívico Zigia28
+DESCRIPTION:MISA · Conciertos · Fuera del altar (jazz\, folk\, otros)\nPr
+ ecio orientativo: 8 € · 5 € socios (compra en la web oficial)\nEntrad
+ as: https://www.sociedaddebluesdemadrid.com/2026/12/18/roots-blues-session
+ s-26-diciembre/\nHorario de misas · La Capilla Oscura · https://lacapill
+ aoscura.es/
+URL:https://www.sociedaddebluesdemadrid.com/2026/12/18/roots-blues-sessions
+ -26-diciembre/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:e-20261226-tardeo-depeche-cure@lacapillaoscura.es
 DTSTAMP:20261224T000000Z
 DTSTART;TZID=Europe/Madrid:20261226T180000
@@ -79,6 +123,20 @@ DESCRIPTION:VIGILIA · Fiestas · Oscuro (goth · darkwave · EBM · post-p
  cura.es/
 URL:https://www.gotifiestas.com/eventos/depeche-mode-new-order-the-cure-ses
  ion-tardeo/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e-20261226-club-de-lectura-arcano-trece-d@lacapillaoscura.es
+DTSTAMP:20261224T000000Z
+DTSTART;TZID=Europe/Madrid:20261226T193000
+DTEND;TZID=Europe/Madrid:20261226T223000
+SUMMARY:Club de lectura: «Arcano Trece»\, de Pilar Pedraza
+LOCATION:Estudio en Escarlata\, C/ Andrés Mellado 52
+DESCRIPTION:ARTE SACRO · Cultura\nPrecio orientativo: sin confirmar (compr
+ a en la web oficial)\nMás info: https://www.estudioenescarlata.com/notici
+ as/288/\nHorario de misas · La Capilla Oscura · https://lacapillaoscura.
+ es/
+URL:https://www.estudioenescarlata.com/noticias/288/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -103,12 +161,27 @@ DTSTART;TZID=Europe/Madrid:20261226T200000
 DTEND;TZID=Europe/Madrid:20261226T230000
 SUMMARY:Fundación Francisco Frankenstein
 LOCATION:Fun House\, C/ Palafox 8
-DESCRIPTION:MISA · Conciertos · Rock y punk\nPrecio orientativo: 15 € (
- compra en la web oficial)\nEntradas: https://conciertos.club/madrid/concie
- rtos/134020-fundacion-francisco-frankenstein\nHorario de misas · La Capil
- la Oscura · https://lacapillaoscura.es/
+DESCRIPTION:MISA · Conciertos · Rock y punk\nPrecio orientativo: 15 € 
+ · 18 € taquilla (compra en la web oficial)\nEntradas: https://concierto
+ s.club/madrid/conciertos/134020-fundacion-francisco-frankenstein\nHorario 
+ de misas · La Capilla Oscura · https://lacapillaoscura.es/
 URL:https://conciertos.club/madrid/conciertos/134020-fundacion-francisco-fr
  ankenstein
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e-20261226-golpe-kritiko-taktel-gard-life@lacapillaoscura.es
+DTSTAMP:20261224T000000Z
+DTSTART;TZID=Europe/Madrid:20261226T200000
+DTEND;TZID=Europe/Madrid:20261226T230000
+SUMMARY:Golpe Kritiko + Taktel + Gard Life
+LOCATION:Sala La Trinchera\, C/ Josefa Díaz 4
+DESCRIPTION:MISA · Conciertos · Rock y punk\nPrecio orientativo: Taquilla
+  (compra en la web oficial)\nEntradas: https://primeralineavkbar.com/index
+ .php/2026/12/02/sabado-26-de-diciembre-krdiakos-taktel-gard-life/\nHorario
+  de misas · La Capilla Oscura · https://lacapillaoscura.es/
+URL:https://primeralineavkbar.com/index.php/2026/12/02/sabado-26-de-diciemb
+ re-krdiakos-taktel-gard-life/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -139,6 +212,33 @@ URL:https://salaelsol.com/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:e-20261226-fiesta-del-rock-argentino-espe@lacapillaoscura.es
+DTSTAMP:20261224T000000Z
+DTSTART;TZID=Europe/Madrid:20261226T210000
+DTEND;TZID=Europe/Madrid:20261227T000000
+SUMMARY:Fiesta del Rock Argentino · Especial fin de año
+LOCATION:Sala Clamores\, C/ Alburquerque 14
+DESCRIPTION:VIGILIA · Fiestas · Rock y punk\nPrecio orientativo: sin conf
+ irmar (compra en la web oficial)\nEntradas: https://www.salaclamores.com/\
+ nHorario de misas · La Capilla Oscura · https://lacapillaoscura.es/
+URL:https://www.salaclamores.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e-20261226-lou-marini-the-blues-brothers@lacapillaoscura.es
+DTSTAMP:20261224T000000Z
+DTSTART;TZID=Europe/Madrid:20261226T210000
+DTEND;TZID=Europe/Madrid:20261227T000000
+SUMMARY:Lou Marini (The Blues Brothers) + Red House Revival
+LOCATION:Sala Villanos\, C/ Bernardino Obregón 18
+DESCRIPTION:MISA · Conciertos · Fuera del altar (jazz\, folk\, otros)\nPr
+ ecio orientativo: 17\,60 € (compra en la web oficial)\nEntradas: https:/
+ /salavillanos.es/evento/lou-marini-red-house-revival/\nHorario de misas ·
+  La Capilla Oscura · https://lacapillaoscura.es/
+URL:https://salavillanos.es/evento/lou-marini-red-house-revival/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:e-20261226-rainbow-sheeps-polarity@lacapillaoscura.es
 DTSTAMP:20261224T000000Z
 DTSTART;TZID=Europe/Madrid:20261226T210000
@@ -151,6 +251,34 @@ DESCRIPTION:MISA · Conciertos · Metal y heavy\nPrecio orientativo: Taquil
  Oscura · https://lacapillaoscura.es/
 URL:https://wurlitzerballroom.com/concierto/rainbow-sheeps-polarity-2026-12
  -26
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e-20261226-master-of-extinction-tributo-a@lacapillaoscura.es
+DTSTAMP:20261224T000000Z
+DTSTART;TZID=Europe/Madrid:20261226T213000
+DTEND;TZID=Europe/Madrid:20261227T003000
+SUMMARY:Master of Extinction · tributo a Metallica y Megadeth
+LOCATION:Honky Tonk\, C/ Covarrubias 24
+DESCRIPTION:MISA · Conciertos · Metal y heavy\nPrecio orientativo: 13\,20
+  € · 15 € taquilla (compra en la web oficial)\nEntradas: https://club
+ honky.com/\nHorario de misas · La Capilla Oscura · https://lacapillaoscu
+ ra.es/
+URL:https://clubhonky.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e-20261226-hechizo-homenaje-a-heroes-del@lacapillaoscura.es
+DTSTAMP:20261224T000000Z
+DTSTART;TZID=Europe/Madrid:20261226T220000
+DTEND;TZID=Europe/Madrid:20261227T010000
+SUMMARY:Hechizo · homenaje a Héroes del Silencio
+LOCATION:Sala Ego (Alcalá de Henares)
+DESCRIPTION:MISA · Conciertos · Rock y punk\nPrecio orientativo: Desde 16
+  € (compra en la web oficial)\nEntradas: https://www.taquilla.com/alcala
+ -de-henares/ego-events-alcala-de-henares\nHorario de misas · La Capilla O
+ scura · https://lacapillaoscura.es/
+URL:https://www.taquilla.com/alcala-de-henares/ego-events-alcala-de-henares
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -182,6 +310,21 @@ URL:https://www.madridcitytourism.com/agenda/hans-baldung-grien-museo-prado
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:e-20261227-e-d-s-esklavos-del-sistema-fla@lacapillaoscura.es
+DTSTAMP:20261224T000000Z
+DTSTART;TZID=Europe/Madrid:20261227T120000
+DTEND;TZID=Europe/Madrid:20261227T150000
+SUMMARY:E.D.S. (Esklavos del Sistema) + Flagrvm · sesión vermú
+LOCATION:Sala La Trinchera\, C/ Josefa Díaz 4
+DESCRIPTION:MISA · Conciertos · Rock y punk\nPrecio orientativo: Taquilla
+  (compra en la web oficial)\nEntradas: https://primeralineavkbar.com/index
+ .php/2026/12/02/domingo-27-de-diciembre-e-d-s-esklavos-del-sistema-flagrvm
+ /\nHorario de misas · La Capilla Oscura · https://lacapillaoscura.es/
+URL:https://primeralineavkbar.com/index.php/2026/12/02/domingo-27-de-diciem
+ bre-e-d-s-esklavos-del-sistema-flagrvm/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:e-20261227-rock-en-familia-christmas-part@lacapillaoscura.es
 DTSTAMP:20261224T000000Z
 DTSTART;TZID=Europe/Madrid:20261227T120000
@@ -194,6 +337,20 @@ DESCRIPTION:MISA · Conciertos · Rock y punk\nPrecio orientativo: sin conf
  la Oscura · https://lacapillaoscura.es/
 URL:https://www.notikumi.com/2026/12/27/rock-en-familia-christmas-party-mad
  rid
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e-20261227-martin-tn-solo-chsx-vermu-acus@lacapillaoscura.es
+DTSTAMP:20261224T000000Z
+DTSTART;TZID=Europe/Madrid:20261227T123000
+DTEND;TZID=Europe/Madrid:20261227T153000
+SUMMARY:Martin TN Solo + CHSX · vermú acústico
+LOCATION:Fun House\, C/ Palafox 8
+DESCRIPTION:MISA · Conciertos · Rock y punk\nPrecio orientativo: 8 € ·
+  10 € taquilla (compra en la web oficial)\nEntradas: https://www.funhous
+ emusicbar.com/conciertos/martin-tn-solo-chsx/\nHorario de misas · La Capi
+ lla Oscura · https://lacapillaoscura.es/
+URL:https://www.funhousemusicbar.com/conciertos/martin-tn-solo-chsx/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -226,6 +383,19 @@ URL:https://www.mobydickclub.com/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:e-20261228-gunter-de-todo-menos-inocentes@lacapillaoscura.es
+DTSTAMP:20261224T000000Z
+DTSTART;TZID=Europe/Madrid:20261228T203000
+DTEND;TZID=Europe/Madrid:20261228T233000
+SUMMARY:Günter · De todo menos inocentes
+LOCATION:Fun House\, C/ Palafox 8
+DESCRIPTION:MISA · Conciertos\nPrecio orientativo: Gratis (compra en la we
+ b oficial)\nEntradas: https://www.funhousemusicbar.com/conciertos/gunter/\
+ nHorario de misas · La Capilla Oscura · https://lacapillaoscura.es/
+URL:https://www.funhousemusicbar.com/conciertos/gunter/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:e-20261228-perri-xmas-galerias-menospreci@lacapillaoscura.es
 DTSTAMP:20261224T000000Z
 DTSTART;TZID=Europe/Madrid:20261228T203000
@@ -250,6 +420,48 @@ DESCRIPTION:MISA · Conciertos · Rock y punk\nPrecio orientativo: 12 €
  s.club/madrid/conciertos/129222\nHorario de misas · La Capilla Oscura · 
  https://lacapillaoscura.es/
 URL:https://conciertos.club/madrid/conciertos/129222
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e-20261229-robert-james-and-the-hurricane@lacapillaoscura.es
+DTSTAMP:20261224T000000Z
+DTSTART;TZID=Europe/Madrid:20261229T213000
+DTEND;TZID=Europe/Madrid:20261230T003000
+SUMMARY:Robert James and the Hurricanes
+LOCATION:Honky Tonk\, C/ Covarrubias 24
+DESCRIPTION:MISA · Conciertos · Fuera del altar (jazz\, folk\, otros)\nPr
+ ecio orientativo: 11 € (compra en la web oficial)\nEntradas: https://clu
+ bhonky.com/programacion/robert-james-and-the-hurricanes/\nHorario de misas
+  · La Capilla Oscura · https://lacapillaoscura.es/
+URL:https://clubhonky.com/programacion/robert-james-and-the-hurricanes/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e-20261229-acid-jam@lacapillaoscura.es
+DTSTAMP:20261224T000000Z
+DTSTART;TZID=Europe/Madrid:20261229T233000
+DTEND;TZID=Europe/Madrid:20261230T023000
+SUMMARY:Acid Jam
+LOCATION:El Intruso\, C/ Augusto Figueroa 3
+DESCRIPTION:MISA · Conciertos · Fuera del altar (jazz\, folk\, otros)\nPr
+ ecio orientativo: Gratis (compra en la web oficial)\nEntradas: https://con
+ ciertos.club/madrid/conciertos/126353-acid-jam/1798583400\nHorario de misa
+ s · La Capilla Oscura · https://lacapillaoscura.es/
+URL:https://conciertos.club/madrid/conciertos/126353-acid-jam/1798583400
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e-20261229-after-church-open-mic@lacapillaoscura.es
+DTSTAMP:20261224T000000Z
+DTSTART;TZID=Europe/Madrid:20261229T233000
+DTEND;TZID=Europe/Madrid:20261230T023000
+SUMMARY:After Church Open Mic
+LOCATION:Honky Tonk\, C/ Covarrubias 24
+DESCRIPTION:MISA · Conciertos · Fuera del altar (jazz\, folk\, otros)\nPr
+ ecio orientativo: Gratis (compra en la web oficial)\nEntradas: https://clu
+ bhonky.com/programacion/after-church-open-mic-202612-5/\nHorario de misas 
+ · La Capilla Oscura · https://lacapillaoscura.es/
+URL:https://clubhonky.com/programacion/after-church-open-mic-202612-5/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -281,6 +493,35 @@ DESCRIPTION:MISA · Conciertos · Rock y punk\nPrecio orientativo: 15 €
  s.club/madrid/conciertos/134032-los-imposibles\nHorario de misas · La Cap
  illa Oscura · https://lacapillaoscura.es/
 URL:https://conciertos.club/madrid/conciertos/134032-los-imposibles
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e-20261231-queimada-de-fin-de-ano-en-el-m@lacapillaoscura.es
+DTSTAMP:20261224T000000Z
+DTSTART;TZID=Europe/Madrid:20261231T183000
+DTEND;TZID=Europe/Madrid:20261231T213000
+SUMMARY:Queimada de fin de año en El Mono VK
+LOCATION:El Mono VK\, C/ Arroyo del Olivar 52
+DESCRIPTION:VIGILIA · Fiestas · Rock y punk\nPrecio orientativo: sin conf
+ irmar (compra en la web oficial)\nEntradas: https://losmejoresrock.com/el-
+ mono-vk-ven-a-vallecas-a-calentar-la-nochebuena-y-la-nochevieja/\nHorario 
+ de misas · La Capilla Oscura · https://lacapillaoscura.es/
+URL:https://losmejoresrock.com/el-mono-vk-ven-a-vallecas-a-calentar-la-noch
+ ebuena-y-la-nochevieja/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e-20270101-nochevieja-pastos-gansos@lacapillaoscura.es
+DTSTAMP:20261224T000000Z
+DTSTART;TZID=Europe/Madrid:20270101T003000
+DTEND;TZID=Europe/Madrid:20270101T033000
+SUMMARY:Nochevieja · Pastos Gansos
+LOCATION:Honky Tonk\, C/ Covarrubias 24
+DESCRIPTION:VIGILIA · Fiestas · Fuera del altar (jazz\, folk\, otros)\nPr
+ ecio orientativo: 20 € con copa (compra en la web oficial)\nEntradas: ht
+ tps://clubhonky.com/programacion/pastos-gansos-202612/\nHorario de misas 
+ · La Capilla Oscura · https://lacapillaoscura.es/
+URL:https://clubhonky.com/programacion/pastos-gansos-202612/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -327,6 +568,20 @@ URL:https://www.gotifiestas.com/eventos/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:e-20270101-nochevieja-nochevieja-en-el-wu@lacapillaoscura.es
+DTSTAMP:20261224T000000Z
+DTSTART;TZID=Europe/Madrid:20270101T010000
+DTEND;TZID=Europe/Madrid:20270101T040000
+SUMMARY:Nochevieja · Nochevieja en el Wurli
+LOCATION:Wurlitzer Ballroom\, C/ Tres Cruces 12
+DESCRIPTION:VIGILIA · Fiestas · Rock y punk\nPrecio orientativo: Gratis (
+ compra en la web oficial)\nEntradas: https://wurlitzerballroom.com/concier
+ to/nochevieja-wurli-2026-12-31\nHorario de misas · La Capilla Oscura · h
+ ttps://lacapillaoscura.es/
+URL:https://wurlitzerballroom.com/concierto/nochevieja-wurli-2026-12-31
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:e-20270102-sex-museum@lacapillaoscura.es
 DTSTAMP:20261224T000000Z
 DTSTART;TZID=Europe/Madrid:20270102T210000
@@ -355,6 +610,35 @@ URL:https://conciertos.club/madrid/conciertos/134031-the-bank-robbers
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:e-20270102-festival-transgresivo-tributo@lacapillaoscura.es
+DTSTAMP:20261224T000000Z
+DTSTART;TZID=Europe/Madrid:20270102T220000
+DTEND;TZID=Europe/Madrid:20270103T010000
+SUMMARY:Festival Transgresivo · tributo a Platero y Tú y Extremoduro
+LOCATION:Sala Ego (Alcalá de Henares)
+DESCRIPTION:MISA · Conciertos · Rock y punk\nPrecio orientativo: Desde 15
+  € (compra en la web oficial)\nEntradas: https://www.taquilla.com/alcala
+ -de-henares/ego-events-alcala-de-henares\nHorario de misas · La Capilla O
+ scura · https://lacapillaoscura.es/
+URL:https://www.taquilla.com/alcala-de-henares/ego-events-alcala-de-henares
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e-20270102-blues-a-tres-bandas-ii-blue-po@lacapillaoscura.es
+DTSTAMP:20261224T000000Z
+DTSTART;TZID=Europe/Madrid:20270102T223000
+DTEND;TZID=Europe/Madrid:20270103T013000
+SUMMARY:Blues a Tres Bandas II: Blue Poison + The Fade Out + Air Blues
+LOCATION:Sala Clamores\, C/ Alburquerque 14
+DESCRIPTION:MISA · Conciertos · Fuera del altar (jazz\, folk\, otros)\nPr
+ ecio orientativo: 16\,50 € (compra en la web oficial)\nEntradas: https:/
+ /www.laganzua.net/conciertos/blue-poison-the-fade-out-air-blues-madrid-101
+ 8391\nHorario de misas · La Capilla Oscura · https://lacapillaoscura.es/
+URL:https://www.laganzua.net/conciertos/blue-poison-the-fade-out-air-blues-
+ madrid-1018391
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:e-20270102-hans-baldung-grien@lacapillaoscura.es
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270102
@@ -366,6 +650,77 @@ DESCRIPTION:ARTE SACRO · Cultura\nPrecio orientativo: 15 € · -50 % L–
  adridcitytourism.com/agenda/hans-baldung-grien-museo-prado\nHorario de mis
  as · La Capilla Oscura · https://lacapillaoscura.es/
 URL:https://www.madridcitytourism.com/agenda/hans-baldung-grien-museo-prado
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e-20270103-rockets-blues-band-six-vice@lacapillaoscura.es
+DTSTAMP:20261224T000000Z
+DTSTART;TZID=Europe/Madrid:20270103T130000
+DTEND;TZID=Europe/Madrid:20270103T160000
+SUMMARY:Rockets Blues Band + Six Vice
+LOCATION:Sala Rockville\, Av. Brasil 3 / C/ Orense 32
+DESCRIPTION:MISA · Conciertos · Rock y punk\nPrecio orientativo: 8 € ·
+  10 € taquilla (compra en la web oficial)\nEntradas: https://rockville.e
+ s/rockets-blues-band-six-vice/\nHorario de misas · La Capilla Oscura · h
+ ttps://lacapillaoscura.es/
+URL:https://rockville.es/rockets-blues-band-six-vice/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e-20270105-micky-y-los-colosos-del-ritmo@lacapillaoscura.es
+DTSTAMP:20261224T000000Z
+DTSTART;TZID=Europe/Madrid:20270105T210000
+DTEND;TZID=Europe/Madrid:20270106T000000
+SUMMARY:Micky y los Colosos del Ritmo · Noche de Reyes
+LOCATION:Fun House\, C/ Palafox 8
+DESCRIPTION:MISA · Conciertos · Rock y punk\nPrecio orientativo: 17 € 
+ · 20 € taquilla (compra en la web oficial)\nEntradas: https://www.funho
+ usemusicbar.com/conciertos/micky-y-los-colosos/\nHorario de misas · La Ca
+ pilla Oscura · https://lacapillaoscura.es/
+URL:https://www.funhousemusicbar.com/conciertos/micky-y-los-colosos/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e-20270105-pogofest-iv-placa-menerva@lacapillaoscura.es
+DTSTAMP:20261224T000000Z
+DTSTART;TZID=Europe/Madrid:20270105T210000
+DTEND;TZID=Europe/Madrid:20270106T000000
+SUMMARY:PogoFest IV: Placa + Menerva
+LOCATION:Wurlitzer Ballroom\, C/ Tres Cruces 12
+DESCRIPTION:MISA · Conciertos · Rock y punk\nPrecio orientativo: 10 € t
+ aquilla (compra en la web oficial)\nEntradas: https://wurlitzerballroom.co
+ m/concierto/placa-menerva-2026-01-05\nHorario de misas · La Capilla Oscur
+ a · https://lacapillaoscura.es/
+URL:https://wurlitzerballroom.com/concierto/placa-menerva-2026-01-05
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e-20270105-rockin-kings-junior-marvel-joh@lacapillaoscura.es
+DTSTAMP:20261224T000000Z
+DTSTART;TZID=Europe/Madrid:20270105T210000
+DTEND;TZID=Europe/Madrid:20270106T000000
+SUMMARY:Rockin Kings: Junior Marvel + Johnnie Velasco
+LOCATION:Sala Rockville\, Av. Brasil 3 / C/ Orense 32
+DESCRIPTION:MISA · Conciertos · Rock y punk\nPrecio orientativo: 25 € a
+ nticipada (compra en la web oficial)\nEntradas: https://rockville.es/rocki
+ n-kings-junior-marvel-johnnie-velasco/\nHorario de misas · La Capilla Osc
+ ura · https://lacapillaoscura.es/
+URL:https://rockville.es/rockin-kings-junior-marvel-johnnie-velasco/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e-20270106-pogofest-iv-babylon-marx-ha-mu@lacapillaoscura.es
+DTSTAMP:20261224T000000Z
+DTSTART;TZID=Europe/Madrid:20270106T210000
+DTEND;TZID=Europe/Madrid:20270107T000000
+SUMMARY:PogoFest IV: Babylon + Marx Ha Muerto
+LOCATION:Wurlitzer Ballroom\, C/ Tres Cruces 12
+DESCRIPTION:MISA · Conciertos · Rock y punk\nPrecio orientativo: 10 € t
+ aquilla (compra en la web oficial)\nEntradas: https://wurlitzerballroom.co
+ m/concierto/babylon-marx-ha-muerto-2026-01-06\nHorario de misas · La Capi
+ lla Oscura · https://lacapillaoscura.es/
+URL:https://wurlitzerballroom.com/concierto/babylon-marx-ha-muerto-2026-01-
+ 06
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -397,6 +752,35 @@ URL:https://barracudasrockbar.com/event/spike-karrona/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:e-20270107-pogofest-iv-pagafantas-grupo-s@lacapillaoscura.es
+DTSTAMP:20261224T000000Z
+DTSTART;TZID=Europe/Madrid:20270107T210000
+DTEND;TZID=Europe/Madrid:20270108T000000
+SUMMARY:PogoFest IV: Pagafantas + grupo sorpresa
+LOCATION:Wurlitzer Ballroom\, C/ Tres Cruces 12
+DESCRIPTION:MISA · Conciertos · Rock y punk\nPrecio orientativo: 10 € t
+ aquilla (compra en la web oficial)\nEntradas: https://wurlitzerballroom.co
+ m/concierto/pagafantas-grupo-sorpresa-2026-01-07\nHorario de misas · La C
+ apilla Oscura · https://lacapillaoscura.es/
+URL:https://wurlitzerballroom.com/concierto/pagafantas-grupo-sorpresa-2026-
+ 01-07
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e-20270108-adrian-vandenberg@lacapillaoscura.es
+DTSTAMP:20261224T000000Z
+DTSTART;TZID=Europe/Madrid:20270108T200000
+DTEND;TZID=Europe/Madrid:20270108T230000
+SUMMARY:Adrian Vandenberg + Tabü
+LOCATION:Revi Live\, C/ Los Cavilas 4
+DESCRIPTION:MISA · Conciertos · Metal y heavy\nPrecio orientativo: desde 
+ 33 € (compra en la web oficial)\nEntradas: https://mutick.com/e/entradas
+ -adrian-vandenberg-en-madrid\nHorario de misas · La Capilla Oscura · htt
+ ps://lacapillaoscura.es/
+URL:https://mutick.com/e/entradas-adrian-vandenberg-en-madrid
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:e-20270108-carolina-durante-fin-de-la-ave@lacapillaoscura.es
 DTSTAMP:20261224T000000Z
 DTSTART;TZID=Europe/Madrid:20270108T203000
@@ -423,6 +807,20 @@ DESCRIPTION:MISA · Conciertos · Rock y punk\nPrecio orientativo: 10 €
  .es/the-ella-speed-reaction-pop-robinson/\nHorario de misas · La Capilla 
  Oscura · https://lacapillaoscura.es/
 URL:https://rockville.es/the-ella-speed-reaction-pop-robinson/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e-20270108-captains@lacapillaoscura.es
+DTSTAMP:20261224T000000Z
+DTSTART;TZID=Europe/Madrid:20270108T210000
+DTEND;TZID=Europe/Madrid:20270109T000000
+SUMMARY:Captains
+LOCATION:Wurlitzer Ballroom\, C/ Tres Cruces 12
+DESCRIPTION:MISA · Conciertos · Rock y punk\nPrecio orientativo: 18 € (
+ compra en la web oficial)\nEntradas: https://wurlitzerballroom.com/concier
+ to/captains-2026-12-08\nHorario de misas · La Capilla Oscura · https://l
+ acapillaoscura.es/
+URL:https://wurlitzerballroom.com/concierto/captains-2026-12-08
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -485,6 +883,20 @@ URL:https://entradas.conciertos.club/es/events/howlin-ramblers-x-anniversar
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:e-20270109-estutu-asinus-sot-fitoskins@lacapillaoscura.es
+DTSTAMP:20261224T000000Z
+DTSTART;TZID=Europe/Madrid:20270109T193000
+DTEND;TZID=Europe/Madrid:20270109T223000
+SUMMARY:Estutu + Asinus + Söt + Fitoskins
+LOCATION:Sala La Trinchera\, C/ Josefa Díaz 4
+DESCRIPTION:MISA · Conciertos · Rock y punk\nPrecio orientativo: sin conf
+ irmar (compra en la web oficial)\nEntradas: https://primeralineavkbar.com/
+ index.php/trinchera/\nHorario de misas · La Capilla Oscura · https://lac
+ apillaoscura.es/
+URL:https://primeralineavkbar.com/index.php/trinchera/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:e-20270109-teksuo-endwalker@lacapillaoscura.es
 DTSTAMP:20261224T000000Z
 DTSTART;TZID=Europe/Madrid:20270109T194500
@@ -514,6 +926,21 @@ URL:https://www.movistararena.es/programacion/evento/warcry-xxv-aniversario
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:e-20270109-anti-guays-20-anos@lacapillaoscura.es
+DTSTAMP:20261224T000000Z
+DTSTART;TZID=Europe/Madrid:20270109T210000
+DTEND;TZID=Europe/Madrid:20270110T000000
+SUMMARY:Anti Guays · 20 años
+LOCATION:Wurlitzer Ballroom\, C/ Tres Cruces 12
+DESCRIPTION:MISA · Conciertos · Rock y punk\nPrecio orientativo: 15 € t
+ aquilla (compra en la web oficial)\nEntradas: https://wurlitzerballroom.co
+ m/concierto/20-anos-de-anti-guays-2027-01-09\nHorario de misas · La Capil
+ la Oscura · https://lacapillaoscura.es/
+URL:https://wurlitzerballroom.com/concierto/20-anos-de-anti-guays-2027-01-0
+ 9
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:e-20270109-titeres@lacapillaoscura.es
 DTSTAMP:20261224T000000Z
 DTSTART;TZID=Europe/Madrid:20270109T213000
@@ -525,6 +952,20 @@ DESCRIPTION:MISA · Conciertos · Rock y punk\nPrecio orientativo: 12 €
  .es/titeres/\nHorario de misas · La Capilla Oscura · https://lacapillaos
  cura.es/
 URL:https://rockville.es/titeres/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e-20270109-rea-metal-live-ii-mercurio-aeo@lacapillaoscura.es
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:REA Metal Live II: Mercurio + Aeolian + Predicador
+LOCATION:Revi Space
+DESCRIPTION:MISA · Conciertos · Metal y heavy\nPrecio orientativo: 17 €
+  · 23 € taquilla (compra en la web oficial)\nEntradas: https://conciert
+ os.revi.live/\nHorario de misas · La Capilla Oscura · https://lacapillao
+ scura.es/
+URL:https://conciertos.revi.live/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -542,6 +983,20 @@ URL:https://rockville.es/mayores-con-reparos/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:e-20270113-jam-session-suena-tetuan@lacapillaoscura.es
+DTSTAMP:20261224T000000Z
+DTSTART;TZID=Europe/Madrid:20270113T203000
+DTEND;TZID=Europe/Madrid:20270113T233000
+SUMMARY:Jam session: Suena Tetuán
+LOCATION:Sala Rockville\, Av. Brasil 3 / C/ Orense 32
+DESCRIPTION:MISA · Conciertos · Rock y punk\nPrecio orientativo: 6 € ·
+  7 € taquilla (compra en la web oficial)\nEntradas: https://rockville.es
+ /jam-session-suena-tetuan/\nHorario de misas · La Capilla Oscura · https
+ ://lacapillaoscura.es/
+URL:https://rockville.es/jam-session-suena-tetuan/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:e-20270114-candypuke-darkvald-walo@lacapillaoscura.es
 DTSTAMP:20261224T000000Z
 DTSTART;TZID=Europe/Madrid:20270114T203000
@@ -553,6 +1008,20 @@ DESCRIPTION:MISA · Conciertos · Rock y punk\nPrecio orientativo: Gratis (
  ld-walo/\nHorario de misas · La Capilla Oscura · https://lacapillaoscura
  .es/
 URL:https://rockville.es/candypuke-darkvald-walo/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e-20270115-morrigan-fest-celtibeerian-cue@lacapillaoscura.es
+DTSTAMP:20261224T000000Z
+DTSTART;TZID=Europe/Madrid:20270115T193000
+DTEND;TZID=Europe/Madrid:20270115T223000
+SUMMARY:Morrigan Fest: Celtibeerian + Cuélebre + Profecía
+LOCATION:Revi Live\, C/ Los Cavilas 4
+DESCRIPTION:MISA · Conciertos · Metal y heavy\nPrecio orientativo: 18 €
+  + gastos · 23 € taquilla (compra en la web oficial)\nEntradas: https:/
+ /bipbipticket.com/home/morrigan\nHorario de misas · La Capilla Oscura · 
+ https://lacapillaoscura.es/
+URL:https://bipbipticket.com/home/morrigan
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -583,6 +1052,35 @@ URL:https://www.wagon.live/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:e-20270115-ignite@lacapillaoscura.es
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Ignite + Maldita + Pit Beef
+LOCATION:Sala Nazca\, C/ Orense 24
+DESCRIPTION:MISA · Conciertos · Rock y punk\nPrecio orientativo: sin conf
+ irmar (compra en la web oficial)\nEntradas: https://tickets.hfmncrew.com/w
+ eb/?item=63388&menu=1162&pagina=entradas&siteID=hfmncrew\nHorario de misas
+  · La Capilla Oscura · https://lacapillaoscura.es/
+URL:https://tickets.hfmncrew.com/web/?item=63388&menu=1162&pagina=entradas&
+ siteID=hfmncrew
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e-20270116-arendel-vertebrae-disonant@lacapillaoscura.es
+DTSTAMP:20261224T000000Z
+DTSTART;TZID=Europe/Madrid:20270116T200000
+DTEND;TZID=Europe/Madrid:20270116T230000
+SUMMARY:Arendel + Vertebrae + Disonant
+LOCATION:Sala Silikona\, Plaza del Encuentro 1
+DESCRIPTION:MISA · Conciertos · Metal y heavy\nPrecio orientativo: 12 €
+  · 15 € taquilla (compra en la web oficial)\nEntradas: https://entradiu
+ m.com/events/arendel-vertebrae-disonant\nHorario de misas · La Capilla Os
+ cura · https://lacapillaoscura.es/
+URL:https://entradium.com/events/arendel-vertebrae-disonant
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:e-20270116-suicide-commando-40th-annivers@lacapillaoscura.es
 DTSTAMP:20261224T000000Z
 DTSTART;TZID=Europe/Madrid:20270116T200000
@@ -607,6 +1105,20 @@ DESCRIPTION:MISA · Conciertos · Metal y heavy\nPrecio orientativo: 38 €
   (compra en la web oficial)\nEntradas: https://www.wagon.live/\nHorario de
   misas · La Capilla Oscura · https://lacapillaoscura.es/
 URL:https://www.wagon.live/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e-20270116-bovivan-los-recortables@lacapillaoscura.es
+DTSTAMP:20261224T000000Z
+DTSTART;TZID=Europe/Madrid:20270116T210000
+DTEND;TZID=Europe/Madrid:20270117T000000
+SUMMARY:Boviván + Los Recortables
+LOCATION:Sala Rockville\, Av. Brasil 3 / C/ Orense 32
+DESCRIPTION:MISA · Conciertos · Rock y punk\nPrecio orientativo: 10 € a
+ nticipada (compra en la web oficial)\nEntradas: https://rockville.es/boviv
+ an-los-recortables/\nHorario de misas · La Capilla Oscura · https://laca
+ pillaoscura.es/
+URL:https://rockville.es/bovivan-los-recortables/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -654,6 +1166,20 @@ URL:https://www.madnesslive.es/es/conciertos-en-madrid/2002-comprar-entrada
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:e-20270119-dynamite-shakers-kinki-boys@lacapillaoscura.es
+DTSTAMP:20261224T000000Z
+DTSTART;TZID=Europe/Madrid:20270119T200000
+DTEND;TZID=Europe/Madrid:20270119T230000
+SUMMARY:Dynamite Shakers + Kinki Boys
+LOCATION:Sala El Sol\, C/ Jardines 3
+DESCRIPTION:MISA · Conciertos · Rock y punk\nPrecio orientativo: 22 € +
+  gastos · 27 € taquilla (compra en la web oficial)\nEntradas: https://s
+ alaelsol.com/eventos/dynamite-shakers/\nHorario de misas · La Capilla Osc
+ ura · https://lacapillaoscura.es/
+URL:https://salaelsol.com/eventos/dynamite-shakers/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:e-20270119-muse-the-wow-signal-europa-tou@lacapillaoscura.es
 DTSTAMP:20261224T000000Z
 DTSTART;TZID=Europe/Madrid:20270119T203000
@@ -681,6 +1207,33 @@ DESCRIPTION:MISA · Conciertos · Rock y punk\nPrecio orientativo: desde 79
  s · La Capilla Oscura · https://lacapillaoscura.es/
 URL:https://www.ticketmaster.es/event/muse-the-wow-signal-europa-tour-entra
  das/398294606
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e-20270120-siblings-rock-jam@lacapillaoscura.es
+DTSTAMP:20261224T000000Z
+DTSTART;TZID=Europe/Madrid:20270120T203000
+DTEND;TZID=Europe/Madrid:20270120T233000
+SUMMARY:Siblings Rock Jam
+LOCATION:Sala Rockville\, Av. Brasil 3 / C/ Orense 32
+DESCRIPTION:MISA · Conciertos · Rock y punk\nPrecio orientativo: Gratis (
+ compra en la web oficial)\nEntradas: https://rockville.es/siblings-rock-ja
+ m/\nHorario de misas · La Capilla Oscura · https://lacapillaoscura.es/
+URL:https://rockville.es/siblings-rock-jam/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e-20270122-orden-ogan-ensiferum@lacapillaoscura.es
+DTSTAMP:20261224T000000Z
+DTSTART;TZID=Europe/Madrid:20270122T190000
+DTEND;TZID=Europe/Madrid:20270122T220000
+SUMMARY:Orden Ogan + Ensiferum + Angus McSix
+LOCATION:Sala Mon Live\, C/ Hilarión Eslava 36
+DESCRIPTION:MISA · Conciertos · Metal y heavy\nPrecio orientativo: 35 €
+  (compra en la web oficial)\nEntradas: https://www.getrock.es/conciertos/o
+ rden-ogan/madrid-2027\nHorario de misas · La Capilla Oscura · https://la
+ capillaoscura.es/
+URL:https://www.getrock.es/conciertos/orden-ogan/madrid-2027
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -713,6 +1266,61 @@ URL:https://entradas.conciertos.club/events/burnoutx-no-drama-sala-la-trinc
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:e-20270122-spheres-altamira-lost-in-my-pe@lacapillaoscura.es
+DTSTAMP:20261224T000000Z
+DTSTART;TZID=Europe/Madrid:20270122T210000
+DTEND;TZID=Europe/Madrid:20270123T000000
+SUMMARY:Spheres + Altamira + Lost in my Perception
+LOCATION:Revi Space
+DESCRIPTION:MISA · Conciertos · Metal y heavy\nPrecio orientativo: sin co
+ nfirmar (compra en la web oficial)\nEntradas: https://conciertos.revi.live
+ /\nHorario de misas · La Capilla Oscura · https://lacapillaoscura.es/
+URL:https://conciertos.revi.live/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e-20270122-la-lenera-tributo-a-leno@lacapillaoscura.es
+DTSTAMP:20261224T000000Z
+DTSTART;TZID=Europe/Madrid:20270122T213000
+DTEND;TZID=Europe/Madrid:20270123T003000
+SUMMARY:La Leñera · tributo a Leño
+LOCATION:Sala Rockville\, Av. Brasil 3 / C/ Orense 32
+DESCRIPTION:MISA · Conciertos · Rock y punk\nPrecio orientativo: 12 € 
+ · 15 € taquilla (compra en la web oficial)\nEntradas: https://rockville
+ .es/la-lenera-tributo-a-leno/\nHorario de misas · La Capilla Oscura · ht
+ tps://lacapillaoscura.es/
+URL:https://rockville.es/la-lenera-tributo-a-leno/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e-20270123-astray-valley-heleven-kubika@lacapillaoscura.es
+DTSTAMP:20261224T000000Z
+DTSTART;TZID=Europe/Madrid:20270123T193000
+DTEND;TZID=Europe/Madrid:20270123T223000
+SUMMARY:Astray Valley + Heleven + Kubika
+LOCATION:Revi Live\, C/ Los Cavilas 4
+DESCRIPTION:MISA · Conciertos · Metal y heavy\nPrecio orientativo: 15 €
+  + gastos · 20 € taquilla (compra en la web oficial)\nEntradas: https:/
+ /conciertos.revi.live/\nHorario de misas · La Capilla Oscura · https://l
+ acapillaoscura.es/
+URL:https://conciertos.revi.live/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e-20270123-monigo-zuriak-desorden@lacapillaoscura.es
+DTSTAMP:20261224T000000Z
+DTSTART;TZID=Europe/Madrid:20270123T200000
+DTEND;TZID=Europe/Madrid:20270123T230000
+SUMMARY:Moñigo + Zuriak + Desorden
+LOCATION:Sala La Trinchera\, C/ Josefa Díaz 4
+DESCRIPTION:MISA · Conciertos · Rock y punk\nPrecio orientativo: desde 10
+  € (compra en la web oficial)\nEntradas: https://primeralineavkbar.com/i
+ ndex.php/trinchera/\nHorario de misas · La Capilla Oscura · https://laca
+ pillaoscura.es/
+URL:https://primeralineavkbar.com/index.php/trinchera/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:e-20270123-dead-poet-society@lacapillaoscura.es
 DTSTAMP:20261224T000000Z
 DTSTART;TZID=Europe/Madrid:20270123T203000
@@ -741,6 +1349,48 @@ URL:https://barracudasrockbar.com/event/disgob-hydra-flagellum/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:e-20270123-fine-and-mellow-blues-night@lacapillaoscura.es
+DTSTAMP:20261224T000000Z
+DTSTART;TZID=Europe/Madrid:20270123T210000
+DTEND;TZID=Europe/Madrid:20270124T000000
+SUMMARY:Fine and Mellow Blues Night
+LOCATION:Big Mama Ballroom\, C/ Bernardino Obregón 3
+DESCRIPTION:MISA · Conciertos · Fuera del altar (jazz\, folk\, otros)\nPr
+ ecio orientativo: sin confirmar (compra en la web oficial)\nEntradas: http
+ s://bigmamaballroom.com/programacion/\nHorario de misas · La Capilla Oscu
+ ra · https://lacapillaoscura.es/
+URL:https://bigmamaballroom.com/programacion/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e-20270123-los-enemigos@lacapillaoscura.es
+DTSTAMP:20261224T000000Z
+DTSTART;TZID=Europe/Madrid:20270123T210000
+DTEND;TZID=Europe/Madrid:20270124T000000
+SUMMARY:Los Enemigos
+LOCATION:La Riviera\, Paseo Bajo de la Virgen del Puerto s/n
+DESCRIPTION:MISA · Conciertos · Rock y punk\nPrecio orientativo: Entradas
+  agotadas (compra en la web oficial)\nEntradas: https://inverfest.com/conc
+ iertos/los-enemigos-2027-01-23/\nHorario de misas · La Capilla Oscura · 
+ https://lacapillaoscura.es/
+URL:https://inverfest.com/conciertos/los-enemigos-2027-01-23/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e-20270124-death-to-the-pilgrim-rock-alte@lacapillaoscura.es
+DTSTAMP:20261224T000000Z
+DTSTART;TZID=Europe/Madrid:20270124T130000
+DTEND;TZID=Europe/Madrid:20270124T160000
+SUMMARY:Death to the Pilgrim · rock alternativo de los 90
+LOCATION:Sala Rockville\, Av. Brasil 3 / C/ Orense 32
+DESCRIPTION:MISA · Conciertos · Rock y punk\nPrecio orientativo: 8 € an
+ ticipada (compra en la web oficial)\nEntradas: https://rockville.es/death-
+ to-the-pilgrim/\nHorario de misas · La Capilla Oscura · https://lacapill
+ aoscura.es/
+URL:https://rockville.es/death-to-the-pilgrim/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:e-20270124-u-d-o-striker@lacapillaoscura.es
 DTSTAMP:20261224T000000Z
 DTSTART;TZID=Europe/Madrid:20270124T190000
@@ -753,6 +1403,20 @@ DESCRIPTION:MISA · Conciertos · Metal y heavy\nPrecio orientativo: 35 €
  isas · La Capilla Oscura · https://lacapillaoscura.es/
 URL:https://www.madnesslive.es/es/conciertos-en-madrid/1990-comprar-entrada
  -udo-striker-madrid.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e-20270124-los-enemigos-segunda-fecha@lacapillaoscura.es
+DTSTAMP:20261224T000000Z
+DTSTART;TZID=Europe/Madrid:20270124T200000
+DTEND;TZID=Europe/Madrid:20270124T230000
+SUMMARY:Los Enemigos (segunda fecha)
+LOCATION:La Riviera\, Paseo Bajo de la Virgen del Puerto s/n
+DESCRIPTION:MISA · Conciertos · Rock y punk\nPrecio orientativo: sin conf
+ irmar (compra en la web oficial)\nEntradas: https://inverfest.com/conciert
+ os/los-enemigos-2027-01-23/\nHorario de misas · La Capilla Oscura · http
+ s://lacapillaoscura.es/
+URL:https://inverfest.com/conciertos/los-enemigos-2027-01-23/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -781,6 +1445,49 @@ DESCRIPTION:MISA · Conciertos · Fuera del altar (jazz\, folk\, otros)\nPr
  radas: https://rockville.es/new-caravels/\nHorario de misas · La Capilla 
  Oscura · https://lacapillaoscura.es/
 URL:https://rockville.es/new-caravels/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e-20270129-editors@lacapillaoscura.es
+DTSTAMP:20261224T000000Z
+DTSTART;TZID=Europe/Madrid:20270129T200000
+DTEND;TZID=Europe/Madrid:20270129T230000
+SUMMARY:Editors
+LOCATION:La Riviera\, Paseo Bajo de la Virgen del Puerto s/n
+DESCRIPTION:MISA · Conciertos · Oscuro (goth · darkwave · EBM · post-p
+ unk)\nPrecio orientativo: 40 € (compra en la web oficial)\nEntradas: htt
+ ps://feverup.com/m/601756\nHorario de misas · La Capilla Oscura · https:
+ //lacapillaoscura.es/
+URL:https://feverup.com/m/601756
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e-20270129-avalanch-argion@lacapillaoscura.es
+DTSTAMP:20261224T000000Z
+DTSTART;TZID=Europe/Madrid:20270129T210000
+DTEND;TZID=Europe/Madrid:20270130T000000
+SUMMARY:Avalanch + Argion
+LOCATION:Sala Mon Live\, C/ Hilarión Eslava 36
+DESCRIPTION:MISA · Conciertos · Metal y heavy\nPrecio orientativo: 27 €
+  + gastos · 35 € taquilla (compra en la web oficial)\nEntradas: https:/
+ /movingtickets.com/Entradas-Avalanch-Argion-concierto-Sala-Mon-Madrid/\nHo
+ rario de misas · La Capilla Oscura · https://lacapillaoscura.es/
+URL:https://movingtickets.com/Entradas-Avalanch-Argion-concierto-Sala-Mon-M
+ adrid/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e-20270129-los-nikis-de-la-pradera@lacapillaoscura.es
+DTSTAMP:20261224T000000Z
+DTSTART;TZID=Europe/Madrid:20270129T210000
+DTEND;TZID=Europe/Madrid:20270130T000000
+SUMMARY:Los Nikis de la Pradera
+LOCATION:Sala El Sol\, C/ Jardines 3
+DESCRIPTION:MISA · Conciertos · Rock y punk\nPrecio orientativo: sin conf
+ irmar (compra en la web oficial)\nEntradas: https://inverfest.com/conciert
+ os/los-nikis-de-la-pradera-2027-01-29/\nHorario de misas · La Capilla Osc
+ ura · https://lacapillaoscura.es/
+URL:https://inverfest.com/conciertos/los-nikis-de-la-pradera-2027-01-29/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -814,6 +1521,35 @@ URL:https://www.ticketmaster.es/event/ktulu-entradas/1960241368
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:e-20270130-prince-daddy-the-hyena-yawners@lacapillaoscura.es
+DTSTAMP:20261224T000000Z
+DTSTART;TZID=Europe/Madrid:20270130T200000
+DTEND;TZID=Europe/Madrid:20270130T230000
+SUMMARY:Prince Daddy & The Hyena + Yawners
+LOCATION:Sala El Sol\, C/ Jardines 3
+DESCRIPTION:MISA · Conciertos · Rock y punk\nPrecio orientativo: 20 € (
+ compra en la web oficial)\nEntradas: https://inverfest.com/conciertos/yawn
+ ers-prince-daddy-and-the-hyenas-2027-01-30/\nHorario de misas · La Capill
+ a Oscura · https://lacapillaoscura.es/
+URL:https://inverfest.com/conciertos/yawners-prince-daddy-and-the-hyenas-20
+ 27-01-30/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e-20270130-salduie-fin-de-gira@lacapillaoscura.es
+DTSTAMP:20261224T000000Z
+DTSTART;TZID=Europe/Madrid:20270130T201500
+DTEND;TZID=Europe/Madrid:20270130T231500
+SUMMARY:Salduie · fin de gira
+LOCATION:Revi Live\, C/ Los Cavilas 4
+DESCRIPTION:MISA · Conciertos · Metal y heavy\nPrecio orientativo: 22 €
+  · 25 € taquilla (compra en la web oficial)\nEntradas: https://conciert
+ os.revi.live/\nHorario de misas · La Capilla Oscura · https://lacapillao
+ scura.es/
+URL:https://conciertos.revi.live/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:e-20270130-motley-queens-tributo-a-motley@lacapillaoscura.es
 DTSTAMP:20261224T000000Z
 DTSTART;TZID=Europe/Madrid:20270130T213000
@@ -825,6 +1561,20 @@ DESCRIPTION:MISA · Conciertos · Fuera del altar (jazz\, folk\, otros)\nPr
  tradas: https://rockville.es/motley-queens-tributo-motley-crue/\nHorario d
  e misas · La Capilla Oscura · https://lacapillaoscura.es/
 URL:https://rockville.es/motley-queens-tributo-motley-crue/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e-20270130-aeterna-temblores@lacapillaoscura.es
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:AETERNA · «Temblores»
+LOCATION:mk2 Cine Paz
+DESCRIPTION:ARTE SACRO · Cultura\nPrecio orientativo: sin confirmar (compr
+ a en la web oficial)\nMás info: https://www.cinepazmadrid.es/es/evento/45
+ 5/aeterna\nHorario de misas · La Capilla Oscura · https://lacapillaoscur
+ a.es/
+URL:https://www.cinepazmadrid.es/es/evento/455/aeterna
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -842,6 +1592,22 @@ URL:https://rockville.es/carlos-yebenes-band/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:e-20270131-restraining-order-triple-amena@lacapillaoscura.es
+DTSTAMP:20261224T000000Z
+DTSTART;TZID=Europe/Madrid:20270131T200000
+DTEND;TZID=Europe/Madrid:20270131T230000
+SUMMARY:Restraining Order + Triple Amenaza + Frontal
+LOCATION:Wurlitzer Ballroom\, C/ Tres Cruces 12
+DESCRIPTION:MISA · Conciertos · Rock y punk\nPrecio orientativo: 12 € 
+ · 15 € taquilla (compra en la web oficial)\nEntradas: https://tickety.e
+ s/event/restraining-order-usa-triple-amenaza-colombia-frontal-madrid-31-en
+ ero-2027\nHorario de misas · La Capilla Oscura · https://lacapillaoscura
+ .es/
+URL:https://tickety.es/event/restraining-order-usa-triple-amenaza-colombia-
+ frontal-madrid-31-enero-2027
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:e-20270203-the-ocean-a-a-williams@lacapillaoscura.es
 DTSTAMP:20261224T000000Z
 DTSTART;TZID=Europe/Madrid:20270203T190000
@@ -854,6 +1620,20 @@ DESCRIPTION:MISA · Conciertos · Metal y heavy\nPrecio orientativo: 35 €
  rario de misas · La Capilla Oscura · https://lacapillaoscura.es/
 URL:https://www.madnesslive.es/es/conciertos-en-madrid/2075-comprar-entrada
  -the-ocean-aa-williams-madrid.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e-20270203-cutrecon-16@lacapillaoscura.es
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270208
+SUMMARY:CutreCon 16
+LOCATION:mk2 Cine Paz\, mk2 Palacio de Hielo y UCM
+DESCRIPTION:PROCESIÓN · Festivales\nPrecio orientativo: Abono 80 € · f
+ in de semana 65 € (compra en la web oficial)\nEntradas: https://www.movi
+ ementarios.com/cutrecon-16-2027/\nHorario de misas · La Capilla Oscura ·
+  https://lacapillaoscura.es/
+URL:https://www.moviementarios.com/cutrecon-16-2027/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

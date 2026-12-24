@@ -1,0 +1,41 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//La Capilla Oscura//Horario de misas//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Roots & Blues Sessions: Tonky Blues Band
+X-WR-TIMEZONE:Europe/Madrid
+BEGIN:VTIMEZONE
+TZID:Europe/Madrid
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:e-20261226-roots-blues-sessions-tonky-blu@lacapillaoscura.es
+DTSTAMP:20261224T000000Z
+DTSTART;TZID=Europe/Madrid:20261226T133000
+DTEND;TZID=Europe/Madrid:20261226T163000
+SUMMARY:Roots & Blues Sessions: Tonky Blues Band
+LOCATION:Centro Cívico Zigia28
+DESCRIPTION:MISA · Conciertos · Fuera del altar (jazz\, folk\, otros)\nPr
+ ecio orientativo: 8 € · 5 € socios (compra en la web oficial)\nEntrad
+ as: https://www.sociedaddebluesdemadrid.com/2026/12/18/roots-blues-session
+ s-26-diciembre/\nHorario de misas · La Capilla Oscura · https://lacapill
+ aoscura.es/
+URL:https://www.sociedaddebluesdemadrid.com/2026/12/18/roots-blues-sessions
+ -26-diciembre/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

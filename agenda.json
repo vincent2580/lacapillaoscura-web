@@ -75,6 +75,19 @@
    "pick": false
   },
   {
+   "id": "e-20261225-x-mas-mixtapes-vol-1-nochebuen",
+   "date": "2026-12-25",
+   "date_end": null,
+   "time": "01:00",
+   "title": "X-Mas & Mixtapes vol. 1 · Nochebuena en el Wurli",
+   "venue": "Wurlitzer Ballroom",
+   "type": "vigilia",
+   "genre": "rock-punk",
+   "price": "Gratis",
+   "url": "https://wurlitzerballroom.com/concierto/x-mas-mixtapes-2026-12-24",
+   "pick": false
+  },
+  {
    "id": "e-20261225-fiesta-folc-records-varonas-ca",
    "date": "2026-12-25",
    "date_end": null,
@@ -101,6 +114,32 @@
    "pick": false
   },
   {
+   "id": "e-20261225-x-mas-mixtapes-vol-2-navidad-e",
+   "date": "2026-12-25",
+   "date_end": null,
+   "time": "22:00",
+   "title": "X-Mas & Mixtapes vol. 2 · Navidad en el Wurli",
+   "venue": "Wurlitzer Ballroom",
+   "type": "vigilia",
+   "genre": "rock-punk",
+   "price": "Gratis",
+   "url": "https://wurlitzerballroom.com/concierto/x-mas-mixtapes-vol-2-2026-12-25",
+   "pick": false
+  },
+  {
+   "id": "e-20261226-roots-blues-sessions-tonky-blu",
+   "date": "2026-12-26",
+   "date_end": null,
+   "time": "13:30",
+   "title": "Roots & Blues Sessions: Tonky Blues Band",
+   "venue": "Centro Cívico Zigia28",
+   "type": "misa",
+   "genre": "otros",
+   "price": "8 € · 5 € socios",
+   "url": "https://www.sociedaddebluesdemadrid.com/2026/12/18/roots-blues-sessions-26-diciembre/",
+   "pick": false
+  },
+  {
    "id": "e-20261226-tardeo-depeche-cure",
    "date": "2026-12-26",
    "date_end": null,
@@ -112,6 +151,19 @@
    "price": "Gratis/16 €",
    "url": "https://www.gotifiestas.com/eventos/depeche-mode-new-order-the-cure-sesion-tardeo/",
    "pick": true
+  },
+  {
+   "id": "e-20261226-club-de-lectura-arcano-trece-d",
+   "date": "2026-12-26",
+   "date_end": null,
+   "time": "19:30",
+   "title": "Club de lectura: «Arcano Trece», de Pilar Pedraza",
+   "venue": "Estudio en Escarlata",
+   "type": "arte-sacro",
+   "genre": null,
+   "price": null,
+   "url": "https://www.estudioenescarlata.com/noticias/288/",
+   "pick": false
   },
   {
    "id": "e-20261226-alchemy-project-tributo-a-dire",
@@ -135,8 +187,21 @@
    "venue": "Fun House",
    "type": "misa",
    "genre": "rock-punk",
-   "price": "15 €",
+   "price": "15 € · 18 € taquilla",
    "url": "https://conciertos.club/madrid/conciertos/134020-fundacion-francisco-frankenstein",
+   "pick": false
+  },
+  {
+   "id": "e-20261226-golpe-kritiko-taktel-gard-life",
+   "date": "2026-12-26",
+   "date_end": null,
+   "time": "20:00",
+   "title": "Golpe Kritiko + Taktel + Gard Life",
+   "venue": "Sala La Trinchera",
+   "type": "misa",
+   "genre": "rock-punk",
+   "price": "Taquilla",
+   "url": "https://primeralineavkbar.com/index.php/2026/12/02/sabado-26-de-diciembre-krdiakos-taktel-gard-life/",
    "pick": false
   },
   {
@@ -166,6 +231,32 @@
    "pick": false
   },
   {
+   "id": "e-20261226-fiesta-del-rock-argentino-espe",
+   "date": "2026-12-26",
+   "date_end": null,
+   "time": "21:00",
+   "title": "Fiesta del Rock Argentino · Especial fin de año",
+   "venue": "Sala Clamores",
+   "type": "vigilia",
+   "genre": "rock-punk",
+   "price": null,
+   "url": "https://www.salaclamores.com/",
+   "pick": false
+  },
+  {
+   "id": "e-20261226-lou-marini-the-blues-brothers",
+   "date": "2026-12-26",
+   "date_end": null,
+   "time": "21:00",
+   "title": "Lou Marini (The Blues Brothers) + Red House Revival",
+   "venue": "Sala Villanos",
+   "type": "misa",
+   "genre": "otros",
+   "price": "17,60 €",
+   "url": "https://salavillanos.es/evento/lou-marini-red-house-revival/",
+   "pick": false
+  },
+  {
    "id": "e-20261226-rainbow-sheeps-polarity",
    "date": "2026-12-26",
    "date_end": null,
@@ -176,6 +267,32 @@
    "genre": "metal",
    "price": "Taquilla",
    "url": "https://wurlitzerballroom.com/concierto/rainbow-sheeps-polarity-2026-12-26",
+   "pick": false
+  },
+  {
+   "id": "e-20261226-master-of-extinction-tributo-a",
+   "date": "2026-12-26",
+   "date_end": null,
+   "time": "21:30",
+   "title": "Master of Extinction · tributo a Metallica y Megadeth",
+   "venue": "Honky Tonk",
+   "type": "misa",
+   "genre": "metal",
+   "price": "13,20 € · 15 € taquilla",
+   "url": "https://clubhonky.com/",
+   "pick": false
+  },
+  {
+   "id": "e-20261226-hechizo-homenaje-a-heroes-del",
+   "date": "2026-12-26",
+   "date_end": null,
+   "time": "22:00",
+   "title": "Hechizo · homenaje a Héroes del Silencio",
+   "venue": "Sala Ego (Alcalá de Henares)",
+   "type": "misa",
+   "genre": "rock-punk",
+   "price": "Desde 16 €",
+   "url": "https://www.taquilla.com/alcala-de-henares/ego-events-alcala-de-henares",
    "pick": false
   },
   {
@@ -205,6 +322,19 @@
    "pick": true
   },
   {
+   "id": "e-20261227-e-d-s-esklavos-del-sistema-fla",
+   "date": "2026-12-27",
+   "date_end": null,
+   "time": "12:00",
+   "title": "E.D.S. (Esklavos del Sistema) + Flagrvm · sesión vermú",
+   "venue": "Sala La Trinchera",
+   "type": "misa",
+   "genre": "rock-punk",
+   "price": "Taquilla",
+   "url": "https://primeralineavkbar.com/index.php/2026/12/02/domingo-27-de-diciembre-e-d-s-esklavos-del-sistema-flagrvm/",
+   "pick": false
+  },
+  {
    "id": "e-20261227-rock-en-familia-christmas-part",
    "date": "2026-12-27",
    "date_end": null,
@@ -215,6 +345,19 @@
    "genre": "rock-punk",
    "price": null,
    "url": "https://www.notikumi.com/2026/12/27/rock-en-familia-christmas-party-madrid",
+   "pick": false
+  },
+  {
+   "id": "e-20261227-martin-tn-solo-chsx-vermu-acus",
+   "date": "2026-12-27",
+   "date_end": null,
+   "time": "12:30",
+   "title": "Martin TN Solo + CHSX · vermú acústico",
+   "venue": "Fun House",
+   "type": "misa",
+   "genre": "rock-punk",
+   "price": "8 € · 10 € taquilla",
+   "url": "https://www.funhousemusicbar.com/conciertos/martin-tn-solo-chsx/",
    "pick": false
   },
   {
@@ -244,6 +387,19 @@
    "pick": false
   },
   {
+   "id": "e-20261228-gunter-de-todo-menos-inocentes",
+   "date": "2026-12-28",
+   "date_end": null,
+   "time": "20:30",
+   "title": "Günter · De todo menos inocentes",
+   "venue": "Fun House",
+   "type": "misa",
+   "genre": null,
+   "price": "Gratis",
+   "url": "https://www.funhousemusicbar.com/conciertos/gunter/",
+   "pick": false
+  },
+  {
    "id": "e-20261228-perri-xmas-galerias-menospreci",
    "date": "2026-12-28",
    "date_end": null,
@@ -270,6 +426,45 @@
    "pick": false
   },
   {
+   "id": "e-20261229-robert-james-and-the-hurricane",
+   "date": "2026-12-29",
+   "date_end": null,
+   "time": "21:30",
+   "title": "Robert James and the Hurricanes",
+   "venue": "Honky Tonk",
+   "type": "misa",
+   "genre": "otros",
+   "price": "11 €",
+   "url": "https://clubhonky.com/programacion/robert-james-and-the-hurricanes/",
+   "pick": false
+  },
+  {
+   "id": "e-20261229-acid-jam",
+   "date": "2026-12-29",
+   "date_end": null,
+   "time": "23:30",
+   "title": "Acid Jam",
+   "venue": "El Intruso",
+   "type": "misa",
+   "genre": "otros",
+   "price": "Gratis",
+   "url": "https://conciertos.club/madrid/conciertos/126353-acid-jam/1798583400",
+   "pick": false
+  },
+  {
+   "id": "e-20261229-after-church-open-mic",
+   "date": "2026-12-29",
+   "date_end": null,
+   "time": "23:30",
+   "title": "After Church Open Mic",
+   "venue": "Honky Tonk",
+   "type": "misa",
+   "genre": "otros",
+   "price": "Gratis",
+   "url": "https://clubhonky.com/programacion/after-church-open-mic-202612-5/",
+   "pick": false
+  },
+  {
    "id": "e-20261230-especial-anual-ramones-edicion",
    "date": "2026-12-30",
    "date_end": null,
@@ -293,6 +488,32 @@
    "genre": "rock-punk",
    "price": "15 € · 18 € taquilla",
    "url": "https://conciertos.club/madrid/conciertos/134032-los-imposibles",
+   "pick": false
+  },
+  {
+   "id": "e-20261231-queimada-de-fin-de-ano-en-el-m",
+   "date": "2026-12-31",
+   "date_end": null,
+   "time": "18:30",
+   "title": "Queimada de fin de año en El Mono VK",
+   "venue": "El Mono VK",
+   "type": "vigilia",
+   "genre": "rock-punk",
+   "price": null,
+   "url": "https://losmejoresrock.com/el-mono-vk-ven-a-vallecas-a-calentar-la-nochebuena-y-la-nochevieja/",
+   "pick": false
+  },
+  {
+   "id": "e-20270101-nochevieja-pastos-gansos",
+   "date": "2027-01-01",
+   "date_end": null,
+   "time": "00:30",
+   "title": "Nochevieja · Pastos Gansos",
+   "venue": "Honky Tonk",
+   "type": "vigilia",
+   "genre": "otros",
+   "price": "20 € con copa",
+   "url": "https://clubhonky.com/programacion/pastos-gansos-202612/",
    "pick": false
   },
   {
@@ -335,6 +556,19 @@
    "pick": false
   },
   {
+   "id": "e-20270101-nochevieja-nochevieja-en-el-wu",
+   "date": "2027-01-01",
+   "date_end": null,
+   "time": "01:00",
+   "title": "Nochevieja · Nochevieja en el Wurli",
+   "venue": "Wurlitzer Ballroom",
+   "type": "vigilia",
+   "genre": "rock-punk",
+   "price": "Gratis",
+   "url": "https://wurlitzerballroom.com/concierto/nochevieja-wurli-2026-12-31",
+   "pick": false
+  },
+  {
    "id": "e-20270102-sex-museum",
    "date": "2027-01-02",
    "date_end": null,
@@ -361,6 +595,32 @@
    "pick": false
   },
   {
+   "id": "e-20270102-festival-transgresivo-tributo",
+   "date": "2027-01-02",
+   "date_end": null,
+   "time": "22:00",
+   "title": "Festival Transgresivo · tributo a Platero y Tú y Extremoduro",
+   "venue": "Sala Ego (Alcalá de Henares)",
+   "type": "misa",
+   "genre": "rock-punk",
+   "price": "Desde 15 €",
+   "url": "https://www.taquilla.com/alcala-de-henares/ego-events-alcala-de-henares",
+   "pick": false
+  },
+  {
+   "id": "e-20270102-blues-a-tres-bandas-ii-blue-po",
+   "date": "2027-01-02",
+   "date_end": null,
+   "time": "22:30",
+   "title": "Blues a Tres Bandas II: Blue Poison + The Fade Out + Air Blues",
+   "venue": "Sala Clamores",
+   "type": "misa",
+   "genre": "otros",
+   "price": "16,50 €",
+   "url": "https://www.laganzua.net/conciertos/blue-poison-the-fade-out-air-blues-madrid-1018391",
+   "pick": false
+  },
+  {
    "id": "e-20270102-hans-baldung-grien",
    "date": "2027-01-02",
    "date_end": "2027-03-07",
@@ -372,6 +632,71 @@
    "price": "15 € · -50 % L–S 18–20, D 17–19",
    "url": "https://www.madridcitytourism.com/agenda/hans-baldung-grien-museo-prado",
    "pick": true
+  },
+  {
+   "id": "e-20270103-rockets-blues-band-six-vice",
+   "date": "2027-01-03",
+   "date_end": null,
+   "time": "13:00",
+   "title": "Rockets Blues Band + Six Vice",
+   "venue": "Sala Rockville",
+   "type": "misa",
+   "genre": "rock-punk",
+   "price": "8 € · 10 € taquilla",
+   "url": "https://rockville.es/rockets-blues-band-six-vice/",
+   "pick": false
+  },
+  {
+   "id": "e-20270105-micky-y-los-colosos-del-ritmo",
+   "date": "2027-01-05",
+   "date_end": null,
+   "time": "21:00",
+   "title": "Micky y los Colosos del Ritmo · Noche de Reyes",
+   "venue": "Fun House",
+   "type": "misa",
+   "genre": "rock-punk",
+   "price": "17 € · 20 € taquilla",
+   "url": "https://www.funhousemusicbar.com/conciertos/micky-y-los-colosos/",
+   "pick": false
+  },
+  {
+   "id": "e-20270105-pogofest-iv-placa-menerva",
+   "date": "2027-01-05",
+   "date_end": null,
+   "time": "21:00",
+   "title": "PogoFest IV: Placa + Menerva",
+   "venue": "Wurlitzer Ballroom",
+   "type": "misa",
+   "genre": "rock-punk",
+   "price": "10 € taquilla",
+   "url": "https://wurlitzerballroom.com/concierto/placa-menerva-2026-01-05",
+   "pick": false
+  },
+  {
+   "id": "e-20270105-rockin-kings-junior-marvel-joh",
+   "date": "2027-01-05",
+   "date_end": null,
+   "time": "21:00",
+   "title": "Rockin Kings: Junior Marvel + Johnnie Velasco",
+   "venue": "Sala Rockville",
+   "type": "misa",
+   "genre": "rock-punk",
+   "price": "25 € anticipada",
+   "url": "https://rockville.es/rockin-kings-junior-marvel-johnnie-velasco/",
+   "pick": false
+  },
+  {
+   "id": "e-20270106-pogofest-iv-babylon-marx-ha-mu",
+   "date": "2027-01-06",
+   "date_end": null,
+   "time": "21:00",
+   "title": "PogoFest IV: Babylon + Marx Ha Muerto",
+   "venue": "Wurlitzer Ballroom",
+   "type": "misa",
+   "genre": "rock-punk",
+   "price": "10 € taquilla",
+   "url": "https://wurlitzerballroom.com/concierto/babylon-marx-ha-muerto-2026-01-06",
+   "pick": false
   },
   {
    "id": "e-20270107-3chords-and-the-shout-superpez",
@@ -400,6 +725,32 @@
    "pick": false
   },
   {
+   "id": "e-20270107-pogofest-iv-pagafantas-grupo-s",
+   "date": "2027-01-07",
+   "date_end": null,
+   "time": "21:00",
+   "title": "PogoFest IV: Pagafantas + grupo sorpresa",
+   "venue": "Wurlitzer Ballroom",
+   "type": "misa",
+   "genre": "rock-punk",
+   "price": "10 € taquilla",
+   "url": "https://wurlitzerballroom.com/concierto/pagafantas-grupo-sorpresa-2026-01-07",
+   "pick": false
+  },
+  {
+   "id": "e-20270108-adrian-vandenberg",
+   "date": "2027-01-08",
+   "date_end": null,
+   "time": "20:00",
+   "title": "Adrian Vandenberg + Tabü",
+   "venue": "Revi Live",
+   "type": "misa",
+   "genre": "metal",
+   "price": "desde 33 €",
+   "url": "https://mutick.com/e/entradas-adrian-vandenberg-en-madrid",
+   "pick": false
+  },
+  {
    "id": "e-20270108-carolina-durante-fin-de-la-ave",
    "date": "2027-01-08",
    "date_end": null,
@@ -423,6 +774,19 @@
    "genre": "rock-punk",
    "price": "10 € · 12 € taquilla",
    "url": "https://rockville.es/the-ella-speed-reaction-pop-robinson/",
+   "pick": false
+  },
+  {
+   "id": "e-20270108-captains",
+   "date": "2027-01-08",
+   "date_end": null,
+   "time": "21:00",
+   "title": "Captains",
+   "venue": "Wurlitzer Ballroom",
+   "type": "misa",
+   "genre": "rock-punk",
+   "price": "18 €",
+   "url": "https://wurlitzerballroom.com/concierto/captains-2026-12-08",
    "pick": false
   },
   {
@@ -478,6 +842,19 @@
    "pick": false
   },
   {
+   "id": "e-20270109-estutu-asinus-sot-fitoskins",
+   "date": "2027-01-09",
+   "date_end": null,
+   "time": "19:30",
+   "title": "Estutu + Asinus + Söt + Fitoskins",
+   "venue": "Sala La Trinchera",
+   "type": "misa",
+   "genre": "rock-punk",
+   "price": null,
+   "url": "https://primeralineavkbar.com/index.php/trinchera/",
+   "pick": false
+  },
+  {
    "id": "e-20270109-teksuo-endwalker",
    "date": "2027-01-09",
    "date_end": null,
@@ -504,6 +881,19 @@
    "pick": false
   },
   {
+   "id": "e-20270109-anti-guays-20-anos",
+   "date": "2027-01-09",
+   "date_end": null,
+   "time": "21:00",
+   "title": "Anti Guays · 20 años",
+   "venue": "Wurlitzer Ballroom",
+   "type": "misa",
+   "genre": "rock-punk",
+   "price": "15 € taquilla",
+   "url": "https://wurlitzerballroom.com/concierto/20-anos-de-anti-guays-2027-01-09",
+   "pick": false
+  },
+  {
    "id": "e-20270109-titeres",
    "date": "2027-01-09",
    "date_end": null,
@@ -514,6 +904,19 @@
    "genre": "rock-punk",
    "price": "12 € · 15 € taquilla",
    "url": "https://rockville.es/titeres/",
+   "pick": false
+  },
+  {
+   "id": "e-20270109-rea-metal-live-ii-mercurio-aeo",
+   "date": "2027-01-09",
+   "date_end": null,
+   "time": null,
+   "title": "REA Metal Live II: Mercurio + Aeolian + Predicador",
+   "venue": "Revi Space",
+   "type": "misa",
+   "genre": "metal",
+   "price": "17 € · 23 € taquilla",
+   "url": "https://conciertos.revi.live/",
    "pick": false
   },
   {
@@ -530,6 +933,19 @@
    "pick": false
   },
   {
+   "id": "e-20270113-jam-session-suena-tetuan",
+   "date": "2027-01-13",
+   "date_end": null,
+   "time": "20:30",
+   "title": "Jam session: Suena Tetuán",
+   "venue": "Sala Rockville",
+   "type": "misa",
+   "genre": "rock-punk",
+   "price": "6 € · 7 € taquilla",
+   "url": "https://rockville.es/jam-session-suena-tetuan/",
+   "pick": false
+  },
+  {
    "id": "e-20270114-candypuke-darkvald-walo",
    "date": "2027-01-14",
    "date_end": null,
@@ -540,6 +956,19 @@
    "genre": "rock-punk",
    "price": "Gratis",
    "url": "https://rockville.es/candypuke-darkvald-walo/",
+   "pick": false
+  },
+  {
+   "id": "e-20270115-morrigan-fest-celtibeerian-cue",
+   "date": "2027-01-15",
+   "date_end": null,
+   "time": "19:30",
+   "title": "Morrigan Fest: Celtibeerian + Cuélebre + Profecía",
+   "venue": "Revi Live",
+   "type": "misa",
+   "genre": "metal",
+   "price": "18 € + gastos · 23 € taquilla",
+   "url": "https://bipbipticket.com/home/morrigan",
    "pick": false
   },
   {
@@ -569,6 +998,32 @@
    "pick": false
   },
   {
+   "id": "e-20270115-ignite",
+   "date": "2027-01-15",
+   "date_end": null,
+   "time": null,
+   "title": "Ignite + Maldita + Pit Beef",
+   "venue": "Sala Nazca",
+   "type": "misa",
+   "genre": "rock-punk",
+   "price": null,
+   "url": "https://tickets.hfmncrew.com/web/?item=63388&menu=1162&pagina=entradas&siteID=hfmncrew",
+   "pick": false
+  },
+  {
+   "id": "e-20270116-arendel-vertebrae-disonant",
+   "date": "2027-01-16",
+   "date_end": null,
+   "time": "20:00",
+   "title": "Arendel + Vertebrae + Disonant",
+   "venue": "Sala Silikona",
+   "type": "misa",
+   "genre": "metal",
+   "price": "12 € · 15 € taquilla",
+   "url": "https://entradium.com/events/arendel-vertebrae-disonant",
+   "pick": false
+  },
+  {
    "id": "e-20270116-suicide-commando-40th-annivers",
    "date": "2027-01-16",
    "date_end": null,
@@ -592,6 +1047,19 @@
    "genre": "metal",
    "price": "38 €",
    "url": "https://www.wagon.live/",
+   "pick": false
+  },
+  {
+   "id": "e-20270116-bovivan-los-recortables",
+   "date": "2027-01-16",
+   "date_end": null,
+   "time": "21:00",
+   "title": "Boviván + Los Recortables",
+   "venue": "Sala Rockville",
+   "type": "misa",
+   "genre": "rock-punk",
+   "price": "10 € anticipada",
+   "url": "https://rockville.es/bovivan-los-recortables/",
    "pick": false
   },
   {
@@ -634,6 +1102,19 @@
    "pick": false
   },
   {
+   "id": "e-20270119-dynamite-shakers-kinki-boys",
+   "date": "2027-01-19",
+   "date_end": null,
+   "time": "20:00",
+   "title": "Dynamite Shakers + Kinki Boys",
+   "venue": "Sala El Sol",
+   "type": "misa",
+   "genre": "rock-punk",
+   "price": "22 € + gastos · 27 € taquilla",
+   "url": "https://salaelsol.com/eventos/dynamite-shakers/",
+   "pick": false
+  },
+  {
    "id": "e-20270119-muse-the-wow-signal-europa-tou",
    "date": "2027-01-19",
    "date_end": null,
@@ -657,6 +1138,32 @@
    "genre": "rock-punk",
    "price": "desde 79,50 €",
    "url": "https://www.ticketmaster.es/event/muse-the-wow-signal-europa-tour-entradas/398294606",
+   "pick": false
+  },
+  {
+   "id": "e-20270120-siblings-rock-jam",
+   "date": "2027-01-20",
+   "date_end": null,
+   "time": "20:30",
+   "title": "Siblings Rock Jam",
+   "venue": "Sala Rockville",
+   "type": "misa",
+   "genre": "rock-punk",
+   "price": "Gratis",
+   "url": "https://rockville.es/siblings-rock-jam/",
+   "pick": false
+  },
+  {
+   "id": "e-20270122-orden-ogan-ensiferum",
+   "date": "2027-01-22",
+   "date_end": null,
+   "time": "19:00",
+   "title": "Orden Ogan + Ensiferum + Angus McSix",
+   "venue": "Sala Mon Live",
+   "type": "misa",
+   "genre": "metal",
+   "price": "35 €",
+   "url": "https://www.getrock.es/conciertos/orden-ogan/madrid-2027",
    "pick": false
   },
   {
@@ -686,6 +1193,58 @@
    "pick": false
   },
   {
+   "id": "e-20270122-spheres-altamira-lost-in-my-pe",
+   "date": "2027-01-22",
+   "date_end": null,
+   "time": "21:00",
+   "title": "Spheres + Altamira + Lost in my Perception",
+   "venue": "Revi Space",
+   "type": "misa",
+   "genre": "metal",
+   "price": null,
+   "url": "https://conciertos.revi.live/",
+   "pick": false
+  },
+  {
+   "id": "e-20270122-la-lenera-tributo-a-leno",
+   "date": "2027-01-22",
+   "date_end": null,
+   "time": "21:30",
+   "title": "La Leñera · tributo a Leño",
+   "venue": "Sala Rockville",
+   "type": "misa",
+   "genre": "rock-punk",
+   "price": "12 € · 15 € taquilla",
+   "url": "https://rockville.es/la-lenera-tributo-a-leno/",
+   "pick": false
+  },
+  {
+   "id": "e-20270123-astray-valley-heleven-kubika",
+   "date": "2027-01-23",
+   "date_end": null,
+   "time": "19:30",
+   "title": "Astray Valley + Heleven + Kubika",
+   "venue": "Revi Live",
+   "type": "misa",
+   "genre": "metal",
+   "price": "15 € + gastos · 20 € taquilla",
+   "url": "https://conciertos.revi.live/",
+   "pick": false
+  },
+  {
+   "id": "e-20270123-monigo-zuriak-desorden",
+   "date": "2027-01-23",
+   "date_end": null,
+   "time": "20:00",
+   "title": "Moñigo + Zuriak + Desorden",
+   "venue": "Sala La Trinchera",
+   "type": "misa",
+   "genre": "rock-punk",
+   "price": "desde 10 €",
+   "url": "https://primeralineavkbar.com/index.php/trinchera/",
+   "pick": false
+  },
+  {
    "id": "e-20270123-dead-poet-society",
    "date": "2027-01-23",
    "date_end": null,
@@ -712,6 +1271,45 @@
    "pick": false
   },
   {
+   "id": "e-20270123-fine-and-mellow-blues-night",
+   "date": "2027-01-23",
+   "date_end": null,
+   "time": "21:00",
+   "title": "Fine and Mellow Blues Night",
+   "venue": "Big Mama Ballroom",
+   "type": "misa",
+   "genre": "otros",
+   "price": null,
+   "url": "https://bigmamaballroom.com/programacion/",
+   "pick": false
+  },
+  {
+   "id": "e-20270123-los-enemigos",
+   "date": "2027-01-23",
+   "date_end": null,
+   "time": "21:00",
+   "title": "Los Enemigos",
+   "venue": "La Riviera",
+   "type": "misa",
+   "genre": "rock-punk",
+   "price": "Entradas agotadas",
+   "url": "https://inverfest.com/conciertos/los-enemigos-2027-01-23/",
+   "pick": false
+  },
+  {
+   "id": "e-20270124-death-to-the-pilgrim-rock-alte",
+   "date": "2027-01-24",
+   "date_end": null,
+   "time": "13:00",
+   "title": "Death to the Pilgrim · rock alternativo de los 90",
+   "venue": "Sala Rockville",
+   "type": "misa",
+   "genre": "rock-punk",
+   "price": "8 € anticipada",
+   "url": "https://rockville.es/death-to-the-pilgrim/",
+   "pick": false
+  },
+  {
    "id": "e-20270124-u-d-o-striker",
    "date": "2027-01-24",
    "date_end": null,
@@ -722,6 +1320,19 @@
    "genre": "metal",
    "price": "35 €",
    "url": "https://www.madnesslive.es/es/conciertos-en-madrid/1990-comprar-entrada-udo-striker-madrid.html",
+   "pick": false
+  },
+  {
+   "id": "e-20270124-los-enemigos-segunda-fecha",
+   "date": "2027-01-24",
+   "date_end": null,
+   "time": "20:00",
+   "title": "Los Enemigos (segunda fecha)",
+   "venue": "La Riviera",
+   "type": "misa",
+   "genre": "rock-punk",
+   "price": null,
+   "url": "https://inverfest.com/conciertos/los-enemigos-2027-01-23/",
    "pick": false
   },
   {
@@ -751,6 +1362,45 @@
    "pick": false
   },
   {
+   "id": "e-20270129-editors",
+   "date": "2027-01-29",
+   "date_end": null,
+   "time": "20:00",
+   "title": "Editors",
+   "venue": "La Riviera",
+   "type": "misa",
+   "genre": "oscuro",
+   "price": "40 €",
+   "url": "https://feverup.com/m/601756",
+   "pick": false
+  },
+  {
+   "id": "e-20270129-avalanch-argion",
+   "date": "2027-01-29",
+   "date_end": null,
+   "time": "21:00",
+   "title": "Avalanch + Argion",
+   "venue": "Sala Mon Live",
+   "type": "misa",
+   "genre": "metal",
+   "price": "27 € + gastos · 35 € taquilla",
+   "url": "https://movingtickets.com/Entradas-Avalanch-Argion-concierto-Sala-Mon-Madrid/",
+   "pick": false
+  },
+  {
+   "id": "e-20270129-los-nikis-de-la-pradera",
+   "date": "2027-01-29",
+   "date_end": null,
+   "time": "21:00",
+   "title": "Los Nikis de la Pradera",
+   "venue": "Sala El Sol",
+   "type": "misa",
+   "genre": "rock-punk",
+   "price": null,
+   "url": "https://inverfest.com/conciertos/los-nikis-de-la-pradera-2027-01-29/",
+   "pick": false
+  },
+  {
    "id": "e-20270130-masters-of-rock-xl-festival-de",
    "date": "2027-01-30",
    "date_end": null,
@@ -777,6 +1427,32 @@
    "pick": false
   },
   {
+   "id": "e-20270130-prince-daddy-the-hyena-yawners",
+   "date": "2027-01-30",
+   "date_end": null,
+   "time": "20:00",
+   "title": "Prince Daddy & The Hyena + Yawners",
+   "venue": "Sala El Sol",
+   "type": "misa",
+   "genre": "rock-punk",
+   "price": "20 €",
+   "url": "https://inverfest.com/conciertos/yawners-prince-daddy-and-the-hyenas-2027-01-30/",
+   "pick": false
+  },
+  {
+   "id": "e-20270130-salduie-fin-de-gira",
+   "date": "2027-01-30",
+   "date_end": null,
+   "time": "20:15",
+   "title": "Salduie · fin de gira",
+   "venue": "Revi Live",
+   "type": "misa",
+   "genre": "metal",
+   "price": "22 € · 25 € taquilla",
+   "url": "https://conciertos.revi.live/",
+   "pick": false
+  },
+  {
    "id": "e-20270130-motley-queens-tributo-a-motley",
    "date": "2027-01-30",
    "date_end": null,
@@ -787,6 +1463,19 @@
    "genre": "otros",
    "price": "10 € · 14 € taquilla",
    "url": "https://rockville.es/motley-queens-tributo-motley-crue/",
+   "pick": false
+  },
+  {
+   "id": "e-20270130-aeterna-temblores",
+   "date": "2027-01-30",
+   "date_end": null,
+   "time": null,
+   "title": "AETERNA · «Temblores»",
+   "venue": "mk2 Cine Paz",
+   "type": "arte-sacro",
+   "genre": null,
+   "price": null,
+   "url": "https://www.cinepazmadrid.es/es/evento/455/aeterna",
    "pick": false
   },
   {
@@ -803,6 +1492,19 @@
    "pick": false
   },
   {
+   "id": "e-20270131-restraining-order-triple-amena",
+   "date": "2027-01-31",
+   "date_end": null,
+   "time": "20:00",
+   "title": "Restraining Order + Triple Amenaza + Frontal",
+   "venue": "Wurlitzer Ballroom",
+   "type": "misa",
+   "genre": "rock-punk",
+   "price": "12 € · 15 € taquilla",
+   "url": "https://tickety.es/event/restraining-order-usa-triple-amenaza-colombia-frontal-madrid-31-enero-2027",
+   "pick": false
+  },
+  {
    "id": "e-20270203-the-ocean-a-a-williams",
    "date": "2027-02-03",
    "date_end": null,
@@ -813,6 +1515,19 @@
    "genre": "metal",
    "price": "35 €",
    "url": "https://www.madnesslive.es/es/conciertos-en-madrid/2075-comprar-entrada-the-ocean-aa-williams-madrid.html",
+   "pick": false
+  },
+  {
+   "id": "e-20270203-cutrecon-16",
+   "date": "2027-02-03",
+   "date_end": "2027-02-07",
+   "time": null,
+   "title": "CutreCon 16",
+   "venue": "mk2 Cine Paz, mk2 Palacio de Hielo y UCM",
+   "type": "procesion",
+   "genre": null,
+   "price": "Abono 80 € · fin de semana 65 €",
+   "url": "https://www.moviementarios.com/cutrecon-16-2027/",
    "pick": false
   },
   {
