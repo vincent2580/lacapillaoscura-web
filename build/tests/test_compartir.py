@@ -99,11 +99,21 @@ def test_summons_offers_every_plan_ahead(tmp_path):
     assert {o[0] for o in opts} == {i for i, e in events.items() if (e["date_end"] or e["date"]) >= TODAY}
     for i, title, _, when, _ in opts:
         assert html.unescape(title) == events[i]["title"]
-        assert when.startswith("cualquier día hasta el " if events[i]["date_end"] not in (None, events[i]["date"]) else "el ")
+        assert when.startswith("cualquier día hasta el " if events[i]["date_end"] not in (None, events[i]["date"])
+                               else ("el ", "la noche del "))
     assert "date_end" not in page and page.index("Esta semana") < page.index("Varios días")
     agenda = _page(out, "agenda/index.html")
     linked = set(re.findall(r'href="/citacion/#e-([^"]+)"', agenda))
     assert {o[0] for o in opts} <= linked
+
+
+def test_summons_names_the_night():
+    import build
+    say = lambda date, time: build.summons_when({"date": date, "time": time})
+    assert say("2026-12-26", "23:59") == "el sábado 26 de diciembre a las 23:59"
+    assert say("2026-12-25", "01:00") == "la noche del jueves 24 de diciembre a la 01:00"
+    assert say("2027-01-01", "00:30") == "la noche del jueves 31 de diciembre a las 00:30"
+    assert say("2026-12-26", None) == "el sábado 26 de diciembre"
 
 
 def test_pictures_are_drawn_here_and_nothing_is_sent(tmp_path):
@@ -120,7 +130,7 @@ def test_pictures_are_drawn_here_and_nothing_is_sent(tmp_path):
 
 def test_recap_year_and_season(tmp_path):
     for day, year, on_home in (("2026-12-23", 2026, False), ("2026-12-28", 2026, True), ("2027-01-05", 2026, True),
-                               ("2027-01-10", 2026, False), ("2027-02-10", 2027, False)):
+                               ("2027-01-10", 2026, True), ("2027-01-11", 2026, False), ("2027-02-10", 2027, False)):
         r, out = run_build(tmp_path, base_site(), out_name=day, extra=("--today", day, "--allow-empty"))
         assert r.returncode == 0, r.stderr
         assert f"Mis misas de {year}" in _page(out, "mis-misas/index.html"), day

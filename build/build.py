@@ -249,12 +249,15 @@ def share_bits(e, site):
 
 
 def summons_when(e):
-    """«a comparecer …» of /citacion/: 'el sábado 26 de diciembre a las 23:59' / 'cualquier día hasta el 7 de marzo'."""
-    d, de = d_(e["date"]), d_(e.get("date_end"))
+    """«a comparecer …» of /citacion/: 'el sábado 26 de diciembre a las 23:59' / 'la noche del jueves 24 de diciembre a la
+    01:00' (small hours) / 'cualquier día hasta el 7 de marzo'."""
+    d, de, time = d_(e["date"]), d_(e.get("date_end")), e.get("time")
     if de and de != d:
         return f"cualquier día hasta el {de.day} de {MONTHS_LONG[de.month - 1]}"
-    return (f"el {pb.DAYS_LOWER[d.weekday()]} {d.day} de {MONTHS_LONG[d.month - 1]}"
-            + (f" a las {e['time']}" if e.get("time") else ""))
+    late = small_hours(e)
+    d -= dt.timedelta(days=late)
+    return (f"{'la noche del' if late else 'el'} {pb.DAYS_LOWER[d.weekday()]} {d.day} de {MONTHS_LONG[d.month - 1]}"
+            + (f" a la{'' if time.startswith('01') else 's'} {time}" if time else ""))
 
 
 def summons_plans(upcoming, today):
@@ -567,7 +570,7 @@ def main():
                           ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
     # «Mis misas de <año>»: December and January talk about the year that ends, the rest of the year about this one
     recap_year = (today - dt.timedelta(days=31)).year
-    recap_season = (today.month, today.day) >= (12, 26) or (today.month, today.day) <= (1, 6)
+    recap_season = (today.month, today.day) >= (12, 26) or (today.month, today.day) <= (1, 10)
     next_week = ag["weeks"][1] if len(ag["weeks"]) > 1 else None
     # ... and the week's own plans under the picks, soonest first (at most HOME_MORE), so a quiet week never leaves
     # the card half empty; when fewer than 3 are left this week, next week's first plans follow under their own label
