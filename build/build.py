@@ -630,7 +630,7 @@ def main():
     for sub in ("fonts", "img", "vendor"):
         shutil.copytree(HERE / "static" / sub, out / "assets" / sub)
     for f in ("site.css", "papel.css", "agenda.js", "inicio.js", "lco.js", "templos.js", "lienzo.js", "citacion.js",
-              "mis-misas.js", "lco-mark.svg", "favicon.svg"):
+              "mis-misas.js", "lco-mark.svg", "lco-mark-papel.svg", "lco-simbolo.svg", "favicon.svg", "apple-touch-icon.png"):
         shutil.copy2(HERE / "static" / f, out / "assets" / f)
     if hoja:  # only what due articles use: future articles stay off the server until their time
         (out / "assets" / "hoja").mkdir()

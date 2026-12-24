@@ -5,8 +5,8 @@ window.LCO = (function () {
   "use strict";
   var doc = document;
   var L = {
-    P: "\"Pirata One\",Georgia,serif", B: "\"Barlow Condensed\",\"Arial Narrow\",sans-serif", G: "\"EB Garamond\",Georgia,serif",
-    INK: "#14110F", BONE: "#E8DFCB", RED: "#9E1C20", W: 1080
+    P: "\"LCO Gotica\",Georgia,serif", B: "\"Barlow Condensed\",\"Arial Narrow\",sans-serif", G: "\"EB Garamond\",Georgia,serif",
+    INK: "#14110F", BONE: "#E8DFCB", RED: "#B3161B", W: 1080
   };
   L.font = function (weight, family) { return function (size) { return weight + " " + size + "px " + family; }; };
   L.title = L.font(400, L.P); L.bold = L.font(800, L.B); L.semi = L.font(700, L.B); L.text = L.font(400, L.G);
@@ -83,15 +83,11 @@ window.LCO = (function () {
     if (line.length) flush();
     return y;
   };
-  L.mark = function (c, x, y, h, color) {
+  // the mark for paper: ink letters, red flame
+  L.mark = function (c, x, y, h) {
     if (!L.logo) return 0;
-    var w = Math.round(h * L.logo.width / L.logo.height), k = doc.createElement("canvas"), q = k.getContext("2d");
-    k.width = w; k.height = h;
-    q.drawImage(L.logo, 0, 0, w, h);
-    q.globalCompositeOperation = "source-in";
-    q.fillStyle = color;
-    q.fillRect(0, 0, w, h);
-    c.drawImage(k, x, y);
+    var w = Math.round(h * L.logo.width / L.logo.height);
+    c.drawImage(L.logo, x, y, w, h);
     return w;
   };
   // rubber stamp, its right end at (x, y)

@@ -543,7 +543,7 @@ def sitemap(paths, site, lastmod):
 
 
 # ---------------------------------------------------------------- share card (og:image) with Pillow
-BONE, BLACK, RED, ASH = (237, 230, 214), (11, 10, 9), (166, 30, 34), (163, 156, 144)
+BONE, BLACK, RED, ASH = (237, 230, 214), (11, 10, 9), (196, 22, 28), (163, 156, 144)
 
 
 def _font(name, size):
@@ -598,10 +598,10 @@ def og_card(a, out_path):
     else:
         im = Image.new("RGB", (W, H), BLACK)
         glow = Image.new("RGB", (W, H), BLACK)
-        ImageDraw.Draw(glow).ellipse((620, -360, 1500, 380), fill=(120, 22, 25))
+        ImageDraw.Draw(glow).ellipse((620, -360, 1500, 380), fill=(142, 16, 20))
         im = glow.filter(ImageFilter.GaussianBlur(120))
         word = cv.get("word") or a["stamp"]
-        big = _font("pirata-one.woff2", 300)
+        big = _font("lco-gotica.woff2", 300)
         layer = Image.new("L", (W, H))
         ImageDraw.Draw(layer).text((W - 40, -40), word, font=big, fill=36, anchor="ra")
         im = Image.composite(Image.new("RGB", (W, H), BONE), im, layer)
@@ -614,9 +614,9 @@ def og_card(a, out_path):
     _spaced(ImageDraw.Draw(st), (20, 9), label, sf, BONE, 4)
     st = st.rotate(1.5, resample=Image.BICUBIC, expand=True)
     im.paste(st, (64, 58), st)
-    # title (Pirata One, 3 lines max)
+    # title (LCO Gotica, 3 lines max)
     for size in (104, 96, 88, 80, 72, 64, 58):
-        tf = _font("pirata-one.woff2", size)
+        tf = _font("lco-gotica.woff2", size)
         lines = _wrap(d, a["title"], tf, W - 140)
         if len(lines) <= 3:
             break
@@ -627,7 +627,7 @@ def og_card(a, out_path):
         y += lh
     # foot: red rule + name + address
     d.rectangle((64, H - 70, 104, H - 66), fill=RED)
-    nf = _font("pirata-one.woff2", 38)
+    nf = _font("lco-gotica.woff2", 38)
     d.text((118, H - 92), "La Capilla Oscura", font=nf, fill=BONE)
     af = _font("barlow-condensed-700.woff2", 26)
     x = 118 + d.textlength("La Capilla Oscura", font=nf) + 18

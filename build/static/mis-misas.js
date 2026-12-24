@@ -25,7 +25,7 @@
     var H = 1920, x = 112, w = L.W - 2 * x, top = 150, h = 1580, px = 64, iw = w - 2 * px;
     cv.width = L.W; cv.height = H;
     var g = c.createLinearGradient(0, 0, 0, H);
-    g.addColorStop(0, "#A61E22"); g.addColorStop(1, "#7F1519");
+    g.addColorStop(0, "#C4161C"); g.addColorStop(1, "#951115");
     c.fillStyle = g;
     c.fillRect(0, 0, L.W, H);
     c.save();
@@ -68,7 +68,7 @@
     if (raw) { c.font = L.title(268); c.fillText(String(n), x + w - px, y); } else c.fillRect(x + w - px - 300, y + 4, 300, 5);
     c.textAlign = "left";
     if (raw) L.stamp(c, rank(n).toUpperCase(), x + w - px + 10, y + 128, 84, iw - 70);
-    var my = top + h - 134, mw = L.mark(c, x + px, my, 78, L.INK);
+    var my = top + h - 134, mw = L.mark(c, x + px, my, 78);
     c.fillStyle = L.INK;
     c.font = L.semi(34);
     c.fillText("lacapillaoscura.es/mis-misas", x + px + (mw ? mw + 18 : 0), my + 70);

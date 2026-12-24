@@ -21,7 +21,7 @@ DOC_DESC = "Recomendaciones de La Capilla Oscura · https://lacapillaoscura.es/t
 FILE_STEM = "LCO-Templos-Madrid"
 # kind -> (singular label, KML folder name, colour #RRGGBB = the site's map pins)
 KIND_META = {
-    "sala": ("Sala", "Salas", "#D83A3F"),
+    "sala": ("Sala", "Salas", "#D8242B"),
     "club": ("Club", "Clubs", "#9B7FD6"),
     "bar": ("Bar", "Bares", "#D6A43E"),
     "tienda": ("Tienda de discos", "Tiendas", "#46B3A5"),

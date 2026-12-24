@@ -1,6 +1,6 @@
 /* La Capilla Oscura · paper objects: the ticket of Inicio, the summons and the year's recap (/citacion/, /mis-misas/).
    Bone paper, black ink, red stamp: the same printed matter as the Instagram pieces. */
-:root{--paper:#E8DFCB;--ink:#14110F;--stamp:#9E1C20;
+:root{--paper:#E8DFCB;--ink:#14110F;
   --fleck:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='220' height='220'><filter id='p'><feTurbulence type='fractalNoise' baseFrequency='.75' numOctaves='3' seed='4' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .08  0 0 0 0 .06  0 0 0 0 .05  0 0 0 -6 2.35'/></filter><rect width='100%' height='100%' filter='url(%23p)' opacity='.22'/></svg>")}
 
 /* ---------- the ticket */
@@ -33,7 +33,7 @@
 .obj-t{font:400 clamp(54px,13vw,84px)/.86 var(--display);margin-bottom:10px}
 .c-cita{background:var(--fleck),var(--paper);color:var(--ink);border-color:var(--paper)}
 .c-cita .obj-t{border-top:6px double var(--ink);padding-top:14px}
-.c-recap{background:linear-gradient(180deg,#a61e22,#8b171b);border-color:var(--red)}
+.c-recap{background:linear-gradient(180deg,#c4161c,#a41217);border-color:var(--red)}
 .c-recap .btn{background:var(--bone);border-color:var(--bone);color:var(--black)}
 .c-recap .btn:hover{background:var(--black);border-color:var(--black);color:var(--bone)}
 @media (min-width:1040px){.c-cita,.c-recap{grid-column:span 6}}

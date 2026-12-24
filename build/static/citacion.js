@@ -62,7 +62,7 @@
     });
     L.stamp(c, "SIN EXCUSAS", x + w - 6, story ? Math.max(y + 96, 1400) : Math.max(y + 52, 1150), story ? 112 : 84, 560);
     c.fillStyle = L.INK;
-    var my = H - (story ? 300 : 146), mw = L.mark(c, x, my, 92, L.INK);
+    var my = H - (story ? 300 : 146), mw = L.mark(c, x, my, 92);
     c.font = L.semi(36);
     c.fillText("lacapillaoscura.es/citacion", x + (mw ? mw + 22 : 0), my + 84);
     publish(cv);

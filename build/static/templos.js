@@ -7,7 +7,7 @@
   var doc = document;
   var data = [];
   try { data = JSON.parse(doc.getElementById("lco-templos").textContent || "[]"); } catch (e) { data = []; }
-  var COLORS = { sala: "#D83A3F", club: "#9B7FD6", bar: "#D6A43E", tienda: "#46B3A5", ropa: "#D46FA6", museo: "#6F98DE", otro: "#A39C90" };
+  var COLORS = { sala: "#D8242B", club: "#9B7FD6", bar: "#D6A43E", tienda: "#46B3A5", ropa: "#D46FA6", museo: "#6F98DE", otro: "#A39C90" };
 
   // ---- filters: the same choice rules the list and the map
   var ctl = doc.querySelector("[data-js-tp]");
