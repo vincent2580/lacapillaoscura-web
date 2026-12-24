@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'self'; media-src blob:; base-uri 'none'; form-action 'none'">
+<meta name="theme-color" content="#0b1a33">
+<title>Un mensaje desde el Polo Norte</title>
+<link rel="icon" href="data:,">
+<style>
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html{background:#0b1a33;-webkit-text-size-adjust:100%}
+body{margin:0;min-height:100vh;min-height:100svh;display:flex;align-items:center;justify-content:center;
+  padding:max(20px,env(safe-area-inset-top)) max(18px,env(safe-area-inset-right)) max(20px,env(safe-area-inset-bottom)) max(18px,env(safe-area-inset-left));
+  color:#fff8e7;font-family:Georgia,"Iowan Old Style","Palatino Linotype",Palatino,"Noto Serif",serif;font-size:20px;line-height:1.5;text-align:center}
+.bg,.bg::after{position:fixed;top:0;right:0;bottom:0;left:0}
+.bg{z-index:-2;background:#0b1a33 linear-gradient(180deg,#0a1530 0%,#14406a 55%,#0b1a33 100%) center/cover no-repeat}
+.con-llave .bg{background-image:url("bg.jpg")}
+.bg::after{content:"";background:radial-gradient(ellipse at center,rgba(6,14,32,.30),rgba(6,14,32,.72))}
+.nieve{position:fixed;top:0;right:0;bottom:0;left:0;z-index:-1;overflow:hidden;pointer-events:none}
+.nieve i{position:absolute;top:-12px;border-radius:50%;background:#fff;opacity:.75;animation:cae linear infinite}
+@keyframes cae{to{transform:translate3d(var(--dx),calc(100vh + 30px),0)}}
+.carta{width:100%;max-width:520px;padding:34px 24px 32px;border-radius:24px;background:rgba(12,26,54,.80);
+  border:1px solid rgba(255,214,140,.55);box-shadow:0 0 26px rgba(255,205,120,.40),0 0 90px rgba(255,190,90,.22),0 16px 40px rgba(0,0,0,.45);
+  animation:brilla 5s ease-in-out infinite alternate}
+@keyframes brilla{to{box-shadow:0 0 40px rgba(255,205,120,.60),0 0 120px rgba(255,190,90,.32),0 16px 40px rgba(0,0,0,.45)}}
+.viendo .carta{max-width:900px;padding:22px 14px 24px}
+h1{margin:0 0 16px;font-size:clamp(28px,8vw,40px);line-height:1.18;font-weight:600;color:#ffe2a6;text-shadow:0 2px 14px rgba(0,0,0,.5)}
+.viendo h1{font-size:clamp(22px,6vw,32px)}
+p{margin:0}
+h1,p,button{text-wrap:balance}
+.barra{height:16px;margin:24px 0 10px;border-radius:99px;background:rgba(255,255,255,.16);overflow:hidden}
+.barra b{display:block;width:0;height:100%;border-radius:99px;background:linear-gradient(90deg,#ffcf73,#fff1c9);transition:width .25s linear}
+.barra.sin b{width:35%;animation:va 1.6s ease-in-out infinite alternate}
+@keyframes va{from{margin-left:0}to{margin-left:65%}}
+.pct{font-size:18px;color:#ffe2a6;min-height:1.5em}
+button{font:inherit;cursor:pointer;border:0;border-radius:99px;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+#ver{width:100%;margin-top:22px;padding:20px 18px;font-size:22px;font-weight:700;line-height:1.25;color:#3b1204;
+  background:linear-gradient(180deg,#ffe6ad,#ffc45e);box-shadow:0 6px 24px rgba(255,190,90,.5)}
+#otra{margin-top:22px;padding:12px 24px;font-size:18px;color:#ffe2a6;background:transparent;border:1px solid #ffe2a6}
+button:focus-visible,a:focus-visible{outline:3px solid #fff;outline-offset:3px}
+video{display:block;width:100%;aspect-ratio:16/9;border-radius:14px;background:#000}
+a{display:inline-block;margin-top:14px;padding:10px;font-size:18px;color:#ffe2a6}
+@media (prefers-reduced-motion:reduce){.nieve{display:none}.carta,.barra.sin b{animation:none}.barra.sin b{width:100%;opacity:.6}}
+</style>
+</head>
+<body>
+<div class="bg"></div>
+<div class="nieve" id="nieve" aria-hidden="true"></div>
+<main class="carta">
+  <section id="s-nada"><p>Este mensaje es solo para quien tiene la carta de Papá Noel 🎅</p></section>
+  <section id="s-abre" hidden>
+    <h1>Un mensaje desde el Polo Norte</h1>
+    <p>Abriendo el correo mágico del Polo Norte…</p>
+    <div class="barra" id="barra" role="progressbar" aria-label="Abriendo el mensaje" aria-valuemin="0" aria-valuemax="100"><b id="lleno"></b></div>
+    <p class="pct" id="pct"></p>
+  </section>
+  <section id="s-listo" hidden>
+    <h1>Un mensaje desde el Polo Norte</h1>
+    <p>Ha llegado un mensaje para ti.</p>
+    <button id="ver" type="button">▶ Ver el mensaje de Papá Noel</button>
+  </section>
+  <section id="s-video" hidden>
+    <h1>Un mensaje desde el Polo Norte</h1>
+    <video id="v" playsinline controls preload="auto"></video>
+    <a id="baja" download="Mensaje-del-Polo-Norte.mp4">¿No se ve? Toca aquí para abrirlo</a>
+  </section>
+  <section id="s-error" hidden role="alert">
+    <p>Los renos se han liado con el correo… vuelve a escanear el código o prueba con wifi</p>
+    <button id="otra" type="button">Probar otra vez</button>
+  </section>
+</main>
+<script>
+(function () {
+  'use strict';
+  var $ = function (id) { return document.getElementById(id); };
+  function pon(s) {
+    ['nada', 'abre', 'listo', 'video', 'error'].forEach(function (n) { $('s-' + n).hidden = n !== s; });
+    document.body.classList.toggle('viendo', s === 'video');
+  }
+  // another scan can open in this same tab: only the fragment changes, so start again
+  window.addEventListener('hashchange', function () { location.reload(); });
+  $('otra').onclick = function () { location.reload(); };
+
+  for (var i = 0, h = ''; i < 36; i++) {
+    var t = 2 + Math.random() * 5;
+    h += '<i style="left:' + (Math.random() * 100).toFixed(1) + '%;width:' + t.toFixed(1) + 'px;height:' + t.toFixed(1) +
+      'px;--dx:' + (Math.random() * 80 - 40).toFixed(0) + 'px;animation-duration:' + (9 + Math.random() * 12).toFixed(1) +
+      's;animation-delay:-' + (Math.random() * 20).toFixed(1) + 's"></i>';
+  }
+  $('nieve').innerHTML = h;
+
+  var frag = location.hash;
+  try { frag = decodeURIComponent(frag); } catch (e) {}
+  var m = /[#&]k=([^&]*)/.exec(frag);
+  if (!m || !m[1]) return;                       // no key: only the first message, nothing fetched
+  document.documentElement.classList.add('con-llave');
+  pon('abre');
+
+  function llave(s) {
+    s = s.trim().replace(/=+$/, '').replace(/-/g, '+').replace(/_/g, '/');
+    var b = atob(s), u = new Uint8Array(b.length);
+    for (var i = 0; i < b.length; i++) u[i] = b.charCodeAt(i);
+    if (u.length !== 32) throw new Error('k');
+    return u;
+  }
+  function avance(p) {
+    var x = Math.max(0, Math.min(100, Math.round(p * 100)));
+    $('lleno').style.width = x + '%';
+    $('pct').textContent = x + ' %';
+    $('barra').setAttribute('aria-valuenow', x);
+  }
+  async function trae() {
+    var r = await fetch('mensaje.bin');
+    if (!r.ok) throw new Error('http');
+    var total = +r.headers.get('Content-Length') || 0;
+    if (r.headers.get('Content-Encoding')) total = 0;
+    $('barra').classList.toggle('sin', !total);
+    if (!r.body || !r.body.getReader) { $('barra').classList.add('sin'); return new Uint8Array(await r.arrayBuffer()); }
+    var lee = r.body.getReader(), partes = [], n = 0;
+    for (;;) {
+      var c = await lee.read();
+      if (c.done) break;
+      partes.push(c.value); n += c.value.length;
+      if (total) avance(n / total);
+    }
+    if (total && n !== total) throw new Error('corto');
+    var todo = new Uint8Array(n), o = 0;
+    for (var i = 0; i < partes.length; i++) { todo.set(partes[i], o); o += partes[i].length; partes[i] = null; }
+    return todo;
+  }
+  async function abre() {
+    var k = await crypto.subtle.importKey('raw', llave(m[1]), 'AES-GCM', false, ['decrypt']);
+    var datos;
+    for (var n = 1; ; n++) {                     // a short cut in the signal: try again quietly
+      try { datos = await trae(); break; } catch (e) {
+        if (n === 3) throw e;
+        await new Promise(function (f) { setTimeout(f, 1500 * n); });
+      }
+    }
+    var claro = await crypto.subtle.decrypt({ name: 'AES-GCM', iv: datos.subarray(0, 12) }, k, datos.subarray(12));
+    datos = null;
+    var url = URL.createObjectURL(new Blob([claro], { type: 'video/mp4' }));
+    claro = null;
+    $('v').src = url;
+    $('baja').href = url;
+    pon('listo');
+  }
+
+  function grande(v) {
+    try {
+      if (v.requestFullscreen) { var p = v.requestFullscreen(); if (p && p.catch) p.catch(function () {}); }
+      else if (v.webkitEnterFullscreen) v.webkitEnterFullscreen();
+    } catch (e) {}                               // no full screen: it plays in the page
+  }
+  $('ver').onclick = function () {
+    var v = $('v');
+    pon('video');
+    var p = v.play();
+    if (p && p.catch) p.catch(function () {});   // the controls stay visible
+    if (v.readyState >= 1) grande(v);
+    else v.addEventListener('loadedmetadata', function () { grande(v); }, { once: true });
+  };
+
+  abre().catch(function () { pon('error'); });
+})();
+</script>
+</body>
+</html>
