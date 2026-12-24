@@ -117,7 +117,7 @@ a{display:inline-block;margin-top:14px;padding:10px;font-size:18px;color:#ffe2a6
     var r = await fetch('mensaje.bin');
     if (!r.ok) throw new Error('http');
     var total = +r.headers.get('Content-Length') || 0;
-    if (r.headers.get('Content-Encoding')) total = 0;
+    var exacto = !r.headers.get('Content-Encoding');   // the CDN gzips it: nearly the same size, good enough for the bar
     $('barra').classList.toggle('sin', !total);
     if (!r.body || !r.body.getReader) { $('barra').classList.add('sin'); return new Uint8Array(await r.arrayBuffer()); }
     var lee = r.body.getReader(), partes = [], n = 0;
@@ -127,7 +127,8 @@ a{display:inline-block;margin-top:14px;padding:10px;font-size:18px;color:#ffe2a6
       partes.push(c.value); n += c.value.length;
       if (total) avance(n / total);
     }
-    if (total && n !== total) throw new Error('corto');
+    if (total && exacto && n !== total) throw new Error('corto');
+    if (total) avance(1);
     var todo = new Uint8Array(n), o = 0;
     for (var i = 0; i < partes.length; i++) { todo.set(partes[i], o); o += partes[i].length; partes[i] = null; }
     return todo;
