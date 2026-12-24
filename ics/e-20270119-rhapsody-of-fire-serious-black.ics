@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:e-20270119-rhapsody-of-fire-serious-black@lacapillaoscura.es
-DTSTAMP:20261224T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;TZID=Europe/Madrid:20270119T170000
 DTEND;TZID=Europe/Madrid:20270119T200000
 SUMMARY:Rhapsody of Fire + Serious Black + Sumasq + Aeon Gods + Rock Out

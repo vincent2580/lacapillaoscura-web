@@ -24,7 +24,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:e-20270102-festival-transgresivo-tributo@lacapillaoscura.es
-DTSTAMP:20261224T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;TZID=Europe/Madrid:20270102T220000
 DTEND;TZID=Europe/Madrid:20270103T010000
 SUMMARY:Festival Transgresivo · tributo a Platero y Tú y Extremoduro
