@@ -552,6 +552,7 @@ html.js .tp.off{display:none}
 .manif p.manif-close{font:400 clamp(34px,4vw,44px)/1.05 var(--display);margin-top:18px}
 .ft-motto{font:800 17px/1.2 var(--sans);letter-spacing:.32em;text-transform:uppercase;color:var(--bone);display:flex;align-items:center;gap:12px}
 .ft-motto::before{content:"";width:30px;height:2px;background:var(--red);flex:none}
+@media (max-width:430px){.ft-motto{letter-spacing:.2em;gap:10px}.ft-motto::before{width:24px}}
 .lines li{padding:12px 0;border-bottom:1px solid var(--line)}
 .lines .mini-h{margin:0 0 4px}
 .line-t{font:400 clamp(28px,3vw,36px)/1.05 var(--display)}
