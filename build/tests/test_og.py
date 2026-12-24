@@ -10,7 +10,7 @@ import pytest
 from conftest import FIX, REPO, TODAY, base_site, run_build
 
 SECTIONS = ("templos", "saber", "sobre", "cronicas", "lo-que-suena", "tienda")
-HERO = "assets/img/wall-riviera-color-1080.jpg"
+HERO = "assets/img/og/inicio.jpg"
 
 
 def metas(page):

@@ -11,9 +11,19 @@
 {% endblock %}
 {% block body %}
 <main id="main">
-{% call m.hero('wall-riviera-color', 'Madrid · rock · metal · oscuro', 'La Capilla Oscura', manif.lead, 'Escenario de La Riviera con los focos encendidos en azul, antes de un concierto') %}
-    <p class="hero-motto">Colto a la música</p>
-{% endcall %}
+<section class="hero hg" aria-labelledby="hero-h">
+  <img class="hero-img" src="/assets/img/wall-rig-1080.jpg" srcset="/assets/img/wall-rig-720.jpg 720w, /assets/img/wall-rig-1080.jpg 1080w" sizes="100vw" alt="" width="1080" height="590" role="presentation">
+  <div class="hero-in wrap">
+    <div class="hg-t">
+      {{ m.stamp('Madrid · rock · metal · oscuro') }}
+      <h1 id="hero-h" class="hero-t" aria-label="La Capilla Oscura">La Cap<span class="hg-i">i</span>lla <span class="hg-l">Oscura</span></h1>
+      <p class="hero-sub">{{ manif.lead }}</p>
+      <p class="hero-motto">Colto a la música</p>
+    </div>
+    {# the figure of Goya goes untouched (brand guide §3) #}
+    <figure class="hg-f"><img src="/assets/img/monje-goya-520.png" alt="Figura encapuchada, de espaldas, sobre un círculo rojo: la del Capricho 3 de Goya, «Que viene el coco»" width="520" height="1016"></figure>
+  </div>
+</section>
 
 <div class="wrap dash{{ ' has-news' if news_home }}">
   {# ---- the ticket: what is on today (or the next day with plans) #}

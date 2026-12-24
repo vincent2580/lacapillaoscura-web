@@ -72,9 +72,9 @@ ZONE_REST = "Más barrios"
 CSP_BASE = ("default-src 'self'; img-src 'self' data:{img}; style-src 'self'; script-src 'self'; font-src 'self'; "
             "connect-src 'self'; base-uri 'self'; form-action 'none'; object-src 'none'")
 OSM_TILES = "https://tile.openstreetmap.org"
-# share picture of the pages without one of their own: the Inicio hero photo (no text, no dates: it never goes stale)
-SHARE_IMG = {"path": "assets/img/wall-riviera-color-1080.jpg", "w": 1080, "h": 590,
-             "alt": "Escenario de La Riviera con los focos en azul, antes de un concierto"}
+# share picture of the pages without one of their own: the cover of Inicio (no dates: it never goes stale)
+SHARE_IMG = {"path": "assets/img/og/inicio.jpg", "w": 1200, "h": 630,
+             "alt": "La Capilla Oscura: la figura encapuchada de Goya sobre un círculo rojo"}
 HOME_MORE = 5  # plans listed in the week card of Inicio under the picks
 AVISAME_SUBJECT = "Avísame · Edición 001"
 PLACEHOLDER = "[tu texto"

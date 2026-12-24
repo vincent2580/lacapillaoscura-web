@@ -272,6 +272,27 @@ html{scroll-padding-top:72px}
 .pg-inicio .hero{min-height:clamp(260px,36vh,330px);padding-bottom:30px}
 .pg-inicio .hero-in{padding-top:20px;padding-bottom:22px}
 @media (min-width:1040px){.pg-inicio .hero-t{font-size:104px}.cro-img{aspect-ratio:2/1}}
+/* the cover with Goya's hooded figure (Capricho 3, 1799): his photo in black and white, the red disc and the figure, whose feet go
+   behind the ticket. The i of the title burns: ss01 of LCO Gotica takes its dot off and ::before draws the flame. */
+.pg-inicio .hg{min-height:0;padding-bottom:30px}
+.hg .hero-img{object-position:60% 30%}
+.hg::after{background:linear-gradient(90deg,rgba(11,10,9,.9) 0%,rgba(11,10,9,.72) 50%,rgba(11,10,9,.42) 100%),linear-gradient(180deg,rgba(11,10,9,0) 45%,rgba(11,10,9,.72) 100%)}
+.pg-inicio .hg .hero-in{width:100%;padding-top:24px;padding-bottom:24px}
+.hg-t{position:relative;z-index:2;width:56%}
+.hg .stamp{white-space:nowrap}
+.pg-inicio .hg .hero-t{margin-top:30px;font-size:clamp(48px,15.4vw,132px);line-height:.86;white-space:nowrap}
+.hg-l{display:block}
+.hg-i{position:relative;font-feature-settings:"ss01"}
+.hg-i::before{content:"";position:absolute;left:.03em;bottom:.83em;width:.158em;height:.32em;
+  background:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 38 77' preserveAspectRatio='none'><path fill='%23C4161C' d='M23 0C24 9 28 22 33 30c5 8 5 16 4 24-1 8-9 14-19 23C8 69 2 64 1 54 0 46 0 38 5 30 12 19 18 10 23 0z'/></svg>") no-repeat 0 0/100% 100%}
+.hg .hero-motto{letter-spacing:.14em;white-space:nowrap}
+.hg .hero-motto::before{display:none}
+.hg-f{position:absolute;z-index:1;right:9px;top:86px;width:42vw;margin:0}
+.hg-f::before{content:"";position:absolute;z-index:-1;left:1%;top:-3.5%;width:98%;aspect-ratio:1;border-radius:50%;background:var(--red)}
+.hg-f img{display:block;width:100%;height:auto}
+@media (min-width:620px){.hg-t{width:60%}.pg-inicio .hg .hero-t{margin-top:22px}.hg-f{top:34px;right:28px;width:min(38vw,300px)}
+  .hg .hero-motto{letter-spacing:.32em}.hg .hero-motto::before{display:block}}
+@media (min-width:1040px){.pg-inicio .hg .hero-t{font-size:136px}.hg-f{right:9%;width:300px}}
 .hero-plain{min-height:auto;background:
   radial-gradient(ellipse 70% 120% at 85% 10%,rgba(196,22,28,.28),rgba(196,22,28,0) 70%),
   linear-gradient(180deg,#1a1714,#0B0A09)}
