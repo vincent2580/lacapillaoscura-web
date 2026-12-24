@@ -135,6 +135,7 @@ def test_recap_year_and_season(tmp_path):
         assert r.returncode == 0, r.stderr
         assert f"Mis misas de {year}" in _page(out, "mis-misas/index.html"), day
         assert ('href="/mis-misas/"' in _page(out, "index.html")) == on_home, day
+    assert "https://www.instagram.com/lacapillaoscura/" in _page(out, "mis-misas/index.html").split("<footer")[0]  # who to mention
 
 
 def test_templos_are_a_list_with_filters_before_the_map(tmp_path):
