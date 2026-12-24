@@ -27,7 +27,7 @@ KIND_META = {
     "tienda": ("Tienda de discos", "Tiendas", "#46B3A5"),
     "ropa": ("Tienda de ropa", "Tiendas de ropa", "#D46FA6"),
     "museo": ("Museo", "Museos", "#6F98DE"),
-    "otro": ("Otro", "Otros", "#A39C90"),
+    "otro": ("Rincón", "Rincones", "#A39C90"),
 }
 ICON = "https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png"  # My Maps' own plain pin (tinted)
 CSV_COLUMNS = ("name", "latitude", "longitude", "address", "kind", "styles", "info", "link")

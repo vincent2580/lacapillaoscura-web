@@ -1,5 +1,5 @@
 """Templos kinds (R5, 21 Dec 2026): "ropa" = «Tienda de ropa» (own label, chip, legend, pin colour, CSV/KML), "tienda"
-stays «Tienda de discos»; an unknown kind still falls back to «Otro»."""
+stays «Tienda de discos»; an unknown kind still falls back to "otro" = «Rincón»."""
 import csv
 import io
 import re

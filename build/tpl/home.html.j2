@@ -136,7 +136,7 @@
   {# ---- templos #}
   <section class="card c-templos" aria-labelledby="h-templos">
     <div class="card-h"><h2 id="h-templos" class="card-t">Templos</h2><a class="more-l" href="/templos/">Mapa<span aria-hidden="true"> →</span></a></div>
-    <p class="big-n"><b>{{ n_templos }}</b> salas, clubs, bares y tiendas de discos de Madrid</p>
+    <p class="big-n"><b>{{ n_templos }}</b> salas, clubs, bares, tiendas y rincones de Madrid</p>
     <ul class="kinds">{% for k in kinds_count %}<li><span>{{ k.n }}</span> {{ k.label }}</li>{% endfor %}</ul>
     {% for p in closing %}<p class="closing">{{ m.stamp('Cierra', 'st-s') }} <b>{{ p.name }}</b>{% if p.next %} · {{ p.next[-1].title }}, {{ p.next[-1].when }}{% endif %}</p>{% endfor %}
   </section>

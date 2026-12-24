@@ -58,7 +58,7 @@ NAV = [("agenda", "Agenda", "/agenda/"), ("suena", "Lo que suena", "/lo-que-suen
        ("tienda", "Tienda", "/tienda/"), ("sobre", "Sobre LCO", "/sobre/")]
 KINDS = {"sala": ("Sala", "Salas"), "club": ("Club", "Clubs"), "bar": ("Bar", "Bares"),
          "tienda": ("Tienda de discos", "Tiendas de discos"), "ropa": ("Tienda de ropa", "Tiendas de ropa"),
-         "museo": ("Museo", "Museos"), "otro": ("Otro", "Otros")}
+         "museo": ("Museo", "Museos"), "otro": ("Rincón", "Rincones")}
 # zones of the Templos filter: first match of the area text (accents/case ignored) wins; anything else = «Más barrios»
 ZONES = [("Malasaña y Conde Duque", ("malasana", "conde duque", "noviciado")),
          ("Lavapiés, La Latina y Embajadores", ("lavapies", "la latina", "embajadores", "rastro", "tirso")),
