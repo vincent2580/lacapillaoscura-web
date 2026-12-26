@@ -831,6 +831,17 @@ Más en lacapillaoscura.es/templos/#p-bajo-el-volcan</description>
 <ExtendedData><Data name="Tipo"><value>Tienda de discos</value></Data><Data name="Ubicación"><value>exacta</value></Data><Data name="Ficha LCO"><value>https://lacapillaoscura.es/templos/#p-bajo-el-volcan</value></Data></ExtendedData>
 <Point><coordinates>-3.70105,40.40988,0</coordinates></Point>
 </Placemark>
+<Placemark id="p-bangla-desh-discos">
+<name>Bangla Desh Discos</name>
+<description>Tienda de discos · Rock y punk, Fuera del altar (jazz, folk, otros)
+Costanilla de los Ángeles 5 · Centro (Ópera) · Madrid
+Coleccionismo desde hace más de cuarenta años: vinilo, CD y singles, con ediciones especiales y de importación. Pared con pared con Discos Babel
+https://bangladeshdiscos.com/
+Más en lacapillaoscura.es/templos/#p-bangla-desh-discos</description>
+<styleUrl>#lco-tienda</styleUrl>
+<ExtendedData><Data name="Tipo"><value>Tienda de discos</value></Data><Data name="Ubicación"><value>exacta</value></Data><Data name="Ficha LCO"><value>https://lacapillaoscura.es/templos/#p-bangla-desh-discos</value></Data></ExtendedData>
+<Point><coordinates>-3.70849,40.41848,0</coordinates></Point>
+</Placemark>
 <Placemark id="p-delia-records">
 <name>Delia Records</name>
 <description>Tienda de discos · Rock y punk, Fuera del altar (jazz, folk, otros)
@@ -842,6 +853,16 @@ Más en lacapillaoscura.es/templos/#p-delia-records</description>
 <styleUrl>#lco-tienda</styleUrl>
 <ExtendedData><Data name="Tipo"><value>Tienda de discos</value></Data><Data name="Ubicación"><value>exacta</value></Data><Data name="Ficha LCO"><value>https://lacapillaoscura.es/templos/#p-delia-records</value></Data></ExtendedData>
 <Point><coordinates>-3.69324,40.40508,0</coordinates></Point>
+</Placemark>
+<Placemark id="p-discos-babel">
+<name>Discos Babel</name>
+<description>Tienda de discos · Rock y punk, Fuera del altar (jazz, folk, otros)
+Costanilla de los Ángeles 5 · Centro (Ópera) · Madrid
+Psicodelia, garage, progresivo, hard rock y punk, en vinilo y CD nuevo y usado, con libros y revistas. Abierta desde 2002, pared con pared con Bangla Desh
+Más en lacapillaoscura.es/templos/#p-discos-babel</description>
+<styleUrl>#lco-tienda</styleUrl>
+<ExtendedData><Data name="Tipo"><value>Tienda de discos</value></Data><Data name="Ubicación"><value>exacta</value></Data><Data name="Ficha LCO"><value>https://lacapillaoscura.es/templos/#p-discos-babel</value></Data></ExtendedData>
+<Point><coordinates>-3.70842,40.41854,0</coordinates></Point>
 </Placemark>
 <Placemark id="p-killers-discos">
 <name>Discos Killer's</name>
@@ -890,6 +911,37 @@ Más en lacapillaoscura.es/templos/#p-discos-nakasha</description>
 <ExtendedData><Data name="Tipo"><value>Tienda de discos</value></Data><Data name="Ubicación"><value>exacta</value></Data><Data name="Ficha LCO"><value>https://lacapillaoscura.es/templos/#p-discos-nakasha</value></Data></ExtendedData>
 <Point><coordinates>-3.71438,40.43263,0</coordinates></Point>
 </Placemark>
+<Placemark id="p-discos-rock-and-roll">
+<name>Discos Rock And Roll</name>
+<description>Tienda de discos · Rock y punk, Metal y heavy
+C/ Móstoles 14 · Fuenlabrada · Madrid
+Más de cuarenta años vendiendo vinilo en Fuenlabrada, con camisetas de grupos y hasta un pinball. L–V 10:00–14:00 y 17:00–20:30, S 10:00–14:00 y 17:00–20:00
+Más en lacapillaoscura.es/templos/#p-discos-rock-and-roll</description>
+<styleUrl>#lco-tienda</styleUrl>
+<ExtendedData><Data name="Tipo"><value>Tienda de discos</value></Data><Data name="Ubicación"><value>exacta</value></Data><Data name="Ficha LCO"><value>https://lacapillaoscura.es/templos/#p-discos-rock-and-roll</value></Data></ExtendedData>
+<Point><coordinates>-3.79705,40.28455,0</coordinates></Point>
+</Placemark>
+<Placemark id="p-discos-satelite">
+<name>Discos Satélite</name>
+<description>Tienda de discos · Rock y punk, Metal y heavy
+C/ Ribera de Curtidores 8 · La Latina (El Rastro) · Madrid
+Pop y rock de los 60 y 70 y hard rock español, con cajas desde 1 €. L–V 16:30–20:30, S 10:00–14:00, D 10:00–15:00
+https://www.instagram.com/discossatelite/
+Más en lacapillaoscura.es/templos/#p-discos-satelite</description>
+<styleUrl>#lco-tienda</styleUrl>
+<ExtendedData><Data name="Tipo"><value>Tienda de discos</value></Data><Data name="Ubicación"><value>exacta</value></Data><Data name="Ficha LCO"><value>https://lacapillaoscura.es/templos/#p-discos-satelite</value></Data></ExtendedData>
+<Point><coordinates>-3.70751,40.40876,0</coordinates></Point>
+</Placemark>
+<Placemark id="p-discos-ziggy">
+<name>Discos Ziggy</name>
+<description>Tienda de discos · Rock y punk, Fuera del altar (jazz, folk, otros)
+C/ Estudios 6 · La Latina (El Rastro) · Madrid
+Vinilo, CD, casete y cine descatalogado, con camisetas de rock, pósteres y pines. L–S 10:00–20:00, D 10:00–19:30
+Más en lacapillaoscura.es/templos/#p-discos-ziggy</description>
+<styleUrl>#lco-tienda</styleUrl>
+<ExtendedData><Data name="Tipo"><value>Tienda de discos</value></Data><Data name="Ubicación"><value>exacta</value></Data><Data name="Ficha LCO"><value>https://lacapillaoscura.es/templos/#p-discos-ziggy</value></Data></ExtendedData>
+<Point><coordinates>-3.70744,40.41201,0</coordinates></Point>
+</Placemark>
 <Placemark id="p-el-almacen-de-discos">
 <name>El Almacén de Discos</name>
 <description>Tienda de discos · Fuera del altar (jazz, folk, otros)
@@ -912,6 +964,30 @@ Más en lacapillaoscura.es/templos/#p-escridiscos</description>
 <styleUrl>#lco-tienda</styleUrl>
 <ExtendedData><Data name="Tipo"><value>Tienda de discos</value></Data><Data name="Ubicación"><value>exacta</value></Data><Data name="Ficha LCO"><value>https://lacapillaoscura.es/templos/#p-escridiscos</value></Data></ExtendedData>
 <Point><coordinates>-3.70646,40.41923,0</coordinates></Point>
+</Placemark>
+<Placemark id="p-jazz-y-mas">
+<name>Jazz y Más</name>
+<description>Tienda de discos · Fuera del altar (jazz, folk, otros), Rock y punk
+C/ La Palma 28 · Malasaña · Madrid
+Especialistas en jazz y blues, con soul, funk, flamenco y también punk y rock duro, en vinilo y CD
+https://www.jazzymas.com/
+https://www.instagram.com/jazzymas_music_store/
+Más en lacapillaoscura.es/templos/#p-jazz-y-mas</description>
+<styleUrl>#lco-tienda</styleUrl>
+<ExtendedData><Data name="Tipo"><value>Tienda de discos</value></Data><Data name="Ubicación"><value>exacta</value></Data><Data name="Ficha LCO"><value>https://lacapillaoscura.es/templos/#p-jazz-y-mas</value></Data></ExtendedData>
+<Point><coordinates>-3.70399,40.42638,0</coordinates></Point>
+</Placemark>
+<Placemark id="p-la-integral">
+<name>La Integral</name>
+<description>Tienda de discos · Rock y punk, Fuera del altar (jazz, folk, otros)
+C/ León 25 · Barrio de las Letras · Madrid
+Reúne desde 2005 el trabajo de artistas independientes: discos, camisetas, parches, fanzines, joyería y velas. L–S 11:00–20:30
+https://www.laintegral25.com/
+https://www.instagram.com/laintegral/
+Más en lacapillaoscura.es/templos/#p-la-integral</description>
+<styleUrl>#lco-tienda</styleUrl>
+<ExtendedData><Data name="Tipo"><value>Tienda de discos</value></Data><Data name="Ubicación"><value>exacta</value></Data><Data name="Ficha LCO"><value>https://lacapillaoscura.es/templos/#p-la-integral</value></Data></ExtendedData>
+<Point><coordinates>-3.69913,40.41314,0</coordinates></Point>
 </Placemark>
 <Placemark id="p-la-metralleta">
 <name>La Metralleta</name>
@@ -985,6 +1061,18 @@ Más en lacapillaoscura.es/templos/#p-molar-discos-y-libros</description>
 <ExtendedData><Data name="Tipo"><value>Tienda de discos</value></Data><Data name="Ubicación"><value>exacta</value></Data><Data name="Ficha LCO"><value>https://lacapillaoscura.es/templos/#p-molar-discos-y-libros</value></Data></ExtendedData>
 <Point><coordinates>-3.70844,40.41059,0</coordinates></Point>
 </Placemark>
+<Placemark id="p-potencial-hardcore">
+<name>Potencial Hardcore</name>
+<description>Tienda de discos · Rock y punk
+C/ Lozano 15 · Puente de Vallecas · Madrid
+Tienda, sello y distribuidora punk desde 1986: discos, camisetas, parches, libros y fanzines. Abre de lunes a sábado
+https://www.potencialhardcore.org/
+https://www.instagram.com/potencial_hardcore_punk/
+Más en lacapillaoscura.es/templos/#p-potencial-hardcore</description>
+<styleUrl>#lco-tienda</styleUrl>
+<ExtendedData><Data name="Tipo"><value>Tienda de discos</value></Data><Data name="Ubicación"><value>exacta</value></Data><Data name="Ficha LCO"><value>https://lacapillaoscura.es/templos/#p-potencial-hardcore</value></Data></ExtendedData>
+<Point><coordinates>-3.66983,40.39588,0</coordinates></Point>
+</Placemark>
 <Placemark id="p-quiosco-morrison">
 <name>Quiosco Morrison</name>
 <description>Tienda de discos · Rock y punk, Metal y heavy, Fuera del altar (jazz, folk, otros)
@@ -1020,6 +1108,16 @@ Más en lacapillaoscura.es/templos/#p-recycled-music-center</description>
 <ExtendedData><Data name="Tipo"><value>Tienda de discos</value></Data><Data name="Ubicación"><value>exacta</value></Data><Data name="Ficha LCO"><value>https://lacapillaoscura.es/templos/#p-recycled-music-center</value></Data></ExtendedData>
 <Point><coordinates>-3.70233,40.42372,0</coordinates></Point>
 </Placemark>
+<Placemark id="p-rock-and-roll-circus">
+<name>Rock and Roll Circus</name>
+<description>Tienda de discos · Rock y punk
+C/ Conchas 4 · Centro (Santo Domingo) · Madrid
+Rock and roll, blues, power pop, country y ska desde 1997, también de importación. No tiene web ni redes: hay que ir
+Más en lacapillaoscura.es/templos/#p-rock-and-roll-circus</description>
+<styleUrl>#lco-tienda</styleUrl>
+<ExtendedData><Data name="Tipo"><value>Tienda de discos</value></Data><Data name="Ubicación"><value>exacta</value></Data><Data name="Ficha LCO"><value>https://lacapillaoscura.es/templos/#p-rock-and-roll-circus</value></Data></ExtendedData>
+<Point><coordinates>-3.70773,40.41904,0</coordinates></Point>
+</Placemark>
 <Placemark id="p-rotor-discos">
 <name>Rotor Discos</name>
 <description>Tienda de discos · Oscuro (goth · darkwave · EBM · post-punk), Fuera del altar (jazz, folk, otros)
@@ -1053,6 +1151,18 @@ Más en lacapillaoscura.es/templos/#p-sun-records</description>
 <styleUrl>#lco-tienda</styleUrl>
 <ExtendedData><Data name="Tipo"><value>Tienda de discos</value></Data><Data name="Ubicación"><value>exacta</value></Data><Data name="Ficha LCO"><value>https://lacapillaoscura.es/templos/#p-sun-records</value></Data></ExtendedData>
 <Point><coordinates>-3.70910,40.42052,0</coordinates></Point>
+</Placemark>
+<Placemark id="p-y-que-viva-joplin">
+<name>Y Que Viva Joplin!</name>
+<description>Tienda de discos · Rock y punk, Fuera del altar (jazz, folk, otros)
+C/ Martín de los Heros 32 · Argüelles · Madrid
+Importación de rock, jazz, country, americana y blues. Heredera de una tienda de 1976 de la misma calle. L–V 11:00–13:45 y 17:30–20:00, S 11:00–14:00
+https://www.yquevivajoplin.com/
+https://www.instagram.com/yquevivajoplin/
+Más en lacapillaoscura.es/templos/#p-y-que-viva-joplin</description>
+<styleUrl>#lco-tienda</styleUrl>
+<ExtendedData><Data name="Tipo"><value>Tienda de discos</value></Data><Data name="Ubicación"><value>exacta</value></Data><Data name="Ficha LCO"><value>https://lacapillaoscura.es/templos/#p-y-que-viva-joplin</value></Data></ExtendedData>
+<Point><coordinates>-3.71474,40.42595,0</coordinates></Point>
 </Placemark>
 </Folder>
 <Folder>
