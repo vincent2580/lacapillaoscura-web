@@ -1,7 +1,7 @@
 {% extends 'base.html.j2' %}
 {% block title %}Crónicas de conciertos en Madrid, con velas | La Capilla Oscura{% endblock %}
 {% block description %}Crónicas honestas de conciertos de rock y metal en Madrid, puntuadas con velas en vez de estrellas.{% endblock %}
-{% block meta %}<link rel="canonical" href="{{ site }}/cronicas/"><meta property="og:type" content="website"><meta property="og:title" content="Crónicas · La Capilla Oscura">{{ m.og_section(site, share_img, self.description()) }}{% endblock %}
+{% block meta %}<link rel="canonical" href="{{ site }}/cronicas/"><meta property="og:type" content="website"><meta property="og:title" content="Crónicas · La Capilla Oscura">{{ m.og_section(site, share_img, self.description(), path) }}{% endblock %}
 {% block body %}
 <main id="main">
 {% call m.hero('wall-resurrection', 'Crónicas del culto', 'Crónicas', 'Voy a conciertos y te cuento lo que vivo: la energía, el público, el momento.', '', True) %}{% endcall %}

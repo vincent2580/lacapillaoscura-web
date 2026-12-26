@@ -1,0 +1,41 @@
+{% extends 'base.html.j2' %}
+{% block title %}Citación: invita a alguien a un concierto en Madrid | La Capilla Oscura{% endblock %}
+{% block description %}Elige un concierto de Madrid, escribe un nombre y mándale su citación. La imagen se hace en tu móvil, lista para WhatsApp o Stories.{% endblock %}
+{% block meta %}<link rel="canonical" href="{{ site }}/citacion/"><meta property="og:type" content="website"><meta property="og:title" content="Se cita a alguien a misa · La Capilla Oscura">{{ m.og_section(site, share_img, self.description(), path) }}{% endblock %}
+{% block body %}
+<main id="main">
+<header class="hz-h wrap">
+  <h1>Citación</h1>
+  <p>Elige un concierto, escribe un nombre y mándale la imagen. Si dejas el nombre en blanco, lo escribes tú con el lápiz de Stories.</p>
+</header>
+<div class="wrap">
+  <noscript><p class="hz-n">La citación se dibuja con JavaScript. Mientras, puedes compartir cualquier concierto desde el <a href="/agenda/">horario de misas</a>.</p></noscript>
+  <form class="hz" id="cita" data-paper="/assets/img/papel.jpg" data-mark="/assets/lco-mark-papel.svg">
+    <div class="hz-f">
+      <div><label for="c-plan">¿A qué misa?</label>
+        <select id="c-plan">
+          {% for g in summons %}<optgroup label="{{ g.label }}">
+            {% for p in g.plans %}<option value="{{ p.id }}" data-que="{{ p.title }}" data-donde="{{ p.venue }}" data-cuando="{{ p.summons }}" data-precio="{{ p.price }}">{{ p.title }} · {{ p.when }}</option>
+            {% endfor %}
+          </optgroup>
+          {% endfor %}
+        </select></div>
+      <div><label for="c-quien">¿A quién citas?</label><input type="text" id="c-quien" maxlength="24" autocomplete="off" placeholder="Su nombre"></div>
+      <div><label for="c-pena">¿Y si no viene?</label>
+        <select id="c-pena">
+          {% for t in ['se lo contarán durante tres semanas', 'paga la primera ronda', 'pierde el derecho a elegir la música del coche', 'tendrá que buscarse una excusa nueva', 'que no diga luego que nunca sale', 'le dejamos una vela, pero apagada'] %}<option>{{ t }}</option>
+          {% endfor %}
+        </select></div>
+      <fieldset><legend>¿Para dónde?</legend>
+        <div class="hz-seg"><label><input type="radio" name="formato" value="story" checked>Stories y WhatsApp</label><label><input type="radio" name="formato" value="post">Post</label></div></fieldset>
+    </div>
+    <div class="hz-p">
+      <img data-out src="/assets/img/papel.jpg" alt="Aquí aparece la citación" width="1080" height="1920">
+      <div class="hz-a"><button type="button" class="btn" data-share hidden>Mandar</button><button type="button" class="btn ghost" data-save hidden>Guardar la imagen</button></div>
+      <p class="hz-n">También puedes mantener pulsada la imagen para guardarla. Se hace en tu móvil: lo que escribes no se envía ni se guarda en ningún sitio.</p>
+    </div>
+  </form>
+</div>
+</main>
+{% endblock %}
+{% block scripts %}<script src="/assets/lienzo.js" defer></script><script src="/assets/citacion.js" defer></script>{% endblock %}

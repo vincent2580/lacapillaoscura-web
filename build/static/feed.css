@@ -1,7 +1,7 @@
 /* lacapillaoscura.es v2 · styles for what comes from La Sacristía's feed (contract §15.3.7): Últimas noticias on
    Inicio, /noticias/, one page per noticia, and page texts in the mini-format (paragraphs, bullets, bold, links).
    Loaded ONLY on builds whose feed has noticias or page texts, so a build without them stays byte-identical.
-   Same brand as site.css: black #0B0A09 · bone #EDE6D6 · red #A61E22, min text 16 px, tap targets >= 44 px. */
+   Same brand as site.css: black #171615 · bone #EDE6D6 · red #C4161C, min text 16 px, tap targets >= 44 px. */
 
 /* ---------- mini-format text (page texts + noticia bodies) */
 .rt > * + *,.nt-txt > * + *{margin-top:12px}

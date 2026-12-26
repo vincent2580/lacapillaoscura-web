@@ -1,7 +1,7 @@
 {% extends 'base.html.j2' %}
 {% block title %}Saber: deberes antes del concierto, velas y glosario | La Capilla Oscura{% endblock %}
 {% block description %}Deberes antes del concierto (el último disco y el primero), cómo puntúo con velas y el glosario de La Capilla Oscura: misas, vigilias, procesiones, reliquias y arte sacro.{% endblock %}
-{% block meta %}<link rel="canonical" href="{{ site }}/saber/"><meta property="og:type" content="website"><meta property="og:title" content="Saber · La Capilla Oscura">{{ m.og_section(site, share_img, self.description()) }}{% endblock %}
+{% block meta %}<link rel="canonical" href="{{ site }}/saber/"><meta property="og:type" content="website"><meta property="og:title" content="Saber · La Capilla Oscura">{{ m.og_section(site, share_img, self.description(), path) }}{% endblock %}
 {% block body %}
 <main id="main">
 <section class="hero hero-s hero-plain" aria-labelledby="hero-h">
@@ -32,7 +32,7 @@
       <dl class="glos">
         {% for t in types %}<dt><i class="dot d-{{ t.id }}" aria-hidden="true"></i>{{ t.lit|capitalize }}</dt><dd>{{ {'misa': 'Concierto', 'vigilia': 'Fiesta o noche de club', 'procesion': 'Festival', 'reliquias': 'Feria de discos o tienda', 'arte-sacro': 'Museo, exposición o cine'}[t.id] }}</dd>{% endfor %}
         <dt>{{ m.star(False) }} Iría</dt><dd>Mi recomendación de la semana</dd>
-        <dt>Templos</dt><dd>Salas, clubs, bares y tiendas de discos</dd>
+        <dt>Templos</dt><dd>Salas, clubs, bares, tiendas y rincones</dd>
         <dt>Horario de misas</dt><dd>La agenda de la semana, día a día</dd>
       </dl>
     </section>

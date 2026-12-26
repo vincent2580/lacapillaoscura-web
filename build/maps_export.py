@@ -21,25 +21,42 @@ DOC_DESC = "Recomendaciones de La Capilla Oscura · https://lacapillaoscura.es/t
 FILE_STEM = "LCO-Templos-Madrid"
 # kind -> (singular label, KML folder name, colour #RRGGBB = the site's map pins)
 KIND_META = {
-    "sala": ("Sala", "Salas", "#D83A3F"),
+    "sala": ("Sala", "Salas", "#D8242B"),
     "club": ("Club", "Clubs", "#9B7FD6"),
     "bar": ("Bar", "Bares", "#D6A43E"),
     "tienda": ("Tienda de discos", "Tiendas", "#46B3A5"),
     "ropa": ("Tienda de ropa", "Tiendas de ropa", "#D46FA6"),
     "museo": ("Museo", "Museos", "#6F98DE"),
-    "otro": ("Otro", "Otros", "#A39C90"),
+    "otro": ("Rincón", "Rincones", "#A39C90"),
 }
 ICON = "https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png"  # My Maps' own plain pin (tinted)
 CSV_COLUMNS = ("name", "latitude", "longitude", "address", "kind", "styles", "info", "link")
 ZIP_DATE = (2026, 1, 1, 0, 0, 0)  # fixed, so the KMZ is byte-identical for identical data
+# towns of the Comunidad de Madrid around the city: with the street and "Madrid" alone, the maps open another street
+TOWNS = {"Alcalá de Henares", "Alcobendas", "Alcorcón", "Algete", "Aranjuez", "Arganda del Rey", "Boadilla del Monte",
+         "Chinchón", "Ciempozuelos", "Collado Villalba", "Colmenar Viejo", "Coslada", "Fuenlabrada", "Galapagar", "Getafe",
+         "Guadarrama", "Hoyo de Manzanares", "Las Rozas", "Leganés", "Majadahonda", "Manzanares el Real",
+         "Mejorada del Campo", "Móstoles", "Navalcarnero", "Paracuellos de Jarama", "Parla", "Pinto", "Pozuelo de Alarcón",
+         "Rivas-Vaciamadrid", "San Fernando de Henares", "San Lorenzo de El Escorial", "San Martín de la Vega",
+         "San Sebastián de los Reyes", "Torrejón de Ardoz", "Torrelodones", "Tres Cantos", "Valdemoro",
+         "Villanueva de la Cañada", "Villaviciosa de Odón"}
+
+
+def town_of(t):
+    """The town of a place outside the city, from its area («Coslada», «Pinto (centro)»); '' inside Madrid."""
+    area = (t["area"] or "").split("(")[0].strip()
+    return area if area in TOWNS else ""
 
 
 def query_text(t):
-    """'<name>, <address or area>, Madrid' — name + address so the business listing opens, not a bare pin."""
+    """'<name>, <address or area>[, <town>], Madrid' — name + address so the business listing opens, not a bare pin."""
     where = t["address"] if t["address"] and not t["approx"] else t["area"]
     parts = [t["name"]]
     if where and where.lower() not in t["name"].lower():
         parts.append(where)
+    town = town_of(t)
+    if town and not any(town.lower() in p.lower() for p in parts):
+        parts.append(town)
     if not any("madrid" in p.lower() for p in parts):
         parts.append("Madrid")
     return ", ".join(parts)
@@ -152,7 +169,7 @@ def csv_text(templos, style_labels_of):
         info = " · ".join(x for x in (t.get("info"), t.get("status_note"),
                                        "ubicación aproximada" if t["approx"] else "",
                                        f"Más en lacapillaoscura.es/templos/#{t['id']}") if x)
-        addr = (t["address"] + ", Madrid") if t["address"] and not t["approx"] else \
+        addr = ", ".join(x for x in (t["address"], town_of(t), "Madrid") if x) if t["address"] and not t["approx"] else \
             f"{t['area'] or 'Madrid'}, Madrid (ubicación aproximada)"
         w.writerow([t["name"], f"{t['lat']:.5f}", f"{t['lon']:.5f}", addr, KIND_META[kind_of(t)][0],
                     ", ".join(style_labels_of(t)), info, (links_of(t) or [f"{SITE}/templos/#{t['id']}"])[0]])

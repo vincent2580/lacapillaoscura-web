@@ -24,6 +24,8 @@ REQUIRED = ("index.html", "agenda/index.html", "lo-que-suena/index.html", "croni
             "templos/index.html", "tienda/index.html", "sobre/index.html", "aviso-legal/index.html",
             "privacidad/index.html", "404.html", "aviso-legal.html", "agenda.json", "agenda.ics", "CNAME",
             "robots.txt", "assets/site.css", "assets/lco.js", "assets/agenda.js", "assets/templos.js",
+            "citacion/index.html", "mis-misas/index.html", "assets/papel.css", "assets/lienzo.js", "assets/citacion.js",
+            "assets/mis-misas.js", "assets/inicio.js",
             "templos/LCO-Templos-Madrid.kml", "templos/LCO-Templos-Madrid.kmz", "templos/LCO-Templos-Madrid.csv")
 PUBLIC_FIELDS = {"id", "date", "date_end", "time", "title", "venue", "type", "genre", "price", "url", "pick"}
 LEAKS = ('"verify"', '"hidden"', "place_id", "src:e-", "{{", "{%", "[tu texto", "visited", "geo_q", "heard_on",
