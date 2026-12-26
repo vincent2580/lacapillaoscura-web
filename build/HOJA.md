@@ -4,7 +4,11 @@ La Hoja Parroquial is the weekly web section of lacapillaoscura.es: `/hoja/` (in
 (`/hoja/<id>/`), a band on Inicio with the newest four, an RSS feed (`/hoja/feed.xml`), share cards for WhatsApp /
 Instagram links, and the site's `sitemap.xml`. The menu shows **La Hoja** as soon as one article is live.
 
-**One article = one file**: `build/content/hoja/<id>.json`. Commit it to `main` (or merge a PR that adds it) and it
+> **This repo is public: do not add an unpublished article here.** Commit it to `web-taller/hoja/<id>.json` of the private
+> repo `vincent2580/lacapillaoscura-admin` (own covers in `web-taller/hoja/portadas/`; guide: `web-taller/README.md`). It is
+> copied here by itself five days before its time.
+
+**One article = one file**: `build/content/hoja/<id>.json`. Once it is on `main` here, it
 goes live **by itself** at its `date` + `time` (Europe/Madrid): the clock (`clock.yml`) starts a rebuild at that
 minute, and the page is online a couple of minutes later. Before that
 nothing of it — page, picture, share card — is on the server.
@@ -84,5 +88,5 @@ block is dropped and the rest of the article published. Nothing in La Hoja can s
 
 1. Sunday: write the week's articles (one per Instagram post works well: same words, web layout) with dates/times.
 2. `python3 build/hoja_add.py check --data` → all ✓.
-3. Preview with `--today <last day>`; commit to `main`. Each one appears on its day; the Monday `semana` article is
+3. Preview with `--today <last day>`; commit to `web-taller/hoja/` of the private repo. Each one appears on its day; the Monday `semana` article is
    the Horario de misas of the week.
