@@ -543,7 +543,7 @@ def sitemap(paths, site, lastmod):
 
 
 # ---------------------------------------------------------------- share card (og:image) with Pillow
-BONE, BLACK, RED, ASH = (237, 230, 214), (11, 10, 9), (196, 22, 28), (163, 156, 144)
+BONE, BLACK, RED, ASH = (237, 230, 214), (23, 22, 21), (196, 22, 28), (163, 156, 144)
 
 
 def _font(name, size):

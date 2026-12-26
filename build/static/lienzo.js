@@ -6,7 +6,7 @@ window.LCO = (function () {
   var doc = document;
   var L = {
     P: "\"LCO Gotica\",Georgia,serif", B: "\"Barlow Condensed\",\"Arial Narrow\",sans-serif", G: "\"EB Garamond\",Georgia,serif",
-    INK: "#14110F", BONE: "#E8DFCB", RED: "#B3161B", W: 1080
+    INK: "#171615", BONE: "#E8DFCB", RED: "#B3161B", W: 1080
   };
   L.font = function (weight, family) { return function (size) { return weight + " " + size + "px " + family; }; };
   L.title = L.font(400, L.P); L.bold = L.font(800, L.B); L.semi = L.font(700, L.B); L.text = L.font(400, L.G);

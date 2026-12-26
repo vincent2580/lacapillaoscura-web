@@ -1,6 +1,6 @@
 /* La Capilla Oscura · paper objects: the ticket of Inicio, the summons and the year's recap (/citacion/, /mis-misas/).
    Bone paper, black ink, red stamp: the same printed matter as the Instagram pieces. */
-:root{--paper:#E8DFCB;--ink:#14110F;
+:root{--paper:#E8DFCB;--ink:#171615;
   --fleck:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='220' height='220'><filter id='p'><feTurbulence type='fractalNoise' baseFrequency='.75' numOctaves='3' seed='4' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .08  0 0 0 0 .06  0 0 0 0 .05  0 0 0 -6 2.35'/></filter><rect width='100%' height='100%' filter='url(%23p)' opacity='.22'/></svg>")}
 
 /* ---------- the ticket */
@@ -12,13 +12,13 @@
 .tk-h{font:400 clamp(44px,11vw,76px)/.9 var(--display)}
 .tk-d{margin-top:6px;font:700 19px/1.2 var(--sans)}
 .tk-l{margin-top:10px}
-.tk-l li{border-top:2px solid rgba(20,17,15,.22)}
+.tk-l li{border-top:2px solid rgba(23,22,21,.22)}
 .tk-l a{display:block;padding:9px 0 8px;color:var(--ink);text-decoration:none}
 .tk-l b{display:block;font:800 22px/1.1 var(--sans);overflow-wrap:anywhere}
 .tk-l span{font:600 17px/1.25 var(--sans)}
 .tk-l a:hover b,.tk-m a:hover{text-decoration:underline;text-decoration-thickness:2px}
 .tk-m a{display:inline-flex;align-items:center;min-height:44px;color:var(--ink);font-weight:700}
-.tk-s{height:var(--stub);display:flex;align-items:center;gap:10px;border-top:3px dotted rgba(20,17,15,.55);margin:0 16px;padding:0 4px}
+.tk-s{height:var(--stub);display:flex;align-items:center;gap:10px;border-top:3px dotted rgba(23,22,21,.55);margin:0 16px;padding:0 4px}
 .tk-b{background:transparent;color:var(--ink);border-color:var(--ink);cursor:pointer}
 .tk-b:hover{background:var(--ink);color:var(--paper);border-color:var(--ink)}
 .tk :focus-visible{outline-color:var(--ink)}
@@ -48,6 +48,7 @@
 .hz-f fieldset{border:0;margin:0;padding:0}
 .hz-f input[type=text],.hz-f input[type=number],.hz-f select{width:100%;min-height:50px;padding:0 12px;border:2px solid var(--bone);border-radius:0;
   background:var(--ink2);color:var(--bone);font:600 19px/1 var(--sans)}
+.hz-f input::placeholder{color:var(--ash);opacity:1}
 .hz-f select{-webkit-appearance:none;appearance:none;padding-right:36px;text-overflow:ellipsis;
   background-image:linear-gradient(45deg,transparent 50%,var(--bone) 50%),linear-gradient(135deg,var(--bone) 50%,transparent 50%);
   background-size:8px 8px;background-position:calc(100% - 22px) 21px,calc(100% - 14px) 21px;background-repeat:no-repeat}
