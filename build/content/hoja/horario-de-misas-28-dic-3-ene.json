@@ -1,0 +1,49 @@
+{
+ "id": "horario-de-misas-28-dic-3-ene",
+ "date": "2026-12-28",
+ "time": "10:30",
+ "kind": "semana",
+ "title": "Horario de misas: 28 de diciembre a 3 de enero",
+ "dek": "25 citas para cerrar el año, con seis fiestas de Nochevieja.",
+ "cover": {
+  "img": "wall-crowd",
+  "alt": "Público con las manos en alto ante un escenario iluminado, en blanco y negro"
+ },
+ "blocks": [
+  {
+   "t": "texto",
+   "text": "La última semana del año viene llena: 25 citas en Madrid. El jueves 31 hay queimada en El Mono VK y, pasadas las campanadas, seis fiestas de Nochevieja en Honky Tonk, Maravillas Club, Moby Dick Club, Independance Club, La Reina Lagarta y el Wurlitzer Ballroom.\n\nY toda la semana, Hans Baldung Grien en el Prado y el Prerrafaelismo en la Fundación MAPFRE."
+  },
+  {
+   "t": "semana",
+   "from": "2026-12-28",
+   "to": "2027-01-03"
+  },
+  {
+   "t": "semana",
+   "from": "2027-01-04",
+   "to": "2027-01-13",
+   "title": "Se acerca",
+   "max": 4,
+   "empty": "Todavía no hay misas confirmadas para la semana siguiente."
+  },
+  {
+   "t": "texto",
+   "text": "¿Me falta alguna misa? Escríbeme y la añado. Guárdala y envíasela a quien te acompaña."
+  },
+  {
+   "t": "botones",
+   "items": [
+    {
+     "label": "Ver el horario completo",
+     "href": "/agenda/"
+    },
+    {
+     "label": "Toda la agenda en tu calendario",
+     "href": "@ics"
+    }
+   ]
+  }
+ ],
+ "instagram": true
+}
