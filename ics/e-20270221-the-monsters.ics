@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//La Capilla Oscura//Horario de misas//ES
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:The Five Cannons
+X-WR-CALNAME:The Monsters
 X-WR-TIMEZONE:Europe/Madrid
 BEGIN:VTIMEZONE
 TZID:Europe/Madrid
@@ -23,17 +23,17 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:e-20261223-the-five-cannons@lacapillaoscura.es
-DTSTAMP:20261227T000000Z
-DTSTART;TZID=Europe/Madrid:20261223T213000
-DTEND;TZID=Europe/Madrid:20261224T003000
-SUMMARY:The Five Cannons
+UID:e-20270221-the-monsters@lacapillaoscura.es
+DTSTAMP:20261228T000000Z
+DTSTART;TZID=Europe/Madrid:20270221T190000
+DTEND;TZID=Europe/Madrid:20270221T220000
+SUMMARY:The Monsters
 LOCATION:Fun House\, C/ Palafox 8
-DESCRIPTION:MISA · Conciertos · Rock y punk\nPrecio orientativo: 15 € (
- compra en la web oficial)\nEntradas: https://conciertos.club/madrid/concie
- rtos/134021-the-five-cannons\nHorario de misas · La Capilla Oscura · htt
- ps://lacapillaoscura.es/
-URL:https://conciertos.club/madrid/conciertos/134021-the-five-cannons
+DESCRIPTION:MISA · Conciertos · Rock y punk\nPrecio orientativo: 25 € 
+ · 30 € taquilla (compra en la web oficial)\nEntradas: https://www.funho
+ usemusicbar.com/conciertos/the-monsters/\nHorario de misas · La Capilla O
+ scura · https://lacapillaoscura.es/
+URL:https://www.funhousemusicbar.com/conciertos/the-monsters/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

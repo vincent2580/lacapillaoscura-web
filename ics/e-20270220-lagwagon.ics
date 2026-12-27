@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//La Capilla Oscura//Horario de misas//ES
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Rock en Familia · Christmas Party
+X-WR-CALNAME:Lagwagon
 X-WR-TIMEZONE:Europe/Madrid
 BEGIN:VTIMEZONE
 TZID:Europe/Madrid
@@ -23,18 +23,16 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:e-20261227-rock-en-familia-christmas-part@lacapillaoscura.es
-DTSTAMP:20261227T000000Z
-DTSTART;TZID=Europe/Madrid:20261227T120000
-DTEND;TZID=Europe/Madrid:20261227T150000
-SUMMARY:Rock en Familia · Christmas Party
-LOCATION:La Riviera
+UID:e-20270220-lagwagon@lacapillaoscura.es
+DTSTAMP:20261228T000000Z
+DTSTART;TZID=Europe/Madrid:20270220T210000
+DTEND;TZID=Europe/Madrid:20270221T000000
+SUMMARY:Lagwagon
+LOCATION:LAB · Sala Wagon\, Estación de Chamartín\, planta Ático
 DESCRIPTION:MISA · Conciertos · Rock y punk\nPrecio orientativo: sin conf
- irmar (compra en la web oficial)\nEntradas: https://www.notikumi.com/2026/
- 12/27/rock-en-familia-christmas-party-madrid\nHorario de misas · La Capil
- la Oscura · https://lacapillaoscura.es/
-URL:https://www.notikumi.com/2026/12/27/rock-en-familia-christmas-party-mad
- rid
+ irmar (compra en la web oficial)\nEntradas: https://www.wagon.live/\nHorar
+ io de misas · La Capilla Oscura · https://lacapillaoscura.es/
+URL:https://www.wagon.live/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
