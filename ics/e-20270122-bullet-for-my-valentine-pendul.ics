@@ -25,8 +25,8 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:e-20270122-bullet-for-my-valentine-pendul@lacapillaoscura.es
 DTSTAMP:20261227T000000Z
-DTSTART;TZID=Europe/Madrid:20270122T200000
-DTEND;TZID=Europe/Madrid:20270122T230000
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
 SUMMARY:Bullet For My Valentine + Pendulum + Dark Divine
 LOCATION:Palacio Vistalegre
 DESCRIPTION:MISA · Conciertos · Metal y heavy\nPrecio orientativo: desde 

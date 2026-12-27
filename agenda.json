@@ -369,7 +369,7 @@
    "venue": "Four Seasons Hotel Madrid",
    "type": "misa",
    "genre": "otros",
-   "price": "25 €",
+   "price": "desde 60,50 €",
    "url": "https://conciertos.club/madrid/conciertos/123588-tributo-a-metallica-candlelight",
    "pick": false
   },
@@ -382,8 +382,8 @@
    "venue": "Moby Dick Club",
    "type": "misa",
    "genre": "rock-punk",
-   "price": "15 € · 18 € taquilla",
-   "url": "https://www.mobydickclub.com/",
+   "price": "Entradas agotadas",
+   "url": "https://www.mobydickclub.com/programacion.php",
    "pick": false
   },
   {
@@ -408,8 +408,34 @@
    "venue": "Sala El Sol",
    "type": "misa",
    "genre": "rock-punk",
-   "price": null,
-   "url": "https://salaelsol.com/",
+   "price": "13 € + gastos",
+   "url": "https://salaelsol.com/eventos/perri-xmas-galerias-menospreciados-santa-canela-samsara/",
+   "pick": false
+  },
+  {
+   "id": "e-20261228-prerrafaelismo-itinerarios-fem",
+   "date": "2026-12-28",
+   "date_end": "2027-01-10",
+   "time": null,
+   "title": "Prerrafaelismo. Itinerarios femeninos, 1850-1914",
+   "venue": "Fundación MAPFRE, Sala Recoletos",
+   "type": "arte-sacro",
+   "genre": null,
+   "price": "5 € · Martes gratis",
+   "url": "https://www.madridcitytourism.com/agenda/prerrafaelismo-itinerarios-femeninos-1850-1914-fundacion-mapfre-sala-recoletos",
+   "pick": false
+  },
+  {
+   "id": "e-20261229-rebel-out-buggi-roots-jim",
+   "date": "2026-12-29",
+   "date_end": null,
+   "time": "21:00",
+   "title": "Rebel Out + BuGgi Roots + Jim",
+   "venue": "Sala Rockville",
+   "type": "misa",
+   "genre": "rock-punk",
+   "price": "10 € anticipada",
+   "url": "https://rockville.es/rebel-out-buggi-roots-jim/",
    "pick": false
   },
   {
@@ -422,7 +448,7 @@
    "type": "misa",
    "genre": "rock-punk",
    "price": "12 € · 15 € taquilla",
-   "url": "https://conciertos.club/madrid/conciertos/129222",
+   "url": "https://www.funhousemusicbar.com/conciertos/fer-cabildo-los-riffmakers/",
    "pick": false
   },
   {
@@ -478,6 +504,19 @@
    "pick": false
   },
   {
+   "id": "e-20261230-siblings-rock-jam",
+   "date": "2026-12-30",
+   "date_end": null,
+   "time": "20:30",
+   "title": "Siblings Rock Jam",
+   "venue": "Sala Rockville",
+   "type": "misa",
+   "genre": "otros",
+   "price": "Gratis",
+   "url": "https://rockville.es/",
+   "pick": false
+  },
+  {
    "id": "e-20261230-los-imposibles",
    "date": "2026-12-30",
    "date_end": null,
@@ -487,7 +526,7 @@
    "type": "misa",
    "genre": "rock-punk",
    "price": "15 € · 18 € taquilla",
-   "url": "https://conciertos.club/madrid/conciertos/134032-los-imposibles",
+   "url": "https://www.funhousemusicbar.com/conciertos/los-imposibles-3/",
    "pick": false
   },
   {
@@ -543,6 +582,19 @@
    "pick": false
   },
   {
+   "id": "e-20270101-nochevieja-gran-fiesta-de-noch",
+   "date": "2027-01-01",
+   "date_end": null,
+   "time": "01:00",
+   "title": "Nochevieja · Gran Fiesta de Nochevieja",
+   "venue": "Independance Club",
+   "type": "vigilia",
+   "genre": "otros",
+   "price": "desde 25 €",
+   "url": "https://dice.fm/event/6dyaxb-gran-fiesta-nochevieja-1st-jan-independance-club-madrid-tickets?lng=es",
+   "pick": false
+  },
+  {
    "id": "e-20270101-nochevieja-happy-new-year-part",
    "date": "2027-01-01",
    "date_end": null,
@@ -551,8 +603,8 @@
    "venue": "La Reina Lagarta",
    "type": "vigilia",
    "genre": "oscuro",
-   "price": null,
-   "url": "https://www.gotifiestas.com/eventos/",
+   "price": "Gratis",
+   "url": "https://www.gotifiestas.com/eventos/fiesta-nochevieja-la-reina-lagarta-the-purge-sessions/",
    "pick": false
   },
   {
@@ -569,16 +621,42 @@
    "pick": false
   },
   {
+   "id": "e-20270101-the-ultimate-stone-roses-tribu",
+   "date": "2027-01-01",
+   "date_end": null,
+   "time": "21:00",
+   "title": "The Ultimate Stone Roses · tributo a The Stone Roses",
+   "venue": "Sala El Sol",
+   "type": "misa",
+   "genre": "otros",
+   "price": "22 € + gastos",
+   "url": "https://salaelsol.com/eventos/the-ultimate-stone-roses/",
+   "pick": false
+  },
+  {
    "id": "e-20270102-sex-museum",
    "date": "2027-01-02",
    "date_end": null,
-   "time": "21:00",
+   "time": "20:00",
    "title": "Sex Museum",
    "venue": "Sala El Sol",
    "type": "misa",
    "genre": "rock-punk",
-   "price": null,
-   "url": "https://conciertos.club/madrid/conciertos/131106-sex-museum",
+   "price": "25 € + gastos · 30 € + gastos taquilla",
+   "url": "https://salaelsol.com/eventos/sex-museum-3/",
+   "pick": false
+  },
+  {
+   "id": "e-20270102-blues-a-tres-bandas-ii-blue-po",
+   "date": "2027-01-02",
+   "date_end": null,
+   "time": "21:00",
+   "title": "Blues a Tres Bandas II: Blue Poison + The Fade Out + Air Blues",
+   "venue": "Sala Clamores",
+   "type": "misa",
+   "genre": "otros",
+   "price": "15 € + gastos",
+   "url": "https://www.salaclamores.com/eventos/blues-a-tres-bandas-ii-edicion-clamores-live-concierto-sabado-2-enero-2027-madrid",
    "pick": false
   },
   {
@@ -591,7 +669,7 @@
    "type": "misa",
    "genre": "rock-punk",
    "price": "10 € · 13 € taquilla",
-   "url": "https://conciertos.club/madrid/conciertos/134031-the-bank-robbers",
+   "url": "https://www.funhousemusicbar.com/conciertos/thebankrobbers/",
    "pick": false
   },
   {
@@ -605,19 +683,6 @@
    "genre": "rock-punk",
    "price": "Desde 15 €",
    "url": "https://www.taquilla.com/alcala-de-henares/ego-events-alcala-de-henares",
-   "pick": false
-  },
-  {
-   "id": "e-20270102-blues-a-tres-bandas-ii-blue-po",
-   "date": "2027-01-02",
-   "date_end": null,
-   "time": "22:30",
-   "title": "Blues a Tres Bandas II: Blue Poison + The Fade Out + Air Blues",
-   "venue": "Sala Clamores",
-   "type": "misa",
-   "genre": "otros",
-   "price": "16,50 €",
-   "url": "https://www.laganzua.net/conciertos/blue-poison-the-fade-out-air-blues-madrid-1018391",
    "pick": false
   },
   {
@@ -644,6 +709,45 @@
    "genre": "rock-punk",
    "price": "8 € · 10 € taquilla",
    "url": "https://rockville.es/rockets-blues-band-six-vice/",
+   "pick": false
+  },
+  {
+   "id": "e-20270103-perri-xmas-donde-antes-bailaba",
+   "date": "2027-01-03",
+   "date_end": null,
+   "time": "20:30",
+   "title": "Perri Xmas: Donde Antes Bailaban + Salmonetes Enfadados + Santiago de Aranda",
+   "venue": "Sala El Sol",
+   "type": "misa",
+   "genre": "rock-punk",
+   "price": "13 € + gastos",
+   "url": "https://salaelsol.com/eventos/perri-xmas-donde-antes-bailaban-salmonetes-enfadados-santiago-de-aranda/",
+   "pick": false
+  },
+  {
+   "id": "e-20270103-la-ley-innata-de-extremoduro-c",
+   "date": "2027-01-03",
+   "date_end": null,
+   "time": "21:00",
+   "title": "La Ley Innata, de Extremoduro (Candlelight)",
+   "venue": "Four Seasons Hotel Madrid",
+   "type": "misa",
+   "genre": "otros",
+   "price": "desde 53,50 €",
+   "url": "https://feverup.com/m/585677",
+   "pick": false
+  },
+  {
+   "id": "e-20270104-perri-xmas-fortuna-felipe-sexo",
+   "date": "2027-01-04",
+   "date_end": null,
+   "time": "20:30",
+   "title": "Perri Xmas: Fortuna + Felipe Sexo",
+   "venue": "Sala El Sol",
+   "type": "misa",
+   "genre": "rock-punk",
+   "price": "13 € + gastos",
+   "url": "https://salaelsol.com/eventos/perri-xmas-fortuna-felipe-sexo/",
    "pick": false
   },
   {
@@ -686,6 +790,19 @@
    "pick": false
   },
   {
+   "id": "e-20270106-iberia-sumergida-tributo-a-her",
+   "date": "2027-01-06",
+   "date_end": null,
+   "time": "21:00",
+   "title": "Iberia Sumergida · tributo a Héroes del Silencio",
+   "venue": "Sala El Sol",
+   "type": "misa",
+   "genre": "otros",
+   "price": "desde 16 €",
+   "url": "https://mutick.com/e/entradas-iberia-sumergia-especial-reyes-madrid",
+   "pick": false
+  },
+  {
    "id": "e-20270106-pogofest-iv-babylon-marx-ha-mu",
    "date": "2027-01-06",
    "date_end": null,
@@ -725,6 +842,19 @@
    "pick": false
   },
   {
+   "id": "e-20270107-la-banda-del-69-the-credenbeat",
+   "date": "2027-01-07",
+   "date_end": null,
+   "time": "21:00",
+   "title": "La Banda del 69 + The Credenbeat",
+   "venue": "Fun House",
+   "type": "misa",
+   "genre": "otros",
+   "price": "10 € · 12 € taquilla",
+   "url": "https://www.funhousemusicbar.com/conciertos/la-banda-del-69-the-credenbeat/",
+   "pick": false
+  },
+  {
    "id": "e-20270107-pogofest-iv-pagafantas-grupo-s",
    "date": "2027-01-07",
    "date_end": null,
@@ -746,7 +876,7 @@
    "venue": "Revi Live",
    "type": "misa",
    "genre": "metal",
-   "price": "desde 33 €",
+   "price": "desde 33 € · 40 € taquilla",
    "url": "https://mutick.com/e/entradas-adrian-vandenberg-en-madrid",
    "pick": false
   },
@@ -816,6 +946,19 @@
    "pick": false
   },
   {
+   "id": "e-20270108-godino-playa-garufa",
+   "date": "2027-01-08",
+   "date_end": null,
+   "time": "21:30",
+   "title": "Godino + Playa Garufa",
+   "venue": "Fun House",
+   "type": "misa",
+   "genre": "rock-punk",
+   "price": "12 € taquilla",
+   "url": "https://www.funhousemusicbar.com/conciertos/godino-y-playa-garufa/",
+   "pick": false
+  },
+  {
    "id": "e-20270108-metalcore-and-nu-metal-history",
    "date": "2027-01-08",
    "date_end": null,
@@ -826,6 +969,19 @@
    "genre": "metal",
    "price": "11 € con copa · 18 € con dos",
    "url": "https://independanceclub.com/products/metalcore-and-nu-metal-history-special-party-viernes-08-enero-de-23-30h-a-06h",
+   "pick": false
+  },
+  {
+   "id": "e-20270109-mercado-de-motores",
+   "date": "2027-01-09",
+   "date_end": "2027-01-10",
+   "time": "11:00",
+   "title": "Mercado de Motores",
+   "venue": "Museo del Ferrocarril",
+   "type": "reliquias",
+   "genre": null,
+   "price": "Gratis",
+   "url": "https://www.madridcitytourism.com/agenda/mercado-de-motores-museo-del-ferrocarril",
    "pick": false
   },
   {
@@ -842,6 +998,45 @@
    "pick": false
   },
   {
+   "id": "e-20270109-ama-tributo-a-extremoduro",
+   "date": "2027-01-09",
+   "date_end": null,
+   "time": "17:00",
+   "title": "Ama · tributo a Extremoduro",
+   "venue": "Siroco",
+   "type": "misa",
+   "genre": "otros",
+   "price": "15 € anticipada",
+   "url": "https://siroco.es/eventos/ama-tributo-a-extremoduro/",
+   "pick": false
+  },
+  {
+   "id": "e-20270109-la-ley-innata-de-extremoduro-c",
+   "date": "2027-01-09",
+   "date_end": null,
+   "time": "17:00",
+   "title": "La Ley Innata, de Extremoduro (Candlelight)",
+   "venue": "Four Seasons Hotel Madrid",
+   "type": "misa",
+   "genre": "otros",
+   "price": "desde 59,50 €",
+   "url": "https://feverup.com/m/585677",
+   "pick": false
+  },
+  {
+   "id": "e-20270109-tardeo-clasicos-del-rock-runaw",
+   "date": "2027-01-09",
+   "date_end": null,
+   "time": "18:00",
+   "title": "Tardeo Clásicos del Rock + Runaway (tributo a Bon Jovi)",
+   "venue": "Independance Club",
+   "type": "vigilia",
+   "genre": "otros",
+   "price": "desde 10 € con consumición",
+   "url": "https://feverup.com/m/836167",
+   "pick": false
+  },
+  {
    "id": "e-20270109-estutu-asinus-sot-fitoskins",
    "date": "2027-01-09",
    "date_end": null,
@@ -850,8 +1045,8 @@
    "venue": "Sala La Trinchera",
    "type": "misa",
    "genre": "rock-punk",
-   "price": null,
-   "url": "https://primeralineavkbar.com/index.php/trinchera/",
+   "price": "12,29 €",
+   "url": "https://entradium.com/events/abriendo-grieta",
    "pick": false
   },
   {
@@ -865,6 +1060,19 @@
    "genre": "metal",
    "price": "12 €",
    "url": "https://entradas.conciertos.club/es/events/teksuo-madrid",
+   "pick": false
+  },
+  {
+   "id": "e-20270109-le-grand-miercoles",
+   "date": "2027-01-09",
+   "date_end": null,
+   "time": "20:30",
+   "title": "Le Grand Miércoles + The Hi-Hats",
+   "venue": "Fun House",
+   "type": "misa",
+   "genre": "rock-punk",
+   "price": "12 € · 14 € taquilla",
+   "url": "https://www.funhousemusicbar.com/conciertos/le-grand-miercoles-the-hi-hats/",
    "pick": false
   },
   {
@@ -894,6 +1102,19 @@
    "pick": false
   },
   {
+   "id": "e-20270109-onza",
+   "date": "2027-01-09",
+   "date_end": null,
+   "time": "21:30",
+   "title": "ONZA",
+   "venue": "Sala Clamores",
+   "type": "misa",
+   "genre": "rock-punk",
+   "price": "20 € + gastos",
+   "url": "https://www.salaclamores.com/eventos/onza-rock-harcore-clamores-live-concierto-sabado-9-enero-2027-madrid",
+   "pick": false
+  },
+  {
    "id": "e-20270109-titeres",
    "date": "2027-01-09",
    "date_end": null,
@@ -904,6 +1125,19 @@
    "genre": "rock-punk",
    "price": "12 € · 15 € taquilla",
    "url": "https://rockville.es/titeres/",
+   "pick": false
+  },
+  {
+   "id": "e-20270109-noche-extremoduro-platero-y-tu",
+   "date": "2027-01-09",
+   "date_end": null,
+   "time": "23:30",
+   "title": "Noche Extremoduro, Platero y Tú, Marea y La Raíz + Agila en directo",
+   "venue": "Independance Club",
+   "type": "vigilia",
+   "genre": "otros",
+   "price": "desde 11 € con consumición",
+   "url": "https://dice.fm/event/5wonol-extremoduro-platero-y-tu-marea-la-raz-concierto-tributo-y-sesin-9th-jan-independance-club-madrid-tickets?lng=es",
    "pick": false
   },
   {
@@ -930,6 +1164,19 @@
    "genre": "otros",
    "price": "10 € taquilla con cerveza",
    "url": "https://rockville.es/mayores-con-reparos/",
+   "pick": false
+  },
+  {
+   "id": "e-20270110-peaky-blinders-candlelight",
+   "date": "2027-01-10",
+   "date_end": null,
+   "time": "20:30",
+   "title": "Peaky Blinders (Candlelight)",
+   "venue": "Hotel Wellington",
+   "type": "misa",
+   "genre": "otros",
+   "price": "desde 27,50 €",
+   "url": "https://feverup.com/m/842600",
    "pick": false
   },
   {
@@ -1093,7 +1340,7 @@
    "date": "2027-01-19",
    "date_end": null,
    "time": "17:00",
-   "title": "Rhapsody of Fire + Serious Black + Sumasq + Aeon Gods + Rock Out",
+   "title": "Rhapsody of Fire + Serious Black + Submasq + Aeon Gods + Rock Out",
    "venue": "Revi Live",
    "type": "misa",
    "genre": "metal",
@@ -1167,24 +1414,11 @@
    "pick": false
   },
   {
-   "id": "e-20270122-bullet-for-my-valentine-pendul",
-   "date": "2027-01-22",
-   "date_end": null,
-   "time": "20:00",
-   "title": "Bullet For My Valentine + Pendulum + Dark Divine",
-   "venue": "Palacio Vistalegre",
-   "type": "misa",
-   "genre": "metal",
-   "price": "desde 70 €",
-   "url": "https://www.palaciovistalegre.com/event/bullet-for-my-valentine-3/",
-   "pick": false
-  },
-  {
    "id": "e-20270122-burnoutx-no-drama",
    "date": "2027-01-22",
    "date_end": null,
    "time": "21:00",
-   "title": "BurnoutX + No Drama",
+   "title": "BurnoutX + Loops + No Drama",
    "venue": "Sala La Trinchera",
    "type": "misa",
    "genre": "rock-punk",
@@ -1219,6 +1453,19 @@
    "pick": false
   },
   {
+   "id": "e-20270122-bullet-for-my-valentine-pendul",
+   "date": "2027-01-22",
+   "date_end": null,
+   "time": null,
+   "title": "Bullet For My Valentine + Pendulum + Dark Divine",
+   "venue": "Palacio Vistalegre",
+   "type": "misa",
+   "genre": "metal",
+   "price": "desde 70 €",
+   "url": "https://www.palaciovistalegre.com/event/bullet-for-my-valentine-3/",
+   "pick": false
+  },
+  {
    "id": "e-20270123-astray-valley-heleven-kubika",
    "date": "2027-01-23",
    "date_end": null,
@@ -1228,7 +1475,7 @@
    "type": "misa",
    "genre": "metal",
    "price": "15 € + gastos · 20 € taquilla",
-   "url": "https://conciertos.revi.live/",
+   "url": "https://ticketgate.es/es/events/astray-valley-en-madrid",
    "pick": false
   },
   {
@@ -1236,12 +1483,12 @@
    "date": "2027-01-23",
    "date_end": null,
    "time": "20:00",
-   "title": "Moñigo + Zuriak + Desorden",
+   "title": "Moñigo + Zuriak + Desorden Subterráneo",
    "venue": "Sala La Trinchera",
    "type": "misa",
    "genre": "rock-punk",
-   "price": "desde 10 €",
-   "url": "https://primeralineavkbar.com/index.php/trinchera/",
+   "price": "12 € + gastos",
+   "url": "https://ticketrona.com/evento/monigo-zuriak-desorden-en-madrid",
    "pick": false
   },
   {
@@ -1279,8 +1526,21 @@
    "venue": "Big Mama Ballroom",
    "type": "misa",
    "genre": "otros",
-   "price": null,
+   "price": "16 €",
    "url": "https://bigmamaballroom.com/programacion/",
+   "pick": false
+  },
+  {
+   "id": "e-20270123-in-verse-velkhanos",
+   "date": "2027-01-23",
+   "date_end": null,
+   "time": "21:00",
+   "title": "In Verse + Velkhanos",
+   "venue": "Hangar 48",
+   "type": "misa",
+   "genre": "metal",
+   "price": "12 € · 15 € taquilla (con consumición)",
+   "url": "https://hangar48.es/live-music/",
    "pick": false
   },
   {
@@ -1332,7 +1592,7 @@
    "type": "misa",
    "genre": "rock-punk",
    "price": null,
-   "url": "https://inverfest.com/conciertos/los-enemigos-2027-01-23/",
+   "url": "https://inverfest.com/conciertos/los-enemigos-2027-01-24/",
    "pick": false
   },
   {
@@ -1544,6 +1804,19 @@
    "pick": false
   },
   {
+   "id": "e-20270205-toundra",
+   "date": "2027-02-05",
+   "date_end": null,
+   "time": "20:30",
+   "title": "Toundra",
+   "venue": "Sala But",
+   "type": "misa",
+   "genre": "rock-punk",
+   "price": "20 €",
+   "url": "https://inverfest.com/conciertos/toundra-2027-02-05/",
+   "pick": false
+  },
+  {
    "id": "e-20270205-whitechapel-sylosis-200-stab-w",
    "date": "2027-02-05",
    "date_end": null,
@@ -1635,6 +1908,19 @@
    "pick": false
   },
   {
+   "id": "e-20270212-the-numetal-resurrection",
+   "date": "2027-02-12",
+   "date_end": null,
+   "time": null,
+   "title": "The Nümetal Resurrection",
+   "venue": "Wagon",
+   "type": "misa",
+   "genre": "otros",
+   "price": null,
+   "url": "https://www.wagon.live/",
+   "pick": false
+  },
+  {
    "id": "e-20270213-blutengel-psideralica",
    "date": "2027-02-13",
    "date_end": null,
@@ -1671,6 +1957,19 @@
    "genre": "rock-punk",
    "price": "16,69 €",
    "url": "https://feverup.com/m/828555",
+   "pick": false
+  },
+  {
+   "id": "e-20270213-fausto-taranto",
+   "date": "2027-02-13",
+   "date_end": null,
+   "time": "21:00",
+   "title": "Fausto Taranto",
+   "venue": "Revi Space",
+   "type": "misa",
+   "genre": "metal",
+   "price": null,
+   "url": "https://conciertos.revi.live/",
    "pick": false
   }
  ]

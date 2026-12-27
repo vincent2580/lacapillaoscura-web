@@ -28,12 +28,12 @@ DTSTAMP:20261227T000000Z
 DTSTART;TZID=Europe/Madrid:20261227T203000
 DTEND;TZID=Europe/Madrid:20261227T233000
 SUMMARY:Los Petersellers · La previa de Santos Inocentes
-LOCATION:Moby Dick Club
-DESCRIPTION:MISA · Conciertos · Rock y punk\nPrecio orientativo: 15 € 
- · 18 € taquilla (compra en la web oficial)\nEntradas: https://www.mobyd
- ickclub.com/\nHorario de misas · La Capilla Oscura · https://lacapillaos
- cura.es/
-URL:https://www.mobydickclub.com/
+LOCATION:Moby Dick Club\, Avenida de Brasil 5
+DESCRIPTION:MISA · Conciertos · Rock y punk\nPrecio orientativo: Entradas
+  agotadas (compra en la web oficial)\nEntradas: https://www.mobydickclub.c
+ om/programacion.php\nHorario de misas · La Capilla Oscura · https://laca
+ pillaoscura.es/
+URL:https://www.mobydickclub.com/programacion.php
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

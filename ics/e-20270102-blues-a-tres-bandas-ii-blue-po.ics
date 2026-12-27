@@ -25,16 +25,17 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:e-20270102-blues-a-tres-bandas-ii-blue-po@lacapillaoscura.es
 DTSTAMP:20261227T000000Z
-DTSTART;TZID=Europe/Madrid:20270102T223000
-DTEND;TZID=Europe/Madrid:20270103T013000
+DTSTART;TZID=Europe/Madrid:20270102T210000
+DTEND;TZID=Europe/Madrid:20270103T000000
 SUMMARY:Blues a Tres Bandas II: Blue Poison + The Fade Out + Air Blues
 LOCATION:Sala Clamores\, C/ Alburquerque 14
 DESCRIPTION:MISA · Conciertos · Fuera del altar (jazz\, folk\, otros)\nPr
- ecio orientativo: 16\,50 € (compra en la web oficial)\nEntradas: https:/
- /www.laganzua.net/conciertos/blue-poison-the-fade-out-air-blues-madrid-101
- 8391\nHorario de misas · La Capilla Oscura · https://lacapillaoscura.es/
-URL:https://www.laganzua.net/conciertos/blue-poison-the-fade-out-air-blues-
- madrid-1018391
+ ecio orientativo: 15 € + gastos (compra en la web oficial)\nEntradas: ht
+ tps://www.salaclamores.com/eventos/blues-a-tres-bandas-ii-edicion-clamores
+ -live-concierto-sabado-2-enero-2027-madrid\nHorario de misas · La Capilla
+  Oscura · https://lacapillaoscura.es/
+URL:https://www.salaclamores.com/eventos/blues-a-tres-bandas-ii-edicion-cla
+ mores-live-concierto-sabado-2-enero-2027-madrid
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

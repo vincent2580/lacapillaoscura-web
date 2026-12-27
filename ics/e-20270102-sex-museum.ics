@@ -25,15 +25,15 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:e-20270102-sex-museum@lacapillaoscura.es
 DTSTAMP:20261227T000000Z
-DTSTART;TZID=Europe/Madrid:20270102T210000
-DTEND;TZID=Europe/Madrid:20270103T000000
+DTSTART;TZID=Europe/Madrid:20270102T200000
+DTEND;TZID=Europe/Madrid:20270102T230000
 SUMMARY:Sex Museum
 LOCATION:Sala El Sol\, C/ Jardines 3
-DESCRIPTION:MISA · Conciertos · Rock y punk\nPrecio orientativo: sin conf
- irmar (compra en la web oficial)\nEntradas: https://conciertos.club/madrid
- /conciertos/131106-sex-museum\nHorario de misas · La Capilla Oscura · ht
- tps://lacapillaoscura.es/
-URL:https://conciertos.club/madrid/conciertos/131106-sex-museum
+DESCRIPTION:MISA · Conciertos · Rock y punk\nPrecio orientativo: 25 € +
+  gastos · 30 € + gastos taquilla (compra en la web oficial)\nEntradas: 
+ https://salaelsol.com/eventos/sex-museum-3/\nHorario de misas · La Capill
+ a Oscura · https://lacapillaoscura.es/
+URL:https://salaelsol.com/eventos/sex-museum-3/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

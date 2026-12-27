@@ -29,10 +29,12 @@ DTSTART;TZID=Europe/Madrid:20261228T203000
 DTEND;TZID=Europe/Madrid:20261228T233000
 SUMMARY:Perri Xmas: Galerías Menospreciados + Santa Canela + Samsara
 LOCATION:Sala El Sol\, C/ Jardines 3
-DESCRIPTION:MISA · Conciertos · Rock y punk\nPrecio orientativo: sin conf
- irmar (compra en la web oficial)\nEntradas: https://salaelsol.com/\nHorari
- o de misas · La Capilla Oscura · https://lacapillaoscura.es/
-URL:https://salaelsol.com/
+DESCRIPTION:MISA · Conciertos · Rock y punk\nPrecio orientativo: 13 € +
+  gastos (compra en la web oficial)\nEntradas: https://salaelsol.com/evento
+ s/perri-xmas-galerias-menospreciados-santa-canela-samsara/\nHorario de mis
+ as · La Capilla Oscura · https://lacapillaoscura.es/
+URL:https://salaelsol.com/eventos/perri-xmas-galerias-menospreciados-santa-
+ canela-samsara/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

@@ -3,8 +3,8 @@ VERSION:2.0
 PRODID:-//La Capilla Oscura//Horario de misas//ES
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Rhapsody of Fire + Serious Black + Sumasq + Aeon Gods + Rock O
- ut
+X-WR-CALNAME:Rhapsody of Fire + Serious Black + Submasq + Aeon Gods + Rock 
+ Out
 X-WR-TIMEZONE:Europe/Madrid
 BEGIN:VTIMEZONE
 TZID:Europe/Madrid
@@ -28,7 +28,7 @@ UID:e-20270119-rhapsody-of-fire-serious-black@lacapillaoscura.es
 DTSTAMP:20261227T000000Z
 DTSTART;TZID=Europe/Madrid:20270119T170000
 DTEND;TZID=Europe/Madrid:20270119T200000
-SUMMARY:Rhapsody of Fire + Serious Black + Sumasq + Aeon Gods + Rock Out
+SUMMARY:Rhapsody of Fire + Serious Black + Submasq + Aeon Gods + Rock Out
 LOCATION:Revi Live\, C/ Los Cavilas 4
 DESCRIPTION:MISA · Conciertos · Metal y heavy\nPrecio orientativo: 35 €
   (compra en la web oficial)\nEntradas: https://www.madnesslive.es/es/conci

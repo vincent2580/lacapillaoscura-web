@@ -57,6 +57,17 @@ Más en lacapillaoscura.es/templos/#p-cafe-la-palma</description>
 <ExtendedData><Data name="Tipo"><value>Sala</value></Data><Data name="Ubicación"><value>exacta</value></Data><Data name="Ficha LCO"><value>https://lacapillaoscura.es/templos/#p-cafe-la-palma</value></Data></ExtendedData>
 <Point><coordinates>-3.70799,40.42677,0</coordinates></Point>
 </Placemark>
+<Placemark id="p-fotomaton-bar">
+<name>Fotomatón Bar</name>
+<description>Sala · Rock y punk, Oscuro (goth · darkwave · EBM · post-punk), Fuera del altar (jazz, folk, otros)
+Plaza del Conde de Toreno 2 · Centro (Noviciado) · Madrid
+https://www.madridcitytourism.com/puntos-de-interes/fotomaton-bar
+https://www.instagram.com/fotomatonbar/
+Más en lacapillaoscura.es/templos/#p-fotomaton-bar</description>
+<styleUrl>#lco-sala</styleUrl>
+<ExtendedData><Data name="Tipo"><value>Sala</value></Data><Data name="Ubicación"><value>exacta</value></Data><Data name="Ficha LCO"><value>https://lacapillaoscura.es/templos/#p-fotomaton-bar</value></Data></ExtendedData>
+<Point><coordinates>-3.70964,40.42466,0</coordinates></Point>
+</Placemark>
 <Placemark id="p-fun-house">
 <name>Fun House</name>
 <description>Sala · Rock y punk
@@ -80,6 +91,16 @@ Más en lacapillaoscura.es/templos/#p-gruta-77</description>
 <styleUrl>#lco-sala</styleUrl>
 <ExtendedData><Data name="Tipo"><value>Sala</value></Data><Data name="Ubicación"><value>exacta</value></Data><Data name="Ficha LCO"><value>https://lacapillaoscura.es/templos/#p-gruta-77</value></Data></ExtendedData>
 <Point><coordinates>-3.73149,40.39095,0</coordinates></Point>
+</Placemark>
+<Placemark id="p-hangar-48">
+<name>Hangar 48</name>
+<description>Sala · Metal y heavy, Rock y punk, Oscuro (goth · darkwave · EBM · post-punk), Fuera del altar (jazz, folk, otros)
+C/ Bailén 24 · La Latina · Madrid
+https://hangar48.es/
+Más en lacapillaoscura.es/templos/#p-hangar-48</description>
+<styleUrl>#lco-sala</styleUrl>
+<ExtendedData><Data name="Tipo"><value>Sala</value></Data><Data name="Ubicación"><value>exacta</value></Data><Data name="Ficha LCO"><value>https://lacapillaoscura.es/templos/#p-hangar-48</value></Data></ExtendedData>
+<Point><coordinates>-3.71417,40.41137,0</coordinates></Point>
 </Placemark>
 <Placemark id="p-la-riviera">
 <name>La Riviera</name>
@@ -115,6 +136,17 @@ Más en lacapillaoscura.es/templos/#p-revi-live</description>
 <styleUrl>#lco-sala</styleUrl>
 <ExtendedData><Data name="Tipo"><value>Sala</value></Data><Data name="Ubicación"><value>exacta</value></Data><Data name="Ficha LCO"><value>https://lacapillaoscura.es/templos/#p-revi-live</value></Data></ExtendedData>
 <Point><coordinates>-3.58972,40.40086,0</coordinates></Point>
+</Placemark>
+<Placemark id="p-sala-but">
+<name>Sala But</name>
+<description>Sala · Rock y punk, Oscuro (goth · darkwave · EBM · post-punk), Fuera del altar (jazz, folk, otros)
+C/ Barceló 11 · Centro (Tribunal) · Madrid
+https://www.salabut.es/
+https://www.instagram.com/sala.but/
+Más en lacapillaoscura.es/templos/#p-sala-but</description>
+<styleUrl>#lco-sala</styleUrl>
+<ExtendedData><Data name="Tipo"><value>Sala</value></Data><Data name="Ubicación"><value>exacta</value></Data><Data name="Ficha LCO"><value>https://lacapillaoscura.es/templos/#p-sala-but</value></Data></ExtendedData>
+<Point><coordinates>-3.69971,40.42702,0</coordinates></Point>
 </Placemark>
 <Placemark id="p-sala-clamores">
 <name>Sala Clamores</name>
@@ -277,6 +309,17 @@ Más en lacapillaoscura.es/templos/#p-the-rocklab</description>
 <styleUrl>#lco-sala</styleUrl>
 <ExtendedData><Data name="Tipo"><value>Sala</value></Data><Data name="Ubicación"><value>exacta</value></Data><Data name="Ficha LCO"><value>https://lacapillaoscura.es/templos/#p-the-rocklab</value></Data></ExtendedData>
 <Point><coordinates>-3.52847,40.43597,0</coordinates></Point>
+</Placemark>
+<Placemark id="p-uni-madrid">
+<name>UNI Madrid</name>
+<description>Sala · Metal y heavy, Oscuro (goth · darkwave · EBM · post-punk), Fuera del altar (jazz, folk, otros)
+C/ Cea Bermúdez 21 · Chamberí · Madrid
+https://www.madridcitytourism.com/puntos-de-interes/sala-uni-madrid
+https://www.instagram.com/salaunimadrid/
+Más en lacapillaoscura.es/templos/#p-uni-madrid</description>
+<styleUrl>#lco-sala</styleUrl>
+<ExtendedData><Data name="Tipo"><value>Sala</value></Data><Data name="Ubicación"><value>exacta</value></Data><Data name="Ficha LCO"><value>https://lacapillaoscura.es/templos/#p-uni-madrid</value></Data></ExtendedData>
+<Point><coordinates>-3.70952,40.43870,0</coordinates></Point>
 </Placemark>
 <Placemark id="p-wagon">
 <name>Wagon</name>

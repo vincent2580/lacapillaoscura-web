@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//La Capilla Oscura//Horario de misas//ES
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Moñigo + Zuriak + Desorden
+X-WR-CALNAME:Moñigo + Zuriak + Desorden Subterráneo
 X-WR-TIMEZONE:Europe/Madrid
 BEGIN:VTIMEZONE
 TZID:Europe/Madrid
@@ -27,13 +27,13 @@ UID:e-20270123-monigo-zuriak-desorden@lacapillaoscura.es
 DTSTAMP:20261227T000000Z
 DTSTART;TZID=Europe/Madrid:20270123T200000
 DTEND;TZID=Europe/Madrid:20270123T230000
-SUMMARY:Moñigo + Zuriak + Desorden
+SUMMARY:Moñigo + Zuriak + Desorden Subterráneo
 LOCATION:Sala La Trinchera\, C/ Josefa Díaz 4
-DESCRIPTION:MISA · Conciertos · Rock y punk\nPrecio orientativo: desde 10
-  € (compra en la web oficial)\nEntradas: https://primeralineavkbar.com/i
- ndex.php/trinchera/\nHorario de misas · La Capilla Oscura · https://laca
- pillaoscura.es/
-URL:https://primeralineavkbar.com/index.php/trinchera/
+DESCRIPTION:MISA · Conciertos · Rock y punk\nPrecio orientativo: 12 € +
+  gastos (compra en la web oficial)\nEntradas: https://ticketrona.com/event
+ o/monigo-zuriak-desorden-en-madrid\nHorario de misas · La Capilla Oscura 
+ · https://lacapillaoscura.es/
+URL:https://ticketrona.com/evento/monigo-zuriak-desorden-en-madrid
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

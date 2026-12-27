@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//La Capilla Oscura//Horario de misas//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Tardeo Clásicos del Rock + Runaway (tributo a Bon Jovi)
+X-WR-TIMEZONE:Europe/Madrid
+BEGIN:VTIMEZONE
+TZID:Europe/Madrid
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:e-20270109-tardeo-clasicos-del-rock-runaw@lacapillaoscura.es
+DTSTAMP:20261227T000000Z
+DTSTART;TZID=Europe/Madrid:20270109T180000
+DTEND;TZID=Europe/Madrid:20270109T210000
+SUMMARY:Tardeo Clásicos del Rock + Runaway (tributo a Bon Jovi)
+LOCATION:Independance Club\, C/ Atocha 127
+DESCRIPTION:VIGILIA · Fiestas · Fuera del altar (jazz\, folk\, otros)\nPr
+ ecio orientativo: desde 10 € con consumición (compra en la web oficial)
+ \nEntradas: https://feverup.com/m/836167\nHorario de misas · La Capilla O
+ scura · https://lacapillaoscura.es/
+URL:https://feverup.com/m/836167
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
