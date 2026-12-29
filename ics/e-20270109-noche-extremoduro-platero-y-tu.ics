@@ -25,7 +25,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:e-20270109-noche-extremoduro-platero-y-tu@lacapillaoscura.es
-DTSTAMP:20261229T000000Z
+DTSTAMP:20261230T000000Z
 DTSTART;TZID=Europe/Madrid:20270109T233000
 DTEND;TZID=Europe/Madrid:20270110T023000
 SUMMARY:Noche Extremoduro\, Platero y Tú\, Marea y La Raíz + Agila en dir
