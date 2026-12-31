@@ -410,7 +410,7 @@
    "genre": "rock-punk",
    "price": "10 € taquilla",
    "url": "https://wurlitzerballroom.com/concierto/placa-menerva-2026-01-05",
-   "pick": false
+   "pick": true
   },
   {
    "id": "e-20270105-rockin-kings-junior-marvel-joh",
@@ -449,7 +449,7 @@
    "genre": "rock-punk",
    "price": "10 € taquilla",
    "url": "https://wurlitzerballroom.com/concierto/babylon-marx-ha-muerto-2026-01-06",
-   "pick": false
+   "pick": true
   },
   {
    "id": "e-20270107-3chords-and-the-shout-superpez",
@@ -501,7 +501,7 @@
    "genre": "rock-punk",
    "price": "10 € taquilla",
    "url": "https://wurlitzerballroom.com/concierto/pagafantas-grupo-sorpresa-2026-01-07",
-   "pick": false
+   "pick": true
   },
   {
    "id": "e-20270108-adrian-vandenberg",
@@ -514,7 +514,7 @@
    "genre": "metal",
    "price": "desde 33 € · 40 € taquilla",
    "url": "https://mutick.com/e/entradas-adrian-vandenberg-en-madrid",
-   "pick": false
+   "pick": true
   },
   {
    "id": "e-20270108-carolina-durante-fin-de-la-ave",
@@ -566,7 +566,7 @@
    "genre": "metal",
    "price": "12 € · 15 € taquilla",
    "url": "https://barracudasrockbar.com/event/crucifucked-mutilated-judge-morkt/",
-   "pick": false
+   "pick": true
   },
   {
    "id": "e-20270108-spammerheads-azote-mental",
@@ -579,7 +579,7 @@
    "genre": "oscuro",
    "price": "16,86 €",
    "url": "https://link.dice.fm/qce7c03a16f3",
-   "pick": false
+   "pick": true
   },
   {
    "id": "e-20270108-godino-playa-garufa",
@@ -618,7 +618,7 @@
    "genre": null,
    "price": "Gratis",
    "url": "https://www.madridcitytourism.com/agenda/mercado-de-motores-museo-del-ferrocarril",
-   "pick": false
+   "pick": true
   },
   {
    "id": "e-20270109-howlin-ramblers-x-anniversary",
@@ -722,7 +722,7 @@
    "genre": "metal",
    "price": "desde 43 €",
    "url": "https://www.movistararena.es/programacion/evento/warcry-xxv-aniversario/9-1-2027/20:30",
-   "pick": false
+   "pick": true
   },
   {
    "id": "e-20270109-anti-guays-20-anos",
@@ -787,7 +787,7 @@
    "genre": "metal",
    "price": "17 € · 23 € taquilla",
    "url": "https://conciertos.revi.live/",
-   "pick": false
+   "pick": true
   },
   {
    "id": "e-20270110-mayores-con-reparos",
