@@ -38,7 +38,11 @@
   weeks.forEach(function (w, i) {
     if (w.getAttribute("data-start") <= today && today <= w.getAttribute("data-end")) curWeek = i;
   });
-  var state = { view: "week", wi: curWeek, type: {}, genre: {} };
+  var state = { view: "week", wi: curWeek, type: {}, genre: {}, past: false };
+
+  // days of this week that are over: folded under one button, so the page opens on today
+  var pastBtn = doc.querySelector("[data-past]");
+  function pastDays() { return weeks[curWeek] ? weeks[curWeek].querySelectorAll(".day.past[data-date]") : []; }
 
   // deep links: #semana-YYYY-MM-DD, #d-YYYY-MM-DD, #calendario
   function fromHash() {
@@ -53,13 +57,18 @@
       if (hit === null) weeks.forEach(function (w, i) {
         if (hit === null && w.querySelector('li.ev[data-id="' + h.slice(2).replace(/"/g, "") + '"]')) hit = i;
       });
-      if (hit !== null) { state.view = "week"; state.wi = hit; state.open = h.slice(2); }
+      if (hit !== null) {
+        state.view = "week"; state.wi = hit; state.open = h.slice(2);
+        var row = weeks[hit].querySelector('li.ev[data-id="' + h.slice(2).replace(/"/g, "") + '"]');
+        if (row.closest(".day.past")) state.past = true;
+      }
       return;
     }
     var el = doc.getElementById(h);
     if (!el) return;
     var w = el.closest ? el.closest(".week") : null;
     if (w) { state.view = "week"; state.wi = +w.getAttribute("data-i"); }
+    if (el.classList.contains("past")) state.past = true;
   }
   fromHash();
 
@@ -110,7 +119,8 @@
       var on = state.view !== "month" && i === state.wi;
       w.hidden = !on;
       Array.prototype.forEach.call(w.querySelectorAll(".day[data-wd]"), function (d) {
-        d.hidden = finde && +d.getAttribute("data-wd") < 4;
+        d.hidden = finde ? +d.getAttribute("data-wd") < 4
+          : i === curWeek && !state.past && d.classList.contains("past");
       });
       var wl = w.querySelector("[data-wl]");
       if (wl) wl.textContent = finde && on ? "finde " + w.getAttribute("data-finde-label") : w.getAttribute("data-label");
@@ -122,8 +132,15 @@
       var c = w.querySelector("[data-count]");
       var nm = w.querySelector("[data-nomatch]");
       if (nm) nm.hidden = !(total > 0 && shown === 0);
-      if (c) c.textContent = (shown === total && !finde ? total : shown + " de " + total) + (total === 1 ? " plan" : " planes");
+      if (c) c.textContent = (i === curWeek && !finde && !state.past && !nFilters() && shown < total ? "Quedan " : "") +
+        (shown === total && !finde ? total : shown + " de " + total) + (total === 1 ? " plan" : " planes");
     });
+    if (pastBtn) {
+      var gone = pastDays().length;
+      pastBtn.hidden = finde || !gone || state.wi !== curWeek;
+      pastBtn.setAttribute("aria-expanded", String(state.past));
+      pastBtn.textContent = state.past ? "Ocultar lo que ya pasó" : "Ver lo que ya pasó esta semana";
+    }
     months.hidden = state.view !== "month";
     if (hint) hint.hidden = state.view === "month";
     applyFilters(months);
@@ -200,6 +217,7 @@
 
   // ---- controls
   ctl.hidden = false;
+  if (pastBtn) pastBtn.addEventListener("click", function () { state.past = !state.past; render(false); });
   if (window.matchMedia && window.matchMedia("(min-width: 900px)").matches) ctl.querySelector(".flt").open = true;
   Array.prototype.forEach.call(ctl.querySelectorAll("[data-view]"), function (b) {
     b.addEventListener("click", function () {

@@ -1,5 +1,5 @@
 {% extends 'base.html.j2' %}
-{% block title %}Horario de misas · Agenda de conciertos de rock, metal y cultura oscura en Madrid | La Capilla Oscura{% endblock %}
+{% block title %}Conciertos de rock y metal en Madrid esta semana ({{ cur.label }}) | La Capilla Oscura{% endblock %}
 {% block description %}El horario de misas de Madrid: conciertos de rock, metal y cultura oscura día a día, con fiestas, festivales y ferias. Esta semana ({{ cur.label }}): {{ cur.count }} planes. Precios orientativos.{% endblock %}
 {% block bodyclass %}agenda{% endblock %}
 {% block meta %}
@@ -16,11 +16,8 @@
 <header class="top" aria-label="Horario de misas">
   <div class="wrap">
     <div class="hd">
-      <h1 class="ttl">Horario de misas</h1>
-      
+      <h1><span class="ttl">Horario de misas</span> <span class="idline">Conciertos de rock, metal y cultura oscura en Madrid, día a día</span></h1>
     </div>
-    <p class="idline">La Capilla Oscura · conciertos de rock, metal y cultura oscura en Madrid</p>
-    <p class="line">Madrid · rock · metal · punk · oscuro</p>
     <ul class="leg" aria-label="Leyenda de colores">
       {% for t in types %}<li><i class="dot d-{{ t.id }}" aria-hidden="true"></i>{{ t.lit }}</li>{% endfor %}
       <li>{{ m.star(False) }}iría</li>
@@ -62,6 +59,7 @@
       </nav>
     </div>
     {% set ns = namespace(dash=False) %}
+    {% if loop.first and w.days|selectattr('past')|list %}<button type="button" class="clear past-tg" data-past aria-expanded="true" hidden>Ver lo que ya pasó</button>{% endif %}
     {% for d in w.days %}
     <div class="day{{ ' past' if d.past }}{{ ' today' if d.date == today }}" id="d-{{ d.date }}" data-date="{{ d.date }}" data-wd="{{ d.wd_i }}">
       <h3 class="dl" aria-label="{{ d.aria }}"><span class="wd" aria-hidden="true">{{ d.wd }}</span><span class="dn" aria-hidden="true">{{ d.n }}</span></h3>

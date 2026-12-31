@@ -1,0 +1,39 @@
+{% extends 'base.html.j2' %}
+{% block title %}Mis misas de {{ recap_year }}: haz el resumen de tus conciertos | La Capilla Oscura{% endblock %}
+{% block description %}Cuántos conciertos fueron, cuál fue el mejor y qué perdiste por el camino. Haz el tique de tu año y compártelo.{% endblock %}
+{% block meta %}<link rel="canonical" href="{{ site }}/mis-misas/"><meta property="og:type" content="website"><meta property="og:title" content="Mis misas de {{ recap_year }} · La Capilla Oscura">{{ m.og_section(site, share_img, self.description(), path) }}{% endblock %}
+{% block body %}
+<main id="main">
+<header class="hz-h wrap">
+  <h1>Mis misas de {{ recap_year }}</h1>
+  <p>El tique de tu año en conciertos. Lo que dejes en blanco lo puedes escribir luego con el lápiz de Stories.</p>
+</header>
+<div class="wrap">
+  <noscript><p class="hz-n">El tique se dibuja con JavaScript.</p></noscript>
+  <form class="hz" id="misas" data-year="{{ recap_year }}" data-paper="/assets/img/papel.jpg" data-mark="/assets/lco-mark-papel.svg">
+    <div class="hz-f">
+      <div class="hz-2">
+        <div><label for="m-cuantas">¿Cuántas fueron?</label><input type="number" id="m-cuantas" inputmode="numeric" min="0" max="999" autocomplete="off" placeholder="12"></div>
+        <div><label for="m-perdi">¿Qué perdiste?</label>
+          <select id="m-perdi">
+            {% for t in ['La voz', 'Un oído', 'El abrigo', 'El último metro', 'La cartera', 'La dignidad', 'Nada, de momento'] %}<option>{{ t }}</option>
+            {% endfor %}
+          </select></div>
+      </div>
+      <div><label for="m-mejor">¿Cuál fue la mejor?</label><input type="text" id="m-mejor" maxlength="40" autocomplete="off" placeholder="El grupo o el concierto"></div>
+      <div><label for="m-sala">¿Cuál es tu templo?</label><input type="text" id="m-sala" maxlength="32" autocomplete="off" list="m-salas" placeholder="La sala que más pisaste">
+        <datalist id="m-salas">{% for p in templos if p.kind in ('sala', 'club', 'bar') %}<option value="{{ p.name }}">{% endfor %}</datalist></div>
+      <div><label for="m-disco">¿Y el disco del año?</label><input type="text" id="m-disco" maxlength="40" autocomplete="off" placeholder="El que más has puesto"></div>
+      <div><label for="m-quien">Fírmalo, si quieres</label><input type="text" id="m-quien" maxlength="30" autocomplete="off" autocapitalize="none" placeholder="Tu nombre o tu @"></div>
+    </div>
+    <div class="hz-p">
+      <img data-out src="/assets/img/papel.jpg" alt="Aquí aparece tu tique" width="1080" height="1920">
+      <div class="hz-a"><button type="button" class="btn" data-share hidden>Compartir</button><button type="button" class="btn ghost" data-save hidden>Guardar la imagen</button></div>
+      <p class="hz-m">¿Lo subes a Stories? Menciona a <a href="{{ instagram }}" rel="noopener external" target="_blank">@lacapillaoscura<span class="sr"> (abre en otra pestaña)</span></a> y lo compartimos.</p>
+      <p class="hz-n">También puedes mantener pulsada la imagen para guardarla. Se hace en tu móvil: lo que escribes no se envía ni se guarda en ningún sitio.</p>
+    </div>
+  </form>
+</div>
+</main>
+{% endblock %}
+{% block scripts %}<script src="/assets/lienzo.js" defer></script><script src="/assets/mis-misas.js" defer></script>{% endblock %}

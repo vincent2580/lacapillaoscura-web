@@ -17,12 +17,13 @@
 
 {% macro stamp(text, cls='') -%}<span class="stamp {{ cls }}"><span>{{ text }}</span></span>{%- endmacro %}
 
-{# share picture (og:image) of a page; section pages also get og:description = their own meta description #}
+{# share picture (og:image) of a page; section pages also get og:url and og:description = their own meta description
+   (WhatsApp needs title + description + url + image) #}
 {% macro og_image(site, img) -%}
 <meta property="og:image" content="{{ site }}/{{ img.path }}"><meta property="og:image:width" content="{{ img.w }}"><meta property="og:image:height" content="{{ img.h }}"><meta property="og:image:alt" content="{{ img.alt }}"><meta name="twitter:card" content="summary_large_image">
 {%- endmacro %}
-{% macro og_section(site, img, description) -%}
-<meta property="og:description" content="{{ description }}">{{ og_image(site, img) }}
+{% macro og_section(site, img, description, path) -%}
+<meta property="og:url" content="{{ site }}{{ path }}"><meta property="og:description" content="{{ description }}">{{ og_image(site, img) }}
 {%- endmacro %}
 
 {# ¿Vamos? to WhatsApp (static link) + native share / copy link (JS shows it) #}
@@ -42,7 +43,7 @@
 </summary>
 <div class="more">
 <p class="meta"><span class="tag">{{ r.type_label }}</span> {{ r.type_public }}{% if r.genre_label %} · {{ r.genre_label }}{% endif %}{% if r.address %}<br><span class="addr">{{ r.address }}</span>{% endif %}</p>
-<p class="acts">{% if r.url %}<a class="btn" href="{{ r.url }}" rel="noopener external" target="_blank">{{ r.link_label }}<span aria-hidden="true"> ↗</span><span class="sr"> de {{ r.title }} (web externa)</span></a>{% endif %}{{ share(r.wa, r.share_text, r.share_url, '¿Vamos?', r.title) }}<a class="btn ghost" href="/ics/{{ r.id }}.ics" download="{{ r.id }}.ics">Añadir a mi calendario<span class="sr">: {{ r.title }}</span></a></p>
+<p class="acts">{% if r.url %}<a class="btn" href="{{ r.url }}" rel="noopener external" target="_blank">{{ r.link_label }}<span aria-hidden="true"> ↗</span><span class="sr"> de {{ r.title }} (web externa)</span></a>{% endif %}{{ share(r.wa, r.share_text, r.share_url, '¿Vamos?', r.title) }}<a class="btn ghost" href="/citacion/#e-{{ r.id }}">Citar a alguien<span class="sr"> a {{ r.title }}</span></a><a class="btn ghost" href="/ics/{{ r.id }}.ics" download="{{ r.id }}.ics">Añadir a mi calendario<span class="sr">: {{ r.title }}</span></a></p>
 </div>
 </details>
 </li>

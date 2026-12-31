@@ -111,7 +111,7 @@
 {% elif b.t == 'mapa' %}
 <section class="card hj-map" aria-labelledby="h-map-{{ x.id }}">
   <h2 class="card-t" id="h-map-{{ x.id }}">Los {{ ctx.n_templos }} templos, en tu móvil</h2>
-  <p>{{ b.text or 'Salas, clubs, bares y tiendas de discos de Madrid en un mapa: guárdalo en tu Google Maps o descárgalo para Organic Maps y otras apps.' }}</p>
+  <p>{{ b.text or 'Salas, clubs, bares, tiendas y rincones de Madrid en un mapa: guárdalo en tu Google Maps o descárgalo para Organic Maps y otras apps.' }}</p>
   <p class="acts">{% if ctx.mymaps_url %}<a class="btn" href="{{ ctx.mymaps_url }}" rel="noopener external" target="_blank">Abrir los Templos LCO en Google Maps<span aria-hidden="true"> ↗</span><span class="sr"> (abre en otra pestaña)</span></a>{% endif %}<a class="btn{{ ' ghost' if ctx.mymaps_url }}" href="/templos/">Ver el mapa en la web</a><a class="btn ghost" href="{{ ctx.exports.kml }}" download>Descargar la lista (KML)</a></p>
 </section>
 {% elif b.t == 'botones' %}

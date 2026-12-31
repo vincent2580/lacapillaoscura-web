@@ -1,7 +1,7 @@
 {% extends 'base.html.j2' %}
 {% block title %}Tienda · Edición 001: próximamente | La Capilla Oscura{% endblock %}
 {% block description %}La ropa de La Capilla Oscura: poca y numerada. Edición 001, próximamente. Escríbenos y te avisamos.{% endblock %}
-{% block meta %}<link rel="canonical" href="{{ site }}/tienda/"><meta property="og:type" content="website"><meta property="og:title" content="Tienda · Edición 001 · La Capilla Oscura">{{ m.og_section(site, share_img, self.description()) }}{% endblock %}
+{% block meta %}<link rel="canonical" href="{{ site }}/tienda/"><meta property="og:type" content="website"><meta property="og:title" content="Tienda · Edición 001 · La Capilla Oscura">{{ m.og_section(site, share_img, self.description(), path) }}{% endblock %}
 {% block body %}
 <main id="main">
 <section class="hero hero-plain tienda-hero" aria-labelledby="hero-h">
@@ -12,7 +12,7 @@
     <p class="hero-sub">{{ manif.paragraphs[3] }}</p>
     <p class="ed-off">Ahora mismo la tienda no está disponible: todavía no se puede comprar nada.</p>
   </div>
-  <img class="tienda-mark" src="/assets/lco-mark.svg" alt="" width="260" height="200">
+  <img class="tienda-mark" src="/assets/lco-simbolo.svg" alt="" width="824" height="1974">
 </section>
 <div class="wrap grid-2">
   <section class="card" aria-labelledby="h-que">

@@ -10,7 +10,7 @@ import pytest
 from conftest import FIX, REPO, TODAY, base_site, run_build
 
 SECTIONS = ("templos", "saber", "sobre", "cronicas", "lo-que-suena", "tienda")
-HERO = "assets/img/wall-riviera-1080.jpg"
+HERO = "assets/img/og/inicio.jpg"
 
 
 def metas(page):
@@ -23,10 +23,10 @@ def test_section_pages_have_share_picture_and_description(tmp_path):
     assert r.returncode == 0, r.stderr
     for s in SECTIONS:
         m = metas(out / s / "index.html")
-        assert m["og:image"] == f"https://lacapillaoscura.es/{HERO}", s
+        assert m["og:image"] == f"https://lacapillaoscura.es/assets/img/og/{s}.jpg", s  # each section has its own card
+        assert (out / f"assets/img/og/{s}.jpg").is_file(), s
         assert m["og:description"] == m["description"] and len(m["og:description"]) > 40, s
         assert m["og:image:alt"] and m["twitter:card"] == "summary_large_image", s
-    assert (out / HERO).is_file()
 
 
 def test_legal_pages_carry_no_draft_stamp(tmp_path):

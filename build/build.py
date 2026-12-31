@@ -58,16 +58,31 @@ NAV = [("agenda", "Agenda", "/agenda/"), ("suena", "Lo que suena", "/lo-que-suen
        ("tienda", "Tienda", "/tienda/"), ("sobre", "Sobre LCO", "/sobre/")]
 KINDS = {"sala": ("Sala", "Salas"), "club": ("Club", "Clubs"), "bar": ("Bar", "Bares"),
          "tienda": ("Tienda de discos", "Tiendas de discos"), "ropa": ("Tienda de ropa", "Tiendas de ropa"),
-         "museo": ("Museo", "Museos"), "otro": ("Otro", "Otros")}
+         "museo": ("Museo", "Museos"), "otro": ("Rincón", "Rincones")}
+# zones of the Templos filter: first match of the area text (accents/case ignored) wins; anything else = «Más barrios»
+ZONES = [("Malasaña y Conde Duque", ("malasana", "conde duque", "noviciado")),
+         ("Lavapiés, La Latina y Embajadores", ("lavapies", "la latina", "embajadores", "rastro", "tirso")),
+         ("Centro y Gran Vía", ("centro", "gran via", "sol", "chueca", "opera", "letras", "atocha", "santo domingo")),
+         ("Chamberí y Argüelles", ("chamberi", "arguelles", "moncloa", "arapiles")),
+         ("Tetuán, Azca y Chamartín", ("tetuan", "azca", "chamartin", "cuatro caminos")),
+         # «latina» alone is the district across the river, not the barrio de La Latina above
+         ("Carabanchel, Latina, Usera y Arganzuela", ("carabanchel", "latina", "usera", "arganzuela", "opanel", "legazpi", "madrid rio")),
+         ("Vallecas", ("vallecas",))]
+ZONE_REST = "Más barrios"
 CSP_BASE = ("default-src 'self'; img-src 'self' data:{img}; style-src 'self'; script-src 'self'; font-src 'self'; "
             "connect-src 'self'; base-uri 'self'; form-action 'none'; object-src 'none'")
 OSM_TILES = "https://tile.openstreetmap.org"
-# share picture of the pages without one of their own: the Inicio hero photo (no text, no dates: it never goes stale)
-SHARE_IMG = {"path": "assets/img/wall-riviera-1080.jpg", "w": 1080, "h": 590,
-             "alt": "Escenario de La Riviera con los focos encendidos antes de un concierto, en blanco y negro"}
+# share picture of the pages without one of their own: the cover of Inicio (no dates: it never goes stale)
+SHARE_IMG = {"path": "assets/img/og/inicio.jpg", "w": 1200, "h": 630,
+             "alt": "La Capilla Oscura: la figura encapuchada de Goya sobre un círculo rojo"}
 HOME_MORE = 5  # plans listed in the week card of Inicio under the picks
 AVISAME_SUBJECT = "Avísame · Edición 001"
 PLACEHOLDER = "[tu texto"
+NOINDEX = {"/aviso-legal/", "/privacidad/"}  # robots noindex pages: never in sitemap.xml
+TICKET_ROWS = 4  # plans printed on the ticket of Inicio ("Y N más" under them)
+NIGHT_ENDS = "06:00"  # a plan at 01:00 belongs to the night before: the parties of New Year's Eve are dated 1 January
+SURPRISE_DAYS = 14  # «Sorpréndeme» (Inicio) draws from the plans of the next two weeks
+TEMPLOS_FIRST = 6  # places of a kind on view in Templos before «Ver las 23 salas» (site.css: .tp-g.cut)
 
 # §14.7 shapes (exact keys). Anything else in the feed = refuse (a private field must never reach the site).
 TEMPLO_KEYS = {"id", "name", "kind", "area", "address", "approx", "lat", "lon", "styles", "info", "status",
@@ -76,6 +91,11 @@ ESCUCHA_KEYS = {"id", "artist", "album", "year", "heard", "velas", "group", "rel
 SITE_KEYS = {"name", "url", "updated", "templos", "escucha", "edicion", "noticias", "textos"}  # last two optional
 NOTICIA_KEYS, PHOTO_KEYS, LINK_KEYS, EVENT_KEYS = nx.NOTICIA_KEYS, nx.PHOTO_KEYS, nx.LINK_KEYS, nx.EVENT_KEYS
 NEWS_HOME = 3
+
+
+def share_card(section, title):
+    """The link preview of a section page: its own card (static/img/og/, 1200x630, under WhatsApp's 600 KB)."""
+    return {"path": f"assets/img/og/{section}.jpg", "w": 1200, "h": 630, "alt": f"{title}, La Capilla Oscura"}
 
 
 def d_(s):
@@ -196,6 +216,25 @@ def when_text(e):
     return short_date(d) + (f", {e['time']}" if e.get("time") else "")
 
 
+def small_hours(e):
+    return "" < (e.get("time") or "") < NIGHT_ENDS
+
+
+def ticket_of(weeks, today, now):
+    """The ticket of Inicio: the plans of today, or of the next day that has any. What starts in the small hours goes with
+    the night before, unless that night is already this one (at 00:20, the plan of 01:00 is still today's)."""
+    days = {}
+    for r in (r for w in weeks for d in w["days"] for r in d["rows"] if not d["past"]):
+        d = d_(r["date"])
+        late = small_hours(r) and not (d == today and r["time"] > now)
+        days.setdefault(d - dt.timedelta(days=1) if late else max(d, today), []).append({**r, "late": late})
+    day = min((d for d in days if d >= today), default=None)
+    if not day:
+        return None
+    return {"today": day == today, "rows": sorted(days[day], key=lambda r: r["late"]),  # sort is stable: by time as they came
+            "label": f"{pb.DAYS_LOWER[day.weekday()]} {day.day} de {MONTHS_LONG[day.month - 1]}"}
+
+
 def share_bits(e, site):
     """¿Vamos? (WhatsApp, wa.me with the plan text + link) and the Web Share / copy-link payload."""
     url = f"{site}/agenda/#e-{e['id']}"
@@ -207,6 +246,37 @@ def share_bits(e, site):
     text = "¿Vamos? " + " · ".join(parts)
     return {"wa": "https://wa.me/?text=" + urllib.parse.quote(f"{text}\n{url}", safe=""),
             "share_text": text, "share_url": url, "when": when_text(e)}
+
+
+def summons_when(e):
+    """«a comparecer …» of /citacion/: 'el sábado 26 de diciembre a las 23:59' / 'la noche del jueves 24 de diciembre a la
+    01:00' (small hours) / 'cualquier día hasta el 7 de marzo'."""
+    d, de, time = d_(e["date"]), d_(e.get("date_end")), e.get("time")
+    if de and de != d:
+        return f"cualquier día hasta el {de.day} de {MONTHS_LONG[de.month - 1]}"
+    late = small_hours(e)
+    d -= dt.timedelta(days=late)
+    return (f"{'la noche del' if late else 'el'} {pb.DAYS_LOWER[d.weekday()]} {d.day} de {MONTHS_LONG[d.month - 1]}"
+            + (f" a la{'' if time.startswith('01') else 's'} {time}" if time else ""))
+
+
+def summons_plans(upcoming, today):
+    """The plans one can be summoned to, grouped by week (the <select> of /citacion/); exhibitions and other long runs
+    come last, under their own label."""
+    this_monday = today - dt.timedelta(days=today.weekday())
+    weeks, anyday = {}, []
+    for e in sorted(upcoming, key=pb.sort_key):
+        plan = {"id": e["id"], "title": e["title"], "venue": e.get("venue") or "Madrid",
+                "price": e.get("price") or "", "when": when_text(e), "summons": summons_when(e)}
+        d = d_(e["date"])
+        if e.get("date_end") and e["date_end"] != e["date"]:
+            anyday.append(plan)
+            continue
+        monday = d - dt.timedelta(days=d.weekday())
+        label = "Esta semana" if monday == this_monday else f"Semana del {monday.day} {MONTHS[monday.month - 1]}"
+        weeks.setdefault(label, []).append(plan)
+    return [{"label": k, "plans": v} for k, v in weeks.items()] + ([{"label": "Varios días", "plans": anyday}]
+                                                                   if anyday else [])
 
 
 def decorate_rows(ag, site):
@@ -274,6 +344,11 @@ def place_of_venue(venue, templos):
     return hits[0] if len(hits) == 1 else None
 
 
+def zone_of(area):
+    a = f" {norm(area)} "
+    return next((label for label, words in ZONES if any(f" {w} " in a for w in words)), ZONE_REST)
+
+
 def host_label(url):
     h = urllib.parse.urlsplit(url).hostname or ""
     return "Instagram" if "instagram.com" in h else (h[4:] if h.startswith("www.") else h)
@@ -294,6 +369,7 @@ def public_place(t, upcoming_by_place):
          "status_note": (t.get("status_note") or "").strip(), "url": url, "url_label": host_label(url) if url else "",
          "instagram": ig if ig_url else "", "instagram_url": ig_url, "next": upcoming_by_place.get(t["id"], [])}
     p["kind_label"] = KINDS[p["kind"]][0]
+    p["zone"] = zone_of(p["area"])
     p["styles"] = [pb.GENRES[s][0] for s in p["style_ids"]]
     p["google"] = mx.google_url(p)
     p["apple"] = mx.apple_url(p)
@@ -440,17 +516,28 @@ def main():
     lis = listening(feed_escucha, today)
 
     # Templos + upcoming public events per templo (matched by venue name)
+    now = "12:00" if a.today else dt.datetime.now().strftime("%H:%M")
+    # what is still to come: the 01:00 party of today was last night
+    ahead = [e for e in ag["upcoming"] if not (d_(e["date"]) == today and small_hours(e) and e["time"] <= now)]
     upcoming_by_place, matched = {}, 0
-    for e in ag["upcoming"]:
+    for n, e in enumerate(ahead):  # n = its place in the agenda's order
         pid = place_of_venue(e.get("venue"), feed_templos)
         if pid:
             matched += 1
-            upcoming_by_place.setdefault(pid, []).append({"id": e["id"], "title": e["title"], "when": when_text(e)})
+            upcoming_by_place.setdefault(pid, []).append({"id": e["id"], "title": e["title"], "when": when_text(e), "n": n})
     templos = [public_place(t, upcoming_by_place) for t in feed_templos]
     kind_order = list(KINDS)
     templos.sort(key=lambda p: (kind_order.index(p["kind"]), p["name"].lower()))
     kinds_count = [{"id": k, "label": KINDS[k][1], "n": n} for k in kind_order
                    if (n := sum(1 for p in templos if p["kind"] == k))]
+    # the list of the page: one group per kind; first who has a misa soonest, then by name, and what closed for good last
+    tp_groups = []
+    for k in kinds_count:
+        group = sorted((p for p in templos if p["kind"] == k["id"]),
+                       key=lambda p: (p["status"] == "cerrado", not p["next"], p["next"][0]["n"] if p["next"] else 0, p["name"].lower()))
+        the = "las" if k["label"].split()[0].endswith("as") else "los"
+        tp_groups.append({**k, "places": group, "cut": k["n"] > TEMPLOS_FIRST + 2,  # never a button for one or two more
+                          "more": f"Ver {the} {k['n']} {k['label'].lower()}"})
     map_json = json.dumps([{"id": p["id"], "n": p["name"], "k": p["kind"], "kl": p["kind_label"], "lat": p["lat"],
                             "lon": p["lon"], "ap": p["approx"], "a": p["area"]}
                            for p in templos if p["lat"] is not None and p["lon"] is not None],
@@ -466,23 +553,35 @@ def main():
     # home: this week's day strip + picks
     strip = [{"wd": d["wd"], "n": d["n"], "date": d["date"], "count": len(d["rows"]), "past": d["past"],
               "today": d["date"] == today.isoformat(), "aria": d["aria"]} for d in cur["days"]]
-    picks = []
+    picks = []  # ★ still ahead: a plan that already happened is no advice
     for d in cur["days"]:
         for r in d["rows"]:
-            if r["pick"]:
-                picks.append({**r, "day": f"{d['wd'].lower()} {d['n']}", "past": d["past"]})
+            if r["pick"] and not d["past"]:
+                picks.append({**r, "day": f"{d['wd'].lower()} {d['n']}", "past": False})
     for r in cur["allweek"]:
-        if r["pick"]:
+        if r["pick"] and not (r["date_end"] and d_(r["date_end"]) < today):
             picks.append({**r, "day": "toda la semana", "past": False})
+    ticket = ticket_of(ag["weeks"], today, now)
+    summons = summons_plans(ahead, today)
+    last = (today + dt.timedelta(days=SURPRISE_DAYS)).isoformat()
+    surprise = json.dumps([{"i": e["id"], "t": e["title"], "v": e.get("venue") or "", "w": when_text(e),
+                            "p": e.get("price") or ""}
+                           for e in ahead if today.isoformat() <= e["date"] <= last],
+                          ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
+    # «Mis misas de <año>»: December and January talk about the year that ends, the rest of the year about this one
+    recap_year = (today - dt.timedelta(days=31)).year
+    recap_season = (today.month, today.day) >= (12, 26) or (today.month, today.day) <= (1, 10)
     next_week = ag["weeks"][1] if len(ag["weeks"]) > 1 else None
     # ... and the week's own plans under the picks, soonest first (at most HOME_MORE), so a quiet week never leaves
     # the card half empty; when fewer than 3 are left this week, next week's first plans follow under their own label
+    on_ticket = {r["id"] for r in ticket["rows"][:TICKET_ROWS]} if ticket else set()  # already on the ticket above
     week_more, left = [], HOME_MORE
     for w, label in ((cur, "Esta semana"), (next_week, f"Semana que viene · {next_week['label']}" if next_week else "")):
         if not w or left <= 0 or (w is next_week and sum(len(g["rows"]) for g in week_more) >= 3):
             continue
         rows = [{**r, "day": f"{d['wd'].lower()} {d['n']}", "past": False}
-                for d in w["days"] if not d["past"] for r in d["rows"] if not (w is cur and r["pick"])][:left]
+                for d in w["days"] if not d["past"] for r in d["rows"]
+                if r["id"] not in on_ticket and not (w is cur and r["pick"])][:left]
         if rows:
             week_more.append({"label": label, "rows": rows})
             left -= len(rows)
@@ -530,7 +629,8 @@ def main():
     (out / "ics").mkdir()
     for sub in ("fonts", "img", "vendor"):
         shutil.copytree(HERE / "static" / sub, out / "assets" / sub)
-    for f in ("site.css", "agenda.js", "lco.js", "templos.js", "lco-mark.svg", "favicon.svg"):
+    for f in ("site.css", "papel.css", "agenda.js", "inicio.js", "lco.js", "templos.js", "lienzo.js", "citacion.js",
+              "mis-misas.js", "lco-mark.svg", "lco-mark-papel.svg", "lco-simbolo.svg", "favicon.svg", "apple-touch-icon.png"):
         shutil.copy2(HERE / "static" / f, out / "assets" / f)
     if hoja:  # only what due articles use: future articles stay off the server until their time
         (out / "assets" / "hoja").mkdir()
@@ -566,21 +666,29 @@ def main():
         "updated": f"{today.day} {MONTHS_LONG[today.month - 1]} {today.year}", "titular": a.titular,
         "day_ids_json": json.dumps(ag["day_ids"], ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/"),
         "cronicas": cron, "manif": manif, "listening": lis, "edicion": edicion, "templos": templos,
-        "kinds_count": kinds_count, "map_json": map_json, "closing": closing, "n_templos": len(templos),
+        "kinds_count": kinds_count, "tp_groups": tp_groups, "map_json": map_json, "closing": closing, "n_templos": len(templos),
         "strip": strip, "picks": picks, "week_more": week_more, "csp": CSP_BASE.format(img=""), "preview": a.preview,
         "mymaps_url": cfg["MYMAPS_URL"], "exports": exports, "textos": textos,
         "avisame_href": f"mailto:{EMAIL}?subject=" + urllib.parse.quote(AVISAME_SUBJECT, safe=""),
         "noticias": news, "news_home": news[:NEWS_HOME], "feed_css": feed_css,
+        "zones": [z for z in [z for z, _ in ZONES] + [ZONE_REST] if any(p["zone"] == z for p in templos)],
+        "styles_used": {s for p in templos for s in p["style_ids"]},
+        "ticket": ticket, "ticket_rows": TICKET_ROWS, "summons": summons, "surprise_json": surprise, "recap_year": recap_year,
+        "recap_season": recap_season,
         "hoja": hoja, "hoja_home": hoja[:4], "hoja_issues": hoja_issues, "hoja_css": bool(hoja), "hctx": hctx,
     }
     pages = [("home.html.j2", "index.html", "inicio", {}),
              ("agenda.html.j2", "agenda/index.html", "agenda", {}),
-             ("suena.html.j2", "lo-que-suena/index.html", "suena", {}),
-             ("cronicas.html.j2", "cronicas/index.html", "cronicas", {}),
-             ("saber.html.j2", "saber/index.html", "saber", {}),
-             ("templos.html.j2", "templos/index.html", "templos", {"csp": CSP_BASE.format(img=" " + OSM_TILES)}),
-             ("tienda.html.j2", "tienda/index.html", "tienda", {}),
-             ("sobre.html.j2", "sobre/index.html", "sobre", {}),
+             ("suena.html.j2", "lo-que-suena/index.html", "suena", {"share_img": share_card("lo-que-suena", "Lo que suena")}),
+             ("cronicas.html.j2", "cronicas/index.html", "cronicas", {"share_img": share_card("cronicas", "Crónicas de conciertos")}),
+             ("saber.html.j2", "saber/index.html", "saber", {"share_img": share_card("saber", "Saber")}),
+             ("templos.html.j2", "templos/index.html", "templos",
+              {"share_img": share_card("templos", "Templos: salas, bares y tiendas de Madrid"),
+               "csp": CSP_BASE.format(img=" " + OSM_TILES)}),
+             ("tienda.html.j2", "tienda/index.html", "tienda", {"share_img": share_card("tienda", "Tienda")}),
+             ("sobre.html.j2", "sobre/index.html", "sobre", {"share_img": share_card("sobre", "Colto a la música")}),
+             ("citacion.html.j2", "citacion/index.html", "citacion", {"share_img": share_card("citacion", "Citación")}),
+             ("mis-misas.html.j2", "mis-misas/index.html", "mis-misas", {"share_img": share_card("mis-misas", "Mis misas del año")}),
              ("aviso-legal.html.j2", "aviso-legal/index.html", "legal", {}),
              ("privacidad.html.j2", "privacidad/index.html", "legal", {}),
              ("404.html.j2", "404.html", "", {}),
@@ -628,7 +736,8 @@ def main():
     (out / "robots.txt").write_text(f"User-agent: *\nAllow: /\n\nSitemap: {site}/sitemap.xml\n", encoding="utf-8")
     lastmod = {c["url"]: c["published"] for c in cron} | {x["url"]: x["date"] for x in hoja}
     (out / "sitemap.xml").write_text(hj.sitemap(
-        ["/" + name[:-len("index.html")] for _, name, _, _ in pages if name.endswith("index.html")], site, lastmod),
+        [u for _, name, _, _ in pages if name.endswith("index.html")
+         and (u := "/" + name[:-len("index.html")]) not in NOINDEX], site, lastmod),
         encoding="utf-8")
     if hoja:
         (out / "hoja" / "feed.xml").write_text(hj.atom(hoja, site), encoding="utf-8")
