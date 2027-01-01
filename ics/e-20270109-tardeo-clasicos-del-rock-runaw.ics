@@ -24,7 +24,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:e-20270109-tardeo-clasicos-del-rock-runaw@lacapillaoscura.es
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;TZID=Europe/Madrid:20270109T180000
 DTEND;TZID=Europe/Madrid:20270109T210000
 SUMMARY:Tardeo Clásicos del Rock + Runaway (tributo a Bon Jovi)
